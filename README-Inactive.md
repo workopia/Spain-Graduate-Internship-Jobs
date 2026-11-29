@@ -3861,4 +3861,14 @@
 <tr><td>HUGO BOSS AG</td><td>Sales Associate Store Paseo De Gracia 36h (m/f/x)</td><td>Barcelona</td><td>2026-11-28</td></tr>
 <tr><td>PIMEC Jobs</td><td>Vendedor/a Tienda Gourmet</td><td>Barcelona</td><td>2026-11-28</td></tr>
 <tr><td>obramat.es</td><td>Vendedor/a Experto/a Electricidad_almacén Terrassa</td><td>Barcelona</td><td>2026-11-28</td></tr>
+<tr><td>Testia</td><td>#discover I 2027-2028 Safety Engineer Internship</td><td>Getafe Area</td><td>2026-11-29</td></tr>
+<tr><td>Testia</td><td>#discover I 2027-2028 Software Engineering Devops, Test Automation & Ai Agents Intern</td><td>Madrid</td><td>2026-11-29</td></tr>
+<tr><td>minsait</td><td>Ingeniero/a De Software Aviónico Y Estándares</td><td>Madrid</td><td>2026-11-29</td></tr>
+<tr><td>minsait</td><td>Ingeniero/a De Software C/c++ Para Desarrollo, Integración Y Bancos De Pruebas</td><td>Madrid</td><td>2026-11-29</td></tr>
+<tr><td>Delivery Hero (foodpanda)</td><td>Intern Data Analyst I People Strategy Global Hq</td><td>Barcelona</td><td>2026-11-29</td></tr>
+<tr><td>Enagas</td><td>Beca Analítica Y Ciencia De Datos Aplicada A Gestión De Activos / Madrid</td><td>Madrid</td><td>2026-11-29</td></tr>
+<tr><td>ServiZurich</td><td>Servicenow Business Analyst Intern</td><td>Barcelona</td><td>2026-11-29</td></tr>
+<tr><td>Accenture Australia</td><td>Transforma El Mundo Con Accenture</td><td>Madrid</td><td>2026-11-29</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Técnico/a Power Service 36h - Mediamarkt La Vaguada</td><td>Madrid</td><td>2026-11-29</td></tr>
+<tr><td>Temporing</td><td>Administrativo/a Contable - Gavà</td><td>Barcelona</td><td>2026-11-29</td></tr>
 </table>

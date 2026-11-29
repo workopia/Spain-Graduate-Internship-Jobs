@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-28",
- "count": 545,
+ "asOf": "2026-11-29",
+ "count": 544,
  "jobs": {
   "2431c3bebde62f62d759374313ec92cb": {
    "id": "2431c3bebde62f62d759374313ec92cb",
@@ -110,6 +110,12 @@
    "role": "Legal & Eu Regulatory Affairs Intern",
    "location": "Pozuelo De AlarcóN +1"
   },
+  "7aa8dc0a2d9d8b347e2b898141c2c3b7": {
+   "id": "7aa8dc0a2d9d8b347e2b898141c2c3b7",
+   "company": "Amplifon",
+   "role": "Retail Strategy & Operations Intern",
+   "location": "Barcelona +1"
+  },
   "97c5af3c3e93f9ab2eba61c81882d092": {
    "id": "97c5af3c3e93f9ab2eba61c81882d092",
    "company": "IDOM - INDEPENDENT PROFESSIONAL SERVICES COMPANY",
@@ -204,6 +210,12 @@
    "id": "a91d74187daf557ec88548f48885a732",
    "company": "Securitize",
    "role": "Product Intern",
+   "location": "Madrid +1"
+  },
+  "c4d5a8b66e0a2c6db4e2c206ebb81521": {
+   "id": "c4d5a8b66e0a2c6db4e2c206ebb81521",
+   "company": "SAP SE",
+   "role": "Finance Intern – Cfo Office",
    "location": "Madrid +1"
   },
   "462b6c1055473b97ea443411aaa5d1d8": {
@@ -470,23 +482,23 @@
    "role": "Beca Desarrollo Aplicaciones .net",
    "location": "Madrid"
   },
-  "49f51c1aa5bde9a64f81d914364f58fd": {
-   "id": "49f51c1aa5bde9a64f81d914364f58fd",
-   "company": "Testia",
-   "role": "#discover I 2027-2028 Safety Engineer Internship",
-   "location": "Getafe Area"
-  },
-  "44e6c94543ebace4e7636bf631241daa": {
-   "id": "44e6c94543ebace4e7636bf631241daa",
-   "company": "Testia",
-   "role": "#discover I 2027-2028 Software Engineering Devops, Test Automation & Ai Agents Intern",
-   "location": "Madrid"
-  },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
    "company": "Jobgether",
    "role": "Graduate Software Engineer, Open Source And Linux, Canonical Ubuntu",
    "location": "Spain"
+  },
+  "aa1d26089ccae327d26a768ff4478392": {
+   "id": "aa1d26089ccae327d26a768ff4478392",
+   "company": "Concentrix",
+   "role": "Client Support Specialist - (french-speaking) - On-site - Bm01",
+   "location": "Barcelona"
+  },
+  "d860ea1e5f0f76f452eb789df2185f6a": {
+   "id": "d860ea1e5f0f76f452eb789df2185f6a",
+   "company": "SiteMinder",
+   "role": "Technical Support Specialist - German",
+   "location": "Barcelona"
   },
   "909f239a4e427eca54fd784cf36f691c": {
    "id": "909f239a4e427eca54fd784cf36f691c",
@@ -956,16 +968,10 @@
    "role": "Ingeniero/a De Desarrollo Software C++",
    "location": "Madrid"
   },
-  "4dbe084582c94fe4d1b842c03c392323": {
-   "id": "4dbe084582c94fe4d1b842c03c392323",
-   "company": "minsait",
-   "role": "Ingeniero/a De Software Aviónico Y Estándares",
-   "location": "Madrid"
-  },
-  "ff300513470d9e8212e3b59dfdfd2a70": {
-   "id": "ff300513470d9e8212e3b59dfdfd2a70",
-   "company": "minsait",
-   "role": "Ingeniero/a De Software C/c++ Para Desarrollo, Integración Y Bancos De Pruebas",
+  "52a582d0ce34c503e77dffa3f3637111": {
+   "id": "52a582d0ce34c503e77dffa3f3637111",
+   "company": "Celonis",
+   "role": "Intern Ai Solutions & Value Engineering (agentic Customer Journey)",
    "location": "Madrid"
   },
   "050cc0d809f1e2e6e73752b4e6d0edc9": {
@@ -985,12 +991,6 @@
    "company": "MediamarktSaturn - Webshop Foundation",
    "role": "Becario/a Data Analytics - Supply Chain",
    "location": "Madrid"
-  },
-  "cc499d256ce8fd8674964adea19e9b63": {
-   "id": "cc499d256ce8fd8674964adea19e9b63",
-   "company": "Delivery Hero (foodpanda)",
-   "role": "Intern Data Analyst I People Strategy Global Hq",
-   "location": "Barcelona"
   },
   "868830eddc5bee4fdd508d639cfe45cb": {
    "id": "868830eddc5bee4fdd508d639cfe45cb",
@@ -1466,17 +1466,17 @@
    "role": "Data Analyst / Data Engineer (commercial Insurance)",
    "location": "Barcelona"
   },
-  "3b11b9c3abe43d180070a041fb0ac6ea": {
-   "id": "3b11b9c3abe43d180070a041fb0ac6ea",
-   "company": "Enagas",
-   "role": "Beca Analítica Y Ciencia De Datos Aplicada A Gestión De Activos / Madrid",
-   "location": "Madrid"
-  },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
    "id": "17604ff8bcbbf94b5013ecf41d4e122f",
    "company": "Alignerr",
    "role": "Spanish Workspace Evaluator – Gmail & Google AI Reviewer",
    "location": "Madrid"
+  },
+  "67343cc97b3a45fdc160ed9f2650d49b": {
+   "id": "67343cc97b3a45fdc160ed9f2650d49b",
+   "company": "NTT Data",
+   "role": "Prácticas En Consultoría, Innovación Y Fintech / Ntt Data",
+   "location": "Madrid +1"
   },
   "9fd47fbbcfa539cd9d9a0a61d1239c6e": {
    "id": "9fd47fbbcfa539cd9d9a0a61d1239c6e",
@@ -1580,12 +1580,6 @@
    "role": "Servicenow Business Analyst Intern",
    "location": "Barcelona"
   },
-  "714b47decd42b01956a8b78e6cd38fbf": {
-   "id": "714b47decd42b01956a8b78e6cd38fbf",
-   "company": "ServiZurich",
-   "role": "Servicenow Business Analyst Intern",
-   "location": "Barcelona"
-  },
   "b396576cb4041ef7a74199e5a6fa4f6a": {
    "id": "b396576cb4041ef7a74199e5a6fa4f6a",
    "company": "Amazon Commercial Services Pty Ltd - F47",
@@ -1621,6 +1615,12 @@
    "company": "Ubisoft",
    "role": "Accountant Trainee",
    "location": "Barcelona"
+  },
+  "a4878e6b8130e220f54783e313d62ffe": {
+   "id": "a4878e6b8130e220f54783e313d62ffe",
+   "company": "IQVIA Holdings",
+   "role": "His Business Analyst",
+   "location": "Valencia +1"
   },
   "b4244be55e3135b0b3971af331283f68": {
    "id": "b4244be55e3135b0b3971af331283f68",
@@ -2096,12 +2096,6 @@
    "role": "Business Analyst",
    "location": "Madrid"
   },
-  "1126b0c5a19928da65251c58842eeb96": {
-   "id": "1126b0c5a19928da65251c58842eeb96",
-   "company": "Accenture Australia",
-   "role": "Transforma El Mundo Con Accenture",
-   "location": "Madrid"
-  },
   "bb247d5d802c92ddb912ff6f34242412": {
    "id": "bb247d5d802c92ddb912ff6f34242412",
    "company": "TFS HealthScience",
@@ -2119,6 +2113,12 @@
    "company": "Thermo Fisher Scientific",
    "role": "Assistant CRA",
    "location": "Barcelona +1"
+  },
+  "d05864a11588d4ca48f41d96b91b9dc3": {
+   "id": "d05864a11588d4ca48f41d96b91b9dc3",
+   "company": "GE Vernova",
+   "role": "Field Supervisor (supervisor/a De Servicios De Campo)",
+   "location": "Madrid"
   },
   "9e3533d1554c45c25024931eecc88829": {
    "id": "9e3533d1554c45c25024931eecc88829",
@@ -2592,12 +2592,6 @@
    "id": "77b638d002bd340c05ab39af3aa8654f",
    "company": "MediamarktSaturn - Webshop Foundation",
    "role": "Técnico/a Instalador/a De Electrodomésticos Y Televisores A Domicilio Madrid.",
-   "location": "Madrid"
-  },
-  "c4058719ac17b5a819dfa82d16dac10a": {
-   "id": "c4058719ac17b5a819dfa82d16dac10a",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Técnico/a Power Service 36h - Mediamarkt La Vaguada",
    "location": "Madrid"
   },
   "050a9c347983c8a81fad927fcb6034fa": {
@@ -3080,6 +3074,12 @@
    "role": "Vendedor/a",
    "location": "Barcelona"
   },
+  "2e3e96f04ac8fa4de8152e4cd31702ff": {
+   "id": "2e3e96f04ac8fa4de8152e4cd31702ff",
+   "company": "Amplifon",
+   "role": "Administrativo/a Comercial Gavà (sustitución Temporal - Larga Duración)",
+   "location": "Barcelona"
+  },
   "94fabd42eca545f3e8f3c61d813385b7": {
    "id": "94fabd42eca545f3e8f3c61d813385b7",
    "company": "Nike Digital",
@@ -3265,12 +3265,6 @@
    "company": "Abion",
    "role": "Administrative Assistant",
    "location": "Madrid"
-  },
-  "cc50e4b0700e7cedda59d9fdd3da49e7": {
-   "id": "cc50e4b0700e7cedda59d9fdd3da49e7",
-   "company": "Temporing",
-   "role": "Administrativo/a Contable - Gavà",
-   "location": "Barcelona"
   }
  }
 }
