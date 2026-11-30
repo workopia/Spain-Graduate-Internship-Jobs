@@ -3871,4 +3871,6 @@
 <tr><td>Accenture Australia</td><td>Transforma El Mundo Con Accenture</td><td>Madrid</td><td>2026-11-29</td></tr>
 <tr><td>MediamarktSaturn - Webshop Foundation</td><td>Técnico/a Power Service 36h - Mediamarkt La Vaguada</td><td>Madrid</td><td>2026-11-29</td></tr>
 <tr><td>Temporing</td><td>Administrativo/a Contable - Gavà</td><td>Barcelona</td><td>2026-11-29</td></tr>
+<tr><td>Ametller Origen</td><td>Administratiu/va De Recepció Logística - Zona Franca</td><td>Barcelona</td><td>2026-11-30</td></tr>
+<tr><td>Abion</td><td>Administrative Assistant</td><td>Madrid</td><td>2026-11-30</td></tr>
 </table>

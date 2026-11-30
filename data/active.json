@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-29",
- "count": 544,
+ "asOf": "2026-11-30",
+ "count": 542,
  "jobs": {
   "2431c3bebde62f62d759374313ec92cb": {
    "id": "2431c3bebde62f62d759374313ec92cb",
@@ -932,16 +932,16 @@
    "role": "Ingeniero/a Front Vue.js Intermediate / Ciberdefensa / Barcelona (híbrido)",
    "location": "Barcelona"
   },
-  "4a567c3a4286554105fc10eba5315fb7": {
-   "id": "4a567c3a4286554105fc10eba5315fb7",
-   "company": "Indra group",
-   "role": "Ingeniero/a De Software Aviónico Y Estándares",
-   "location": "Madrid"
-  },
   "82e3002c06775f856c75cc205e45ce12": {
    "id": "82e3002c06775f856c75cc205e45ce12",
    "company": "Indra group",
    "role": "Ingeniero/a De Software C/c++ Para Desarrollo, Integración Y Bancos De Pruebas",
+   "location": "Madrid"
+  },
+  "4a567c3a4286554105fc10eba5315fb7": {
+   "id": "4a567c3a4286554105fc10eba5315fb7",
+   "company": "Indra group",
+   "role": "Ingeniero/a De Software Aviónico Y Estándares",
    "location": "Madrid"
   },
   "b18846ab379e1625ad0af00af23530e8": {
@@ -3252,18 +3252,6 @@
    "id": "5751ccbc53b48dbeb117d9fa20463513",
    "company": "Colegio CEU",
    "role": "Asistente Administrativo",
-   "location": "Madrid"
-  },
-  "426d8b14012973bcdadeebc10ad8eb29": {
-   "id": "426d8b14012973bcdadeebc10ad8eb29",
-   "company": "Ametller Origen",
-   "role": "Administratiu/va De Recepció Logística - Zona Franca",
-   "location": "Barcelona"
-  },
-  "9f90dd02c9fe62475fa9831d9a080db6": {
-   "id": "9f90dd02c9fe62475fa9831d9a080db6",
-   "company": "Abion",
-   "role": "Administrative Assistant",
    "location": "Madrid"
   }
  }
