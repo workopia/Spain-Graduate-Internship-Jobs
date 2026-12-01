@@ -3873,4 +3873,21 @@
 <tr><td>Temporing</td><td>Administrativo/a Contable - Gavà</td><td>Barcelona</td><td>2026-11-29</td></tr>
 <tr><td>Ametller Origen</td><td>Administratiu/va De Recepció Logística - Zona Franca</td><td>Barcelona</td><td>2026-11-30</td></tr>
 <tr><td>Abion</td><td>Administrative Assistant</td><td>Madrid</td><td>2026-11-30</td></tr>
+<tr><td>Verisure S.A.</td><td>Platform Services & Solutions Intern</td><td>Pozuelo De AlarcóN +1</td><td>2026-12-01</td></tr>
+<tr><td>workwide.es</td><td>Business Operations Intern - (french Speaker)</td><td>Lisbon</td><td>2026-12-01</td></tr>
+<tr><td>Verisure S.A.</td><td>Verisure Internship Programme</td><td>Madrid</td><td>2026-12-01</td></tr>
+<tr><td>Satair (an Airbus Services Company)</td><td>#discover I 2027-2028 Generation And Management Of Ac Icds Using Ai Technology Intern</td><td>Madrid</td><td>2026-12-01</td></tr>
+<tr><td>Levata</td><td>People Operations & Analytics Intern</td><td>Madrid</td><td>2026-12-01</td></tr>
+<tr><td>Zoomo</td><td>Operations Intern</td><td>Madrid</td><td>2026-12-01</td></tr>
+<tr><td>Takeda UK</td><td>Coordination Intern</td><td>Madrid +1</td><td>2026-12-01</td></tr>
+<tr><td>Testia</td><td>#discover / 2027-2028 Electromagnetic Engineer For Material Characterization And Rcs Measurements Intern</td><td>Madrid</td><td>2026-12-01</td></tr>
+<tr><td>Testia</td><td>#discover I 2027-2028 Health Management And Predictive Analytics Engineer Internship</td><td>Getafe Area</td><td>2026-12-01</td></tr>
+<tr><td>Testia</td><td>#discover I 2027-2028 A350 Wlc Performance Support Internship</td><td>Madrid</td><td>2026-12-01</td></tr>
+<tr><td>Acciona</td><td>Beca Desarrollo Aplicaciones .net</td><td>Madrid</td><td>2026-12-01</td></tr>
+<tr><td>Zurich Insurance UK</td><td>Data Analyst / Data Engineer (commercial Insurance)</td><td>Barcelona</td><td>2026-12-01</td></tr>
+<tr><td>Zurich Insurance UK</td><td>Business Analyst Intern</td><td>Barcelona</td><td>2026-12-01</td></tr>
+<tr><td>Zurich Insurance UK</td><td>Servicenow Business Analyst Intern</td><td>Barcelona</td><td>2026-12-01</td></tr>
+<tr><td>Levi Strauss & Co.</td><td>Sales Stylist 10h Lfo La Roca</td><td>Barcelona</td><td>2026-12-01</td></tr>
+<tr><td>JYSK</td><td>Vendedor/a</td><td>Barcelona</td><td>2026-12-01</td></tr>
+<tr><td>Colegio CEU</td><td>Asistente Administrativo</td><td>Madrid</td><td>2026-12-01</td></tr>
 </table>

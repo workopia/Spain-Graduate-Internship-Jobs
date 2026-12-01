@@ -1,7 +1,73 @@
 {
- "asOf": "2026-11-30",
- "count": 542,
+ "asOf": "2026-12-01",
+ "count": 538,
  "jobs": {
+  "f06194e437468457b1ad7f0f2bccbf1e": {
+   "id": "f06194e437468457b1ad7f0f2bccbf1e",
+   "company": "Zurich Insurance UK",
+   "role": "Data Management Compliance Intern",
+   "location": "Barcelona"
+  },
+  "0dca15e8fcf8564ecc573e3f00f7c8c1": {
+   "id": "0dca15e8fcf8564ecc573e3f00f7c8c1",
+   "company": "Four Seasons Hotels & Resorts",
+   "role": "Housekeeping Intern - Four Seasons Resort Mallorca At Formentor (season 2027)",
+   "location": "Formentor"
+  },
+  "62a1863059b14825ee011fcb9b43bdfc": {
+   "id": "62a1863059b14825ee011fcb9b43bdfc",
+   "company": "Satair (an Airbus Services Company)",
+   "role": "#mair2027 Stress Methods F&dt Internship",
+   "location": "Getafe Area"
+  },
+  "0d7a8ee7f44afb67e052d8a78c44feb2": {
+   "id": "0d7a8ee7f44afb67e052d8a78c44feb2",
+   "company": "Satair (an Airbus Services Company)",
+   "role": "#mair2027 Stress Methods Internship",
+   "location": "Getafe Area"
+  },
+  "652280b7fff7f66ea1eaa1883145811c": {
+   "id": "652280b7fff7f66ea1eaa1883145811c",
+   "company": "Satair (an Airbus Services Company)",
+   "role": "#discover I 2027-2028 Data Analytics For Sa Internship",
+   "location": "Getafe Area"
+  },
+  "b9e22738f372cc3ac16918dfd2c5b632": {
+   "id": "b9e22738f372cc3ac16918dfd2c5b632",
+   "company": "Satair (an Airbus Services Company)",
+   "role": "#discover I 2027-2028 Production Support A350 S19 Line 1 Internship",
+   "location": "Getafe +1"
+  },
+  "b37b924cdb3fbd6fa76f02590c39da7f": {
+   "id": "b37b924cdb3fbd6fa76f02590c39da7f",
+   "company": "Satair (an Airbus Services Company)",
+   "role": "#discover I 2027-2028 Systems Installation Intern",
+   "location": "Madrid"
+  },
+  "7bd4a20446cbaed12b6e4264781525f8": {
+   "id": "7bd4a20446cbaed12b6e4264781525f8",
+   "company": "SAS",
+   "role": "Technical Consultant Intern/ Careerstart Internship Program 2027",
+   "location": "Madrid"
+  },
+  "ced09c14fe4bc8c69d41ca95b68d7ca6": {
+   "id": "ced09c14fe4bc8c69d41ca95b68d7ca6",
+   "company": "SAS",
+   "role": "Analytical Consultant Intern/ Careerstart Internship Program 2027",
+   "location": "Madrid"
+  },
+  "d1a81cf8ca3b8ee48b39abe7277f7dfe": {
+   "id": "d1a81cf8ca3b8ee48b39abe7277f7dfe",
+   "company": "Four Seasons Hotels and Resorts",
+   "role": "Housekeeping Intern - Four Seasons Resort Mallorca At Formentor (season 2027)",
+   "location": "Illes Balears"
+  },
+  "35024d739c78ba5f62e865201024e1e1": {
+   "id": "35024d739c78ba5f62e865201024e1e1",
+   "company": "Ernst & Young",
+   "role": "Prácticas Comunicación Externa",
+   "location": "Madrid"
+  },
   "2431c3bebde62f62d759374313ec92cb": {
    "id": "2431c3bebde62f62d759374313ec92cb",
    "company": "dacia",
@@ -414,72 +480,6 @@
    "id": "053ead1ab2ef8b6d9b7bcdda7e2d5b21",
    "company": "Delivery Hero (foodpanda)",
    "role": "Category Management Intern Groceries Spain",
-   "location": "Madrid"
-  },
-  "f5abed52f472464e492f83e061821cd0": {
-   "id": "f5abed52f472464e492f83e061821cd0",
-   "company": "Verisure S.A.",
-   "role": "Platform Services & Solutions Intern",
-   "location": "Pozuelo De AlarcóN +1"
-  },
-  "e028b8438e69cd8f9282ec78ff5caea8": {
-   "id": "e028b8438e69cd8f9282ec78ff5caea8",
-   "company": "workwide.es",
-   "role": "Business Operations Intern - (french Speaker)",
-   "location": "Lisbon"
-  },
-  "d5fd1af32e2ef35284d7bb24eb0f416c": {
-   "id": "d5fd1af32e2ef35284d7bb24eb0f416c",
-   "company": "Verisure S.A.",
-   "role": "Verisure Internship Programme",
-   "location": "Madrid"
-  },
-  "828583bab377202e563fc45336f03e44": {
-   "id": "828583bab377202e563fc45336f03e44",
-   "company": "Satair (an Airbus Services Company)",
-   "role": "#discover I 2027-2028 Generation And Management Of Ac Icds Using Ai Technology Intern",
-   "location": "Madrid"
-  },
-  "ec314b1c1af426c7f418826259d707d6": {
-   "id": "ec314b1c1af426c7f418826259d707d6",
-   "company": "Levata",
-   "role": "People Operations & Analytics Intern",
-   "location": "Madrid"
-  },
-  "6465ca164c1b57de660c1e68b5c8b405": {
-   "id": "6465ca164c1b57de660c1e68b5c8b405",
-   "company": "Zoomo",
-   "role": "Operations Intern",
-   "location": "Madrid"
-  },
-  "fbdac795af677ed8a0eb204f0d2779d7": {
-   "id": "fbdac795af677ed8a0eb204f0d2779d7",
-   "company": "Takeda UK",
-   "role": "Coordination Intern",
-   "location": "Madrid +1"
-  },
-  "b7512b244dc4ff1b0e951f5649baf021": {
-   "id": "b7512b244dc4ff1b0e951f5649baf021",
-   "company": "Testia",
-   "role": "#discover / 2027-2028 Electromagnetic Engineer For Material Characterization And Rcs Measurements Intern",
-   "location": "Madrid"
-  },
-  "3ea7995ac685cedd15c2367a12c4d1c1": {
-   "id": "3ea7995ac685cedd15c2367a12c4d1c1",
-   "company": "Testia",
-   "role": "#discover I 2027-2028 Health Management And Predictive Analytics Engineer Internship",
-   "location": "Getafe Area"
-  },
-  "d406edb84f7a71147142b95069c91e6e": {
-   "id": "d406edb84f7a71147142b95069c91e6e",
-   "company": "Testia",
-   "role": "#discover I 2027-2028 A350 Wlc Performance Support Internship",
-   "location": "Madrid"
-  },
-  "afaf4ac68ef146cba23bff2dd7c8c846": {
-   "id": "afaf4ac68ef146cba23bff2dd7c8c846",
-   "company": "Acciona",
-   "role": "Beca Desarrollo Aplicaciones .net",
    "location": "Madrid"
   },
   "8b6343c11042290029cb7e77ce1474c4": {
@@ -1460,12 +1460,6 @@
    "role": "Data & Insights",
    "location": "Spain"
   },
-  "d9a22bb89162ca2512946570bf28b12c": {
-   "id": "d9a22bb89162ca2512946570bf28b12c",
-   "company": "Zurich Insurance UK",
-   "role": "Data Analyst / Data Engineer (commercial Insurance)",
-   "location": "Barcelona"
-  },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
    "id": "17604ff8bcbbf94b5013ecf41d4e122f",
    "company": "Alignerr",
@@ -1567,18 +1561,6 @@
    "company": "Ernst & Young",
    "role": "Prácticas Asesoramiento Financiero",
    "location": "Madrid"
-  },
-  "6a0d3ffe49a15d48bfc1e14303b94f1c": {
-   "id": "6a0d3ffe49a15d48bfc1e14303b94f1c",
-   "company": "Zurich Insurance UK",
-   "role": "Business Analyst Intern",
-   "location": "Barcelona"
-  },
-  "72221daadf09f2b0caade420e5140f17": {
-   "id": "72221daadf09f2b0caade420e5140f17",
-   "company": "Zurich Insurance UK",
-   "role": "Servicenow Business Analyst Intern",
-   "location": "Barcelona"
   },
   "b396576cb4041ef7a74199e5a6fa4f6a": {
    "id": "b396576cb4041ef7a74199e5a6fa4f6a",
@@ -2594,16 +2576,22 @@
    "role": "Técnico/a Instalador/a De Electrodomésticos Y Televisores A Domicilio Madrid.",
    "location": "Madrid"
   },
+  "af4bc7ff092af77d9c91010c55b36c60": {
+   "id": "af4bc7ff092af77d9c91010c55b36c60",
+   "company": "Capri Holdings Limited",
+   "role": "Sales Associate",
+   "location": "Barcelona"
+  },
+  "e7fdad329f4c690f25439ce82914acc7": {
+   "id": "e7fdad329f4c690f25439ce82914acc7",
+   "company": "Levi Strauss & Co.",
+   "role": "Sales Stylist 10h Lfo La Roca",
+   "location": "Barcelona"
+  },
   "050a9c347983c8a81fad927fcb6034fa": {
    "id": "050a9c347983c8a81fad927fcb6034fa",
    "company": "Salomon",
    "role": "Asesor-a De Ventas / Sales Associates W/m - 16h",
-   "location": "Barcelona"
-  },
-  "422e63fad96420729eb65a2583b44988": {
-   "id": "422e63fad96420729eb65a2583b44988",
-   "company": "Levi Strauss & Co.",
-   "role": "Sales Stylist 10h Lfo La Roca",
    "location": "Barcelona"
   },
   "147f7f4fd25f2eed0d44d53b99e2364a": {
@@ -3068,12 +3056,6 @@
    "role": "Sales Associate",
    "location": "Barcelona"
   },
-  "a57ef68d447be059329390ef9688e89f": {
-   "id": "a57ef68d447be059329390ef9688e89f",
-   "company": "JYSK",
-   "role": "Vendedor/a",
-   "location": "Barcelona"
-  },
   "2e3e96f04ac8fa4de8152e4cd31702ff": {
    "id": "2e3e96f04ac8fa4de8152e4cd31702ff",
    "company": "Amplifon",
@@ -3247,12 +3229,6 @@
    "company": "Mt",
    "role": "Communication And Administrative Coordinator",
    "location": "Barcelona"
-  },
-  "5751ccbc53b48dbeb117d9fa20463513": {
-   "id": "5751ccbc53b48dbeb117d9fa20463513",
-   "company": "Colegio CEU",
-   "role": "Asistente Administrativo",
-   "location": "Madrid"
   }
  }
 }
