@@ -1,7 +1,37 @@
 {
- "asOf": "2026-12-01",
- "count": 538,
+ "asOf": "2026-12-02",
+ "count": 536,
  "jobs": {
+  "d4a07d975dddeaa5a45ad2c35103f739": {
+   "id": "d4a07d975dddeaa5a45ad2c35103f739",
+   "company": "SAP SE",
+   "role": "Diploma Student / Intern",
+   "location": "Barcelona"
+  },
+  "802018eb6ddf4960f7fc02d50af417b4": {
+   "id": "802018eb6ddf4960f7fc02d50af417b4",
+   "company": "Airbus",
+   "role": "Discover I 2027-2028 A330 Chief Engineer Office Internship",
+   "location": "Madrid"
+  },
+  "d1774c35b44ffbcc4a36b69669930bd1": {
+   "id": "d1774c35b44ffbcc4a36b69669930bd1",
+   "company": "Zurich Insurance Company Ltd",
+   "role": "Data Management Compliance Intern",
+   "location": "Spain"
+  },
+  "110bb721559f979cf3f824e2f6611b23": {
+   "id": "110bb721559f979cf3f824e2f6611b23",
+   "company": "BARCELO CORPORACION EMPRESARIAL SA",
+   "role": "Prácticas Expansión Corporativa",
+   "location": "Motta +1"
+  },
+  "f0c8edc8dab33579929f092dca8fb592": {
+   "id": "f0c8edc8dab33579929f092dca8fb592",
+   "company": "VIE-INDIA",
+   "role": "#discover 2027-2028 Maintenance Support To New Production Line In Illescas Plant Internship",
+   "location": "Madrid"
+  },
   "f06194e437468457b1ad7f0f2bccbf1e": {
    "id": "f06194e437468457b1ad7f0f2bccbf1e",
    "company": "Zurich Insurance UK",
@@ -452,41 +482,17 @@
    "role": "#discover I 2027-2028 Mro Integration Intern",
    "location": "Madrid"
   },
-  "63fa371b4ea30896f682332fe8d5331c": {
-   "id": "63fa371b4ea30896f682332fe8d5331c",
-   "company": "Ferrovial SE",
-   "role": "Digital Strategy Internship",
-   "location": "Madrid +1"
-  },
-  "4ac153940a8ddd4661262dd7091c0fd9": {
-   "id": "4ac153940a8ddd4661262dd7091c0fd9",
-   "company": "HP Inc.",
-   "role": "Data & Ai Intern - Intelligent Operations",
-   "location": "Barcelona +1"
-  },
-  "8391651c85598b830c19589db93ac0d9": {
-   "id": "8391651c85598b830c19589db93ac0d9",
-   "company": "ALSO Holding AG",
-   "role": "Financial Controller Internship",
-   "location": "Madrid"
-  },
-  "324cac426997d030d412c6272d3c602a": {
-   "id": "324cac426997d030d412c6272d3c602a",
-   "company": "Keysight Technologies",
-   "role": "Customer Service Intern",
-   "location": "Keysight"
-  },
-  "053ead1ab2ef8b6d9b7bcdda7e2d5b21": {
-   "id": "053ead1ab2ef8b6d9b7bcdda7e2d5b21",
-   "company": "Delivery Hero (foodpanda)",
-   "role": "Category Management Intern Groceries Spain",
-   "location": "Madrid"
-  },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
    "company": "Jobgether",
    "role": "Graduate Software Engineer, Open Source And Linux, Canonical Ubuntu",
    "location": "Spain"
+  },
+  "4c91f4e6c9631813632355cb33fea869": {
+   "id": "4c91f4e6c9631813632355cb33fea869",
+   "company": "Dover Fueling Solutions",
+   "role": "Data Engineer & Programmer",
+   "location": "2ª Planta"
   },
   "aa1d26089ccae327d26a768ff4478392": {
    "id": "aa1d26089ccae327d26a768ff4478392",
@@ -956,17 +962,11 @@
    "role": "Desarrollador/a Software Java Y Criptografía / Madrid - Híbrido",
    "location": "Madrid"
   },
-  "7340e8c90a9c19da8d39d4336faf3c0c": {
-   "id": "7340e8c90a9c19da8d39d4336faf3c0c",
-   "company": "minsait",
-   "role": "Desarrollador/a Software Java Y Criptografía / Madrid - Híbrido",
-   "location": "Madrid"
-  },
-  "8d0036f8924e4a014f52eb37668a6107": {
-   "id": "8d0036f8924e4a014f52eb37668a6107",
-   "company": "Indra",
-   "role": "Ingeniero/a De Desarrollo Software C++",
-   "location": "Madrid"
+  "4ce96410db232b03f07da86d6f9f9692": {
+   "id": "4ce96410db232b03f07da86d6f9f9692",
+   "company": "Merkle",
+   "role": "Junior Java Software Engineer Community (Spain)",
+   "location": "Barcelona"
   },
   "52a582d0ce34c503e77dffa3f3637111": {
    "id": "52a582d0ce34c503e77dffa3f3637111",
@@ -1454,12 +1454,6 @@
    "role": "Data Analyst",
    "location": "Madrid"
   },
-  "0cafcd0c3befb298d7ede00f8a721b6a": {
-   "id": "0cafcd0c3befb298d7ede00f8a721b6a",
-   "company": "Jobgether",
-   "role": "Data & Insights",
-   "location": "Spain"
-  },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
    "id": "17604ff8bcbbf94b5013ecf41d4e122f",
    "company": "Alignerr",
@@ -1555,12 +1549,6 @@
    "company": "Zurich Insurance Company Ltd",
    "role": "Servicenow Business Analyst Intern",
    "location": "Barcelona"
-  },
-  "e12d8709858af9dcdab0f2a6c875056e": {
-   "id": "e12d8709858af9dcdab0f2a6c875056e",
-   "company": "Ernst & Young",
-   "role": "Prácticas Asesoramiento Financiero",
-   "location": "Madrid"
   },
   "b396576cb4041ef7a74199e5a6fa4f6a": {
    "id": "b396576cb4041ef7a74199e5a6fa4f6a",
@@ -2066,17 +2054,17 @@
    "role": "Consultor/a Sap",
    "location": "ES"
   },
-  "bf12d764436552c7a1d5cbdb33d77c70": {
-   "id": "bf12d764436552c7a1d5cbdb33d77c70",
-   "company": "DXC Technology",
-   "role": "It Analista Funcional Sector Asegurador",
+  "514e0c4f0499f2df6d4e89d9c6ffe86f": {
+   "id": "514e0c4f0499f2df6d4e89d9c6ffe86f",
+   "company": "Merkle",
+   "role": "Beca Growth & Business Analyst",
    "location": "Barcelona"
   },
-  "22a2a7327a64f2570ae979b6fd76bea3": {
-   "id": "22a2a7327a64f2570ae979b6fd76bea3",
-   "company": "SGS Australia Pty Ltd",
-   "role": "Business Analyst",
-   "location": "Madrid"
+  "415198cd869c31e4a306e0620e0a1723": {
+   "id": "415198cd869c31e4a306e0620e0a1723",
+   "company": "Setesca",
+   "role": "Consultor/a Business Central",
+   "location": "Barcelona"
   },
   "bb247d5d802c92ddb912ff6f34242412": {
    "id": "bb247d5d802c92ddb912ff6f34242412",
@@ -2095,6 +2083,12 @@
    "company": "Thermo Fisher Scientific",
    "role": "Assistant CRA",
    "location": "Barcelona +1"
+  },
+  "787c73b8de6d515e964a6b0694c62356": {
+   "id": "787c73b8de6d515e964a6b0694c62356",
+   "company": "KONE GmbH",
+   "role": "Técnico/a De Mantenimiento De Ascensores - Barcelona",
+   "location": "Barcelona"
   },
   "d05864a11588d4ca48f41d96b91b9dc3": {
    "id": "d05864a11588d4ca48f41d96b91b9dc3",
@@ -2570,11 +2564,23 @@
    "role": "Field Service Technician M/f/d",
    "location": "Madrid"
   },
-  "77b638d002bd340c05ab39af3aa8654f": {
-   "id": "77b638d002bd340c05ab39af3aa8654f",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Técnico/a Instalador/a De Electrodomésticos Y Televisores A Domicilio Madrid.",
-   "location": "Madrid"
+  "c0b1830b0d1f11f7c921305900c35c41": {
+   "id": "c0b1830b0d1f11f7c921305900c35c41",
+   "company": "VF Corporation",
+   "role": "Vendedores/as Vans - Barcelona",
+   "location": "Barcelona"
+  },
+  "f485b1fd0a6a91e76977d40ca41d55c1": {
+   "id": "f485b1fd0a6a91e76977d40ca41d55c1",
+   "company": "VF Corporation",
+   "role": "Vendedor/a",
+   "location": "Barcelona"
+  },
+  "24bfd55c407f54c63739de71ccdf5b0d": {
+   "id": "24bfd55c407f54c63739de71ccdf5b0d",
+   "company": "VF Corporation",
+   "role": "Vendedor/a 16h Eastpak - Barcelona",
+   "location": "Barcelona"
   },
   "af4bc7ff092af77d9c91010c55b36c60": {
    "id": "af4bc7ff092af77d9c91010c55b36c60",
@@ -3036,24 +3042,6 @@
    "id": "d56c262cef272eabd45b17f39814bfb3",
    "company": "IKEA",
    "role": "Vendedor/a Tiempo Parcial / Ikea Hospitalet",
-   "location": "Barcelona"
-  },
-  "6f1c938709d1d89638fafeabe9a91a33": {
-   "id": "6f1c938709d1d89638fafeabe9a91a33",
-   "company": "Swarovski Australia",
-   "role": "Dependiente/a (campaña Part Time 20h) - La Roca",
-   "location": "Barcelona"
-  },
-  "02fe84f96801cd39e98af192c363298e": {
-   "id": "02fe84f96801cd39e98af192c363298e",
-   "company": "OTB S.p.A",
-   "role": "Client Advisor Madrid Boutique",
-   "location": "Madrid"
-  },
-  "62d607bde1609e43058d30a3f581210d": {
-   "id": "62d607bde1609e43058d30a3f581210d",
-   "company": "EssilorLuxottica SA",
-   "role": "Sales Associate",
    "location": "Barcelona"
   },
   "2e3e96f04ac8fa4de8152e4cd31702ff": {

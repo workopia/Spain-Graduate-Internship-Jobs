@@ -3890,4 +3890,19 @@
 <tr><td>Levi Strauss & Co.</td><td>Sales Stylist 10h Lfo La Roca</td><td>Barcelona</td><td>2026-12-01</td></tr>
 <tr><td>JYSK</td><td>Vendedor/a</td><td>Barcelona</td><td>2026-12-01</td></tr>
 <tr><td>Colegio CEU</td><td>Asistente Administrativo</td><td>Madrid</td><td>2026-12-01</td></tr>
+<tr><td>Ferrovial SE</td><td>Digital Strategy Internship</td><td>Madrid +1</td><td>2026-12-02</td></tr>
+<tr><td>HP Inc.</td><td>Data & Ai Intern - Intelligent Operations</td><td>Barcelona +1</td><td>2026-12-02</td></tr>
+<tr><td>ALSO Holding AG</td><td>Financial Controller Internship</td><td>Madrid</td><td>2026-12-02</td></tr>
+<tr><td>Keysight Technologies</td><td>Customer Service Intern</td><td>Keysight</td><td>2026-12-02</td></tr>
+<tr><td>Delivery Hero (foodpanda)</td><td>Category Management Intern Groceries Spain</td><td>Madrid</td><td>2026-12-02</td></tr>
+<tr><td>minsait</td><td>Desarrollador/a Software Java Y Criptografía / Madrid - Híbrido</td><td>Madrid</td><td>2026-12-02</td></tr>
+<tr><td>Indra</td><td>Ingeniero/a De Desarrollo Software C++</td><td>Madrid</td><td>2026-12-02</td></tr>
+<tr><td>Jobgether</td><td>Data & Insights</td><td>Spain</td><td>2026-12-02</td></tr>
+<tr><td>Ernst & Young</td><td>Prácticas Asesoramiento Financiero</td><td>Madrid</td><td>2026-12-02</td></tr>
+<tr><td>DXC Technology</td><td>It Analista Funcional Sector Asegurador</td><td>Barcelona</td><td>2026-12-02</td></tr>
+<tr><td>SGS Australia Pty Ltd</td><td>Business Analyst</td><td>Madrid</td><td>2026-12-02</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Técnico/a Instalador/a De Electrodomésticos Y Televisores A Domicilio Madrid.</td><td>Madrid</td><td>2026-12-02</td></tr>
+<tr><td>Swarovski Australia</td><td>Dependiente/a (campaña Part Time 20h) - La Roca</td><td>Barcelona</td><td>2026-12-02</td></tr>
+<tr><td>OTB S.p.A</td><td>Client Advisor Madrid Boutique</td><td>Madrid</td><td>2026-12-02</td></tr>
+<tr><td>EssilorLuxottica SA</td><td>Sales Associate</td><td>Barcelona</td><td>2026-12-02</td></tr>
 </table>
