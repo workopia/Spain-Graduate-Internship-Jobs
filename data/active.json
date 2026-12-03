@@ -1,7 +1,73 @@
 {
- "asOf": "2026-12-02",
- "count": 536,
+ "asOf": "2026-12-03",
+ "count": 534,
  "jobs": {
+  "c006da451586873ebd3919d9f530ada4": {
+   "id": "c006da451586873ebd3919d9f530ada4",
+   "company": "VIE-INDIA",
+   "role": "#discover I 2027-2028 Production Support A330 Htp Internship",
+   "location": "Getafe Area"
+  },
+  "e1efacc00e5884b4144acb35afdad24f": {
+   "id": "e1efacc00e5884b4144acb35afdad24f",
+   "company": "VIE-INDIA",
+   "role": "#discover I 2027-2028 Engineering Services Procurement Internship",
+   "location": "Getafe +1"
+  },
+  "1f5627b12f4fde9d0551f3b33b5eb7a6": {
+   "id": "1f5627b12f4fde9d0551f3b33b5eb7a6",
+   "company": "VIE-INDIA",
+   "role": "#discover I 2027/2028 Production Support Internship",
+   "location": "Madrid"
+  },
+  "869c8ffccafc1621ce8da1d0803fb1fe": {
+   "id": "869c8ffccafc1621ce8da1d0803fb1fe",
+   "company": "SAP SE",
+   "role": "Student / Intern",
+   "location": "Barcelona +1"
+  },
+  "50e9c72a4e4c71da56555fc96a0f3b11": {
+   "id": "50e9c72a4e4c71da56555fc96a0f3b11",
+   "company": "Ernst & Young Global Ltd",
+   "role": "Prácticas Comunicación Externa",
+   "location": "Madrid"
+  },
+  "a6fc99b479e4b073dfc2a9df9e04aebc": {
+   "id": "a6fc99b479e4b073dfc2a9df9e04aebc",
+   "company": "JL",
+   "role": "Intern, Real Estate Investment Banking",
+   "location": "Madrid"
+  },
+  "62beb1223403daf0e94a8dc094b656db": {
+   "id": "62beb1223403daf0e94a8dc094b656db",
+   "company": "SIX",
+   "role": "Barcelona Margins Management & Payments Internship",
+   "location": "Barcelona +1"
+  },
+  "76b44129f7e549c4ab2e1e6952cd65f2": {
+   "id": "76b44129f7e549c4ab2e1e6952cd65f2",
+   "company": "Boston Scientific Foundation Inc",
+   "role": "Rhythm Management Process & Programs Intern",
+   "location": "Madrid"
+  },
+  "938c74f656581c594119060ed22d1aaa": {
+   "id": "938c74f656581c594119060ed22d1aaa",
+   "company": "GE Vernova",
+   "role": "Intern",
+   "location": "Madrid +1"
+  },
+  "dbe657f3c225c4f0d8291f89e7defb04": {
+   "id": "dbe657f3c225c4f0d8291f89e7defb04",
+   "company": "164",
+   "role": "Beca Industrialización",
+   "location": "Barcelona"
+  },
+  "6e96ddf46def4d32c68b48e42ed09ed8": {
+   "id": "6e96ddf46def4d32c68b48e42ed09ed8",
+   "company": "Delivery Hero (foodpanda)",
+   "role": "Intern Catalog Content Global Hq",
+   "location": "Barcelona"
+  },
   "d4a07d975dddeaa5a45ad2c35103f739": {
    "id": "d4a07d975dddeaa5a45ad2c35103f739",
    "company": "SAP SE",
@@ -416,77 +482,17 @@
    "role": "#discover I 2027 Aircrafts In-service & Components Data Management Internship",
    "location": "Sevilla Area"
   },
-  "410c5e428f5392a5783e167074336489": {
-   "id": "410c5e428f5392a5783e167074336489",
-   "company": "Airbus Operations SL",
-   "role": "#discover I 2027-2028 Internship Capex Planning Support",
-   "location": "Madrid"
-  },
-  "438aeff69e9888aa83ad32fa41ec642f": {
-   "id": "438aeff69e9888aa83ad32fa41ec642f",
-   "company": "Testia",
-   "role": "#discover I 2027/2028 Supply Chain Illescas Internship",
-   "location": "Illescas +1"
-  },
-  "a6332d6cda335af7ab26e767d598328d": {
-   "id": "a6332d6cda335af7ab26e767d598328d",
-   "company": "Testia",
-   "role": "#discover I 2027/2028 Planning & Scheduling Internship",
-   "location": "Getafe +1"
-  },
-  "2beba18cb40bcf6ea7422005a2e93a51": {
-   "id": "2beba18cb40bcf6ea7422005a2e93a51",
-   "company": "Testia",
-   "role": "#discover I 2027-2028 Operational Excellence Internship",
-   "location": "Cadiz Area"
-  },
-  "7628fd081f53ee47da8eec5df0f363cb": {
-   "id": "7628fd081f53ee47da8eec5df0f363cb",
-   "company": "Testia",
-   "role": "#discover I 2027-2028 Rear Fuselage & Empennage Buyer Intern",
-   "location": "Getafe Area"
-  },
-  "649da8d1366dfc6cf509eee25d5a864c": {
-   "id": "649da8d1366dfc6cf509eee25d5a864c",
-   "company": "Testia",
-   "role": "#discover I 2027-2028 Industrial Maintenance Intern",
-   "location": "Madrid"
-  },
-  "457cfcc6b5f8c69bc09d53f43d79ee6d": {
-   "id": "457cfcc6b5f8c69bc09d53f43d79ee6d",
-   "company": "Testia",
-   "role": "#discover I 2027-2028 Aerodynamics Intern",
-   "location": "Madrid"
-  },
-  "ad7c5bd5d5e1ba35bb1c04341d6e6eb9": {
-   "id": "ad7c5bd5d5e1ba35bb1c04341d6e6eb9",
-   "company": "Airbus Helicopters España, SA",
-   "role": "#beca Ahe - Comercial Programas H135 Y Pso Albacete",
-   "location": "Albacete"
-  },
-  "905bcf5b15e6a19f6d0181d72341be26": {
-   "id": "905bcf5b15e6a19f6d0181d72341be26",
-   "company": "Airbus Helicopters España, SA",
-   "role": "#beca Ahe - Training Office (type Rating Helicopters)",
-   "location": "Albacete"
-  },
-  "4085ead15c28c322474202e46b5f7417": {
-   "id": "4085ead15c28c322474202e46b5f7417",
-   "company": "Testia",
-   "role": "#discover I 2027-2028 Manufacturing Engineering Htp Internship",
-   "location": "Getafe Area"
-  },
-  "d41fc782af7c86e153bfd291306b63c6": {
-   "id": "d41fc782af7c86e153bfd291306b63c6",
-   "company": "Testia",
-   "role": "#discover I 2027-2028 Mro Integration Intern",
-   "location": "Madrid"
-  },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
    "company": "Jobgether",
    "role": "Graduate Software Engineer, Open Source And Linux, Canonical Ubuntu",
    "location": "Spain"
+  },
+  "745d8818895c212f7e92d02621c4f7ad": {
+   "id": "745d8818895c212f7e92d02621c4f7ad",
+   "company": "minsait",
+   "role": "Critical Software Verification Engineer. Remote",
+   "location": "Es"
   },
   "4c91f4e6c9631813632355cb33fea869": {
    "id": "4c91f4e6c9631813632355cb33fea869",
@@ -962,11 +968,11 @@
    "role": "Desarrollador/a Software Java Y Criptografía / Madrid - Híbrido",
    "location": "Madrid"
   },
-  "4ce96410db232b03f07da86d6f9f9692": {
-   "id": "4ce96410db232b03f07da86d6f9f9692",
-   "company": "Merkle",
-   "role": "Junior Java Software Engineer Community (Spain)",
-   "location": "Barcelona"
+  "2e5dbcabff02c85a462df8a20b9551c9": {
+   "id": "2e5dbcabff02c85a462df8a20b9551c9",
+   "company": "Kapres Technology",
+   "role": "Becario/a En Inteligencia Artificial Y Transformación Digital",
+   "location": "Madrid"
   },
   "52a582d0ce34c503e77dffa3f3637111": {
    "id": "52a582d0ce34c503e77dffa3f3637111",
@@ -1434,24 +1440,6 @@
    "id": "88a146b56a128ce85af2547648c19ac6",
    "company": "Halfspace ApS",
    "role": "Ai Software Engineer / Spain",
-   "location": "Madrid"
-  },
-  "d49167b62c14190f05715ca43bf419c9": {
-   "id": "d49167b62c14190f05715ca43bf419c9",
-   "company": "Avolta",
-   "role": "Global Data Scientist Specialist",
-   "location": "Madrid"
-  },
-  "9dff5d59faa4571d44a549bfc819920f": {
-   "id": "9dff5d59faa4571d44a549bfc819920f",
-   "company": "Avanade",
-   "role": "Ingeniero/a Técnico Copilot Studios Y Power Platform",
-   "location": "Madrid"
-  },
-  "f0db32f47ea572289d4a12f690534d9a": {
-   "id": "f0db32f47ea572289d4a12f690534d9a",
-   "company": "SIX",
-   "role": "Data Analyst",
    "location": "Madrid"
   },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
@@ -2564,6 +2552,30 @@
    "role": "Field Service Technician M/f/d",
    "location": "Madrid"
   },
+  "4bed8f48bf33c7709029b284c8a5aadc": {
+   "id": "4bed8f48bf33c7709029b284c8a5aadc",
+   "company": "Capri Holdings Limited",
+   "role": "Sales Associate",
+   "location": "Barcelona"
+  },
+  "c9e1a1e2f836dfd4c0b1258c5bedb194": {
+   "id": "c9e1a1e2f836dfd4c0b1258c5bedb194",
+   "company": "Capri Holdings Limited",
+   "role": "Sales Associate La Roca Men",
+   "location": "Barcelona"
+  },
+  "4586cc7ec25da03aece8c1b2daff3cfb": {
+   "id": "4586cc7ec25da03aece8c1b2daff3cfb",
+   "company": "obramat.es",
+   "role": "Almacen Majadahonda_vendedor/a Madera",
+   "location": "Madrid"
+  },
+  "77aec83df04a8f2dba87e203bdfc3c3b": {
+   "id": "77aec83df04a8f2dba87e203bdfc3c3b",
+   "company": "H&M",
+   "role": "Sales Advisor /c.c Parque Corredor Madrid / Part Time24h / Temporal",
+   "location": "Salamanca"
+  },
   "c0b1830b0d1f11f7c921305900c35c41": {
    "id": "c0b1830b0d1f11f7c921305900c35c41",
    "company": "VF Corporation",
@@ -2580,12 +2592,6 @@
    "id": "24bfd55c407f54c63739de71ccdf5b0d",
    "company": "VF Corporation",
    "role": "Vendedor/a 16h Eastpak - Barcelona",
-   "location": "Barcelona"
-  },
-  "af4bc7ff092af77d9c91010c55b36c60": {
-   "id": "af4bc7ff092af77d9c91010c55b36c60",
-   "company": "Capri Holdings Limited",
-   "role": "Sales Associate",
    "location": "Barcelona"
   },
   "e7fdad329f4c690f25439ce82914acc7": {
@@ -3025,24 +3031,6 @@
    "company": "Levis Media",
    "role": "Sales Stylist 25h Levis Callao",
    "location": "Madrid"
-  },
-  "b0615d0c354eb8f5c0e7b87a3410a8a9": {
-   "id": "b0615d0c354eb8f5c0e7b87a3410a8a9",
-   "company": "Temporing",
-   "role": "Mozo/a Almacén - Gavà",
-   "location": "Barcelona"
-  },
-  "bd849f48514ee2e8bf492dc1d981269d": {
-   "id": "bd849f48514ee2e8bf492dc1d981269d",
-   "company": "IKEA",
-   "role": "Vendedor/a / 16 Hrs, Indefinido, Ikea La Vaguada (madrid)",
-   "location": "Madrid"
-  },
-  "d56c262cef272eabd45b17f39814bfb3": {
-   "id": "d56c262cef272eabd45b17f39814bfb3",
-   "company": "IKEA",
-   "role": "Vendedor/a Tiempo Parcial / Ikea Hospitalet",
-   "location": "Barcelona"
   },
   "2e3e96f04ac8fa4de8152e4cd31702ff": {
    "id": "2e3e96f04ac8fa4de8152e4cd31702ff",

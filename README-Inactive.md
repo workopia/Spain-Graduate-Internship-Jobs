@@ -3905,4 +3905,23 @@
 <tr><td>Swarovski Australia</td><td>Dependiente/a (campaña Part Time 20h) - La Roca</td><td>Barcelona</td><td>2026-12-02</td></tr>
 <tr><td>OTB S.p.A</td><td>Client Advisor Madrid Boutique</td><td>Madrid</td><td>2026-12-02</td></tr>
 <tr><td>EssilorLuxottica SA</td><td>Sales Associate</td><td>Barcelona</td><td>2026-12-02</td></tr>
+<tr><td>Airbus Operations SL</td><td>#discover I 2027-2028 Internship Capex Planning Support</td><td>Madrid</td><td>2026-12-03</td></tr>
+<tr><td>Testia</td><td>#discover I 2027/2028 Supply Chain Illescas Internship</td><td>Illescas +1</td><td>2026-12-03</td></tr>
+<tr><td>Testia</td><td>#discover I 2027/2028 Planning & Scheduling Internship</td><td>Getafe +1</td><td>2026-12-03</td></tr>
+<tr><td>Testia</td><td>#discover I 2027-2028 Operational Excellence Internship</td><td>Cadiz Area</td><td>2026-12-03</td></tr>
+<tr><td>Testia</td><td>#discover I 2027-2028 Rear Fuselage & Empennage Buyer Intern</td><td>Getafe Area</td><td>2026-12-03</td></tr>
+<tr><td>Testia</td><td>#discover I 2027-2028 Industrial Maintenance Intern</td><td>Madrid</td><td>2026-12-03</td></tr>
+<tr><td>Testia</td><td>#discover I 2027-2028 Aerodynamics Intern</td><td>Madrid</td><td>2026-12-03</td></tr>
+<tr><td>Airbus Helicopters España, SA</td><td>#beca Ahe - Comercial Programas H135 Y Pso Albacete</td><td>Albacete</td><td>2026-12-03</td></tr>
+<tr><td>Airbus Helicopters España, SA</td><td>#beca Ahe - Training Office (type Rating Helicopters)</td><td>Albacete</td><td>2026-12-03</td></tr>
+<tr><td>Testia</td><td>#discover I 2027-2028 Manufacturing Engineering Htp Internship</td><td>Getafe Area</td><td>2026-12-03</td></tr>
+<tr><td>Testia</td><td>#discover I 2027-2028 Mro Integration Intern</td><td>Madrid</td><td>2026-12-03</td></tr>
+<tr><td>Merkle</td><td>Junior Java Software Engineer Community (Spain)</td><td>Barcelona</td><td>2026-12-03</td></tr>
+<tr><td>Avolta</td><td>Global Data Scientist Specialist</td><td>Madrid</td><td>2026-12-03</td></tr>
+<tr><td>Avanade</td><td>Ingeniero/a Técnico Copilot Studios Y Power Platform</td><td>Madrid</td><td>2026-12-03</td></tr>
+<tr><td>SIX</td><td>Data Analyst</td><td>Madrid</td><td>2026-12-03</td></tr>
+<tr><td>Capri Holdings Limited</td><td>Sales Associate</td><td>Barcelona</td><td>2026-12-03</td></tr>
+<tr><td>Temporing</td><td>Mozo/a Almacén - Gavà</td><td>Barcelona</td><td>2026-12-03</td></tr>
+<tr><td>IKEA</td><td>Vendedor/a / 16 Hrs, Indefinido, Ikea La Vaguada (madrid)</td><td>Madrid</td><td>2026-12-03</td></tr>
+<tr><td>IKEA</td><td>Vendedor/a Tiempo Parcial / Ikea Hospitalet</td><td>Barcelona</td><td>2026-12-03</td></tr>
 </table>
