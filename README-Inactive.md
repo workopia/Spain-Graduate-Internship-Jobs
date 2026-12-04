@@ -3924,4 +3924,22 @@
 <tr><td>Temporing</td><td>Mozo/a Almacén - Gavà</td><td>Barcelona</td><td>2026-12-03</td></tr>
 <tr><td>IKEA</td><td>Vendedor/a / 16 Hrs, Indefinido, Ikea La Vaguada (madrid)</td><td>Madrid</td><td>2026-12-03</td></tr>
 <tr><td>IKEA</td><td>Vendedor/a Tiempo Parcial / Ikea Hospitalet</td><td>Barcelona</td><td>2026-12-03</td></tr>
+<tr><td>Nordex SE</td><td>P&c Nacelles Intern (m/f/d)</td><td>Barasoain</td><td>2026-12-04</td></tr>
+<tr><td>Red Bull</td><td>Internship - Trade Marketing Pos (off Premise)</td><td>Madrid</td><td>2026-12-04</td></tr>
+<tr><td>PTC Inc</td><td>Sales Compliance Intern - German Speaker</td><td>Barcelona</td><td>2026-12-04</td></tr>
+<tr><td>AstraZeneca</td><td>Competitive Intelligence Analyst Intern</td><td>Barcelona</td><td>2026-12-04</td></tr>
+<tr><td>HPE</td><td>Digital Sales - Part Time Intern</td><td>Barcelona</td><td>2026-12-04</td></tr>
+<tr><td>Testia</td><td>#discover I 2027 Aircrafts In-service & Components Data Management Internship</td><td>Sevilla Area</td><td>2026-12-04</td></tr>
+<tr><td>Indra group</td><td>Ingeniero/a De Software 5g / 5g Ntn (gnodeb & Ue) - Sector Defensa</td><td>Madrid</td><td>2026-12-04</td></tr>
+<tr><td>Indra group</td><td>Desarrollador/a Software Java Y Criptografía / Madrid - Híbrido</td><td>Madrid</td><td>2026-12-04</td></tr>
+<tr><td>RED Global</td><td>OT Engineer</td><td>Madrid</td><td>2026-12-04</td></tr>
+<tr><td>Halfspace ApS</td><td>Ai Software Engineer / Spain</td><td>Madrid</td><td>2026-12-04</td></tr>
+<tr><td>EssilorLuxottica SA</td><td>Sales Analyst Trainee</td><td>Barcelona</td><td>2026-12-04</td></tr>
+<tr><td>Setesca</td><td>Consultor/a Business Central</td><td>Barcelona</td><td>2026-12-04</td></tr>
+<tr><td>VIE-INDIA</td><td>Tma Aircraft Maintenance Technician (getafe)</td><td>Madrid</td><td>2026-12-04</td></tr>
+<tr><td>VIE-INDIA</td><td>Tma Aircraft Maintenance Technician (base Aerea De Matacán, Salamanca)</td><td>Salamanca</td><td>2026-12-04</td></tr>
+<tr><td>Nilfisk</td><td>Técnico/a De Servicio Postventa – Maquinaria De Limpieza Industrial Y Profesional Barcelona Zona Norte/girona</td><td>Barcelona</td><td>2026-12-04</td></tr>
+<tr><td>Honeywell International Inc.</td><td>Field Service Technician M/f/d</td><td>Madrid</td><td>2026-12-04</td></tr>
+<tr><td>Honeywell 3</td><td>Field Service Technician M/f/d</td><td>Madrid</td><td>2026-12-04</td></tr>
+<tr><td>Mt</td><td>Communication And Administrative Coordinator</td><td>Barcelona</td><td>2026-12-04</td></tr>
 </table>

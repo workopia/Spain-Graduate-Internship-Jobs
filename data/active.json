@@ -1,7 +1,43 @@
 {
- "asOf": "2026-12-03",
- "count": 534,
+ "asOf": "2026-12-04",
+ "count": 531,
  "jobs": {
+  "c87404ca8b090f58c3ac910ecc734161": {
+   "id": "c87404ca8b090f58c3ac910ecc734161",
+   "company": "Aristocrat Technologies",
+   "role": "Gameops Intern (3-month Internship)",
+   "location": "Barcelona +1"
+  },
+  "ae66807c6a99a1dff972ed0e28b90c51": {
+   "id": "ae66807c6a99a1dff972ed0e28b90c51",
+   "company": "Acciona",
+   "role": "Beca Arquitectura",
+   "location": "Madrid"
+  },
+  "0ba635f829795968388f257bea917f0b": {
+   "id": "0ba635f829795968388f257bea917f0b",
+   "company": "Bridgestone EMEA",
+   "role": "Supply Chain Data & Process Improvement Intern",
+   "location": "Madrid"
+  },
+  "7275c623430f4d1af5af775d2e3a1371": {
+   "id": "7275c623430f4d1af5af775d2e3a1371",
+   "company": "Ametller Origen",
+   "role": "Pràctiques Al Departament De Compres",
+   "location": "Olerdola"
+  },
+  "9becb1f44a6fed07488fd16d67b6879c": {
+   "id": "9becb1f44a6fed07488fd16d67b6879c",
+   "company": "Ferrovial SE",
+   "role": "Program, Insights & Inclusion Internship",
+   "location": "Madrid +1"
+  },
+  "7a59a0563921321fc5cd00d11e9b91a8": {
+   "id": "7a59a0563921321fc5cd00d11e9b91a8",
+   "company": "Hyatt Hotels Corporation",
+   "role": "Revenue Trainee (internship)",
+   "location": "Barcelona"
+  },
   "c006da451586873ebd3919d9f530ada4": {
    "id": "c006da451586873ebd3919d9f530ada4",
    "company": "VIE-INDIA",
@@ -446,47 +482,23 @@
    "role": "Hr & Communication Internship",
    "location": "Emilio Vargas 6"
   },
-  "9967fcef945a09bda293ea4afee79d8d": {
-   "id": "9967fcef945a09bda293ea4afee79d8d",
-   "company": "Nordex SE",
-   "role": "P&c Nacelles Intern (m/f/d)",
-   "location": "Barasoain"
-  },
-  "0b9267564b74530307b2ce785c5b71bf": {
-   "id": "0b9267564b74530307b2ce785c5b71bf",
-   "company": "Red Bull",
-   "role": "Internship - Trade Marketing Pos (off Premise)",
-   "location": "Madrid"
-  },
-  "3892ada7af49c20b0d79867337902f44": {
-   "id": "3892ada7af49c20b0d79867337902f44",
-   "company": "PTC Inc",
-   "role": "Sales Compliance Intern - German Speaker",
-   "location": "Barcelona"
-  },
-  "a4dcc13ac69e8b62836f1d8a12aef4cf": {
-   "id": "a4dcc13ac69e8b62836f1d8a12aef4cf",
-   "company": "AstraZeneca",
-   "role": "Competitive Intelligence Analyst Intern",
-   "location": "Barcelona"
-  },
-  "87a3aac8fa5050aba068bf558cf003cc": {
-   "id": "87a3aac8fa5050aba068bf558cf003cc",
-   "company": "HPE",
-   "role": "Digital Sales - Part Time Intern",
-   "location": "Barcelona"
-  },
-  "b7952217214c37f6143ec7889cfb1b71": {
-   "id": "b7952217214c37f6143ec7889cfb1b71",
-   "company": "Testia",
-   "role": "#discover I 2027 Aircrafts In-service & Components Data Management Internship",
-   "location": "Sevilla Area"
-  },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
    "company": "Jobgether",
    "role": "Graduate Software Engineer, Open Source And Linux, Canonical Ubuntu",
    "location": "Spain"
+  },
+  "b102bdb9bb51565e322ed673fc0ad0dd": {
+   "id": "b102bdb9bb51565e322ed673fc0ad0dd",
+   "company": "Atos",
+   "role": "Técnico/a De Soporte Helpdesk Nivel 1",
+   "location": "Barcelona"
+  },
+  "a8ba27ac332b6fe8fa8b63249ee72575": {
+   "id": "a8ba27ac332b6fe8fa8b63249ee72575",
+   "company": "H&M",
+   "role": "Tech Location Support Specialist",
+   "location": "Barcelona"
   },
   "745d8818895c212f7e92d02621c4f7ad": {
    "id": "745d8818895c212f7e92d02621c4f7ad",
@@ -956,16 +968,10 @@
    "role": "Ingeniero/a De Software Aviónico Y Estándares",
    "location": "Madrid"
   },
-  "b18846ab379e1625ad0af00af23530e8": {
-   "id": "b18846ab379e1625ad0af00af23530e8",
-   "company": "Indra group",
-   "role": "Ingeniero/a De Software 5g / 5g Ntn (gnodeb & Ue) - Sector Defensa",
-   "location": "Madrid"
-  },
-  "4a80778b59f58f87717eb4003f611963": {
-   "id": "4a80778b59f58f87717eb4003f611963",
-   "company": "Indra group",
-   "role": "Desarrollador/a Software Java Y Criptografía / Madrid - Híbrido",
+  "29e5f347b7f0374a47640109cb2af0b3": {
+   "id": "29e5f347b7f0374a47640109cb2af0b3",
+   "company": "Celonis",
+   "role": "Intern Ai & Management Consulting (agentic Customer Journey)",
    "location": "Madrid"
   },
   "2e5dbcabff02c85a462df8a20b9551c9": {
@@ -1430,18 +1436,6 @@
    "role": "Data Scientist/data Engineer Junior",
    "location": "Es"
   },
-  "6dd3c902c4f5dcca130a431d789cde5d": {
-   "id": "6dd3c902c4f5dcca130a431d789cde5d",
-   "company": "RED Global",
-   "role": "OT Engineer",
-   "location": "Madrid"
-  },
-  "88a146b56a128ce85af2547648c19ac6": {
-   "id": "88a146b56a128ce85af2547648c19ac6",
-   "company": "Halfspace ApS",
-   "role": "Ai Software Engineer / Spain",
-   "location": "Madrid"
-  },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
    "id": "17604ff8bcbbf94b5013ecf41d4e122f",
    "company": "Alignerr",
@@ -1562,12 +1556,6 @@
    "role": "Technology Consultant: Graduate Opportunities - French, German or Spanish speaking",
    "location": "Barcelona"
   },
-  "bb0567636c608a973cc5c5b90e77dfa9": {
-   "id": "bb0567636c608a973cc5c5b90e77dfa9",
-   "company": "EssilorLuxottica SA",
-   "role": "Sales Analyst Trainee",
-   "location": "Barcelona"
-  },
   "5c6f3e306b61459536abab82adb5fcaf": {
    "id": "5c6f3e306b61459536abab82adb5fcaf",
    "company": "Ubisoft",
@@ -1579,6 +1567,12 @@
    "company": "IQVIA Holdings",
    "role": "His Business Analyst",
    "location": "Valencia +1"
+  },
+  "8ce5f8e5bd4b4712fb90b896d7da7c43": {
+   "id": "8ce5f8e5bd4b4712fb90b896d7da7c43",
+   "company": "AXA UK",
+   "role": "Analista De Negocio L&s_madrid_barcelona",
+   "location": "Madrid +1"
   },
   "b4244be55e3135b0b3971af331283f68": {
    "id": "b4244be55e3135b0b3971af331283f68",
@@ -2048,12 +2042,6 @@
    "role": "Beca Growth & Business Analyst",
    "location": "Barcelona"
   },
-  "415198cd869c31e4a306e0620e0a1723": {
-   "id": "415198cd869c31e4a306e0620e0a1723",
-   "company": "Setesca",
-   "role": "Consultor/a Business Central",
-   "location": "Barcelona"
-  },
   "bb247d5d802c92ddb912ff6f34242412": {
    "id": "bb247d5d802c92ddb912ff6f34242412",
    "company": "TFS HealthScience",
@@ -2071,6 +2059,36 @@
    "company": "Thermo Fisher Scientific",
    "role": "Assistant CRA",
    "location": "Barcelona +1"
+  },
+  "7398a97ab5a1ea8c08a8cb984c78e201": {
+   "id": "7398a97ab5a1ea8c08a8cb984c78e201",
+   "company": "moeveglobal",
+   "role": "Título Del Puesto: Técnico/a De Mantenimiento - Madrid",
+   "location": "Madrid"
+  },
+  "d54debfc1c396cb936bca1c516d146d8": {
+   "id": "d54debfc1c396cb936bca1c516d146d8",
+   "company": "Airbus Operations SL",
+   "role": "Maintenance Engineer",
+   "location": "Madrid"
+  },
+  "6b769c7c4b1b9768beb48fa83393ff39": {
+   "id": "6b769c7c4b1b9768beb48fa83393ff39",
+   "company": "Otis",
+   "role": "Técnico (h/m) De Mantenimiento Temporal Otis Málaga",
+   "location": "Malaga"
+  },
+  "6af9fdfb591c014786a550e8aa674aab": {
+   "id": "6af9fdfb591c014786a550e8aa674aab",
+   "company": "ENGIE ENERGIE SERVICES",
+   "role": "Tecnico/a De Mantenimiento Eléctrico",
+   "location": "Barcelona"
+  },
+  "4fa25b63c1f6de844b504225c8d3a613": {
+   "id": "4fa25b63c1f6de844b504225c8d3a613",
+   "company": "Mercadona",
+   "role": "Auxiliar De Mantenimiento Para Mercadona Online - Málaga",
+   "location": "Malaga"
   },
   "787c73b8de6d515e964a6b0694c62356": {
    "id": "787c73b8de6d515e964a6b0694c62356",
@@ -2520,36 +2538,6 @@
    "id": "1c340391467e172f5e35c057ed086f79",
    "company": "VIE-INDIA",
    "role": "Tma Aircraft Maintenance Technician (base Aerea De Gando)",
-   "location": "Madrid"
-  },
-  "3ed24fee0f9b107743ba7229554d9f33": {
-   "id": "3ed24fee0f9b107743ba7229554d9f33",
-   "company": "VIE-INDIA",
-   "role": "Tma Aircraft Maintenance Technician (getafe)",
-   "location": "Madrid"
-  },
-  "a9dc15bf797550b9cf315000ffb35ee3": {
-   "id": "a9dc15bf797550b9cf315000ffb35ee3",
-   "company": "VIE-INDIA",
-   "role": "Tma Aircraft Maintenance Technician (base Aerea De Matacán, Salamanca)",
-   "location": "Salamanca"
-  },
-  "926725081b8d3c345b80399bb994d3bd": {
-   "id": "926725081b8d3c345b80399bb994d3bd",
-   "company": "Nilfisk",
-   "role": "Técnico/a De Servicio Postventa – Maquinaria De Limpieza Industrial Y Profesional Barcelona Zona Norte/girona",
-   "location": "Barcelona"
-  },
-  "3a4134bc5fc293e6afbb3105d0380228": {
-   "id": "3a4134bc5fc293e6afbb3105d0380228",
-   "company": "Honeywell International Inc.",
-   "role": "Field Service Technician M/f/d",
-   "location": "Madrid"
-  },
-  "7238d63464b2f1d4ab344df3e858518d": {
-   "id": "7238d63464b2f1d4ab344df3e858518d",
-   "company": "Honeywell 3",
-   "role": "Field Service Technician M/f/d",
    "location": "Madrid"
   },
   "4bed8f48bf33c7709029b284c8a5aadc": {
@@ -3199,12 +3187,6 @@
    "company": "Novartis",
    "role": "Value & Access Team Assistant",
    "location": "Madrid DelegacióN"
-  },
-  "ceeba7bcb67cfb6c20795ff21bb9a9ea": {
-   "id": "ceeba7bcb67cfb6c20795ff21bb9a9ea",
-   "company": "Mt",
-   "role": "Communication And Administrative Coordinator",
-   "location": "Barcelona"
   }
  }
 }
