@@ -1,12 +1,48 @@
 {
- "asOf": "2026-12-04",
- "count": 531,
+ "asOf": "2026-12-05",
+ "count": 533,
  "jobs": {
+  "a521da99b274f62516c617d179fbb590": {
+   "id": "a521da99b274f62516c617d179fbb590",
+   "company": "Thunes",
+   "role": "Pricing Intern",
+   "location": "Barcelona"
+  },
+  "8861e89047127d98a7f3e0ee7c32b210": {
+   "id": "8861e89047127d98a7f3e0ee7c32b210",
+   "company": "Sonova",
+   "role": "Customer Experience &amp; Engagement Intern - 9-month Internship (m/f/d)",
+   "location": "Spain"
+  },
+  "802ae615ac1a4ea318f6ac41a98391fd": {
+   "id": "802ae615ac1a4ea318f6ac41a98391fd",
+   "company": "Sonova Group",
+   "role": "Customer Experience & Engagement Intern - 9-month Internship (m/f/d)",
+   "location": "Barcelona"
+  },
+  "6212d69223181c06682ee69085173195": {
+   "id": "6212d69223181c06682ee69085173195",
+   "company": "Delivery Hero (foodpanda)",
+   "role": "Intern Account Manager Regions Spain",
+   "location": "Madrid"
+  },
+  "aa78c76f75470ffc96a2cb2974670066": {
+   "id": "aa78c76f75470ffc96a2cb2974670066",
+   "company": "Fever",
+   "role": "M&a Integration Intern",
+   "location": "Madrid"
+  },
   "c87404ca8b090f58c3ac910ecc734161": {
    "id": "c87404ca8b090f58c3ac910ecc734161",
    "company": "Aristocrat Technologies",
    "role": "Gameops Intern (3-month Internship)",
    "location": "Barcelona +1"
+  },
+  "1515566afb90392a265c003b4ae56437": {
+   "id": "1515566afb90392a265c003b4ae56437",
+   "company": "INNOCV SOLUTIONS",
+   "role": "Video Strategist Internship - Madrid",
+   "location": "Madrid"
   },
   "ae66807c6a99a1dff972ed0e28b90c51": {
    "id": "ae66807c6a99a1dff972ed0e28b90c51",
@@ -446,46 +482,16 @@
    "role": "#discover I 2027-2028 Quality Support & Improvement Getafe Internship",
    "location": "Getafe Area"
   },
-  "0a26a309fa95e42a53a8c116701366e3": {
-   "id": "0a26a309fa95e42a53a8c116701366e3",
-   "company": "Testia",
-   "role": "#discover I 2027-2028 Operational Quality Horizontal Tail Plane Intern",
-   "location": "Madrid"
-  },
-  "827b22cdb9c42247ca344db04832a7ab": {
-   "id": "827b22cdb9c42247ca344db04832a7ab",
-   "company": "Testia",
-   "role": "#discover I 2027/2028 Quality Team (cádiz)- Support To Transformation Project Internship",
-   "location": "CáDiz Area"
-  },
-  "d56eef18159f192280e2b177d27133a0": {
-   "id": "d56eef18159f192280e2b177d27133a0",
-   "company": "Mondelez",
-   "role": "Pasante De Calidad",
-   "location": "Valencia +1"
-  },
-  "e6f961d35c60ee19befe1da03aea555f": {
-   "id": "e6f961d35c60ee19befe1da03aea555f",
-   "company": "EDP - ENERGIAS DE PORTUGAL S.A",
-   "role": "Renewable Energy Performance Analyst Intern",
-   "location": "Zaragoza"
-  },
-  "00e7dfbab0286cdfcf669e710799f5d5": {
-   "id": "00e7dfbab0286cdfcf669e710799f5d5",
-   "company": "HP",
-   "role": "Data & Ai Intern - Intelligent Operations",
-   "location": "Barcelona +1"
-  },
-  "4f765661d7d2205a70845c696f03038e": {
-   "id": "4f765661d7d2205a70845c696f03038e",
-   "company": "AXA UK",
-   "role": "Hr & Communication Internship",
-   "location": "Emilio Vargas 6"
-  },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
    "company": "Jobgether",
    "role": "Graduate Software Engineer, Open Source And Linux, Canonical Ubuntu",
+   "location": "Spain"
+  },
+  "3ed37c15d0109d5090a2383ae1bbb5ed": {
+   "id": "3ed37c15d0109d5090a2383ae1bbb5ed",
+   "company": "Elastic Cloud",
+   "role": "Software Engineer Ii (go) - Observability - Integrations",
    "location": "Spain"
   },
   "b102bdb9bb51565e322ed673fc0ad0dd": {
@@ -944,29 +950,17 @@
    "role": "Onboard Safety Critical Software Engineer",
    "location": "Getafe Area"
   },
-  "6b1c041c36a7b99dc7552d47d943d19d": {
-   "id": "6b1c041c36a7b99dc7552d47d943d19d",
-   "company": "Jobgether",
-   "role": "Founding Engineer",
-   "location": "Spain"
-  },
-  "4f9f811ec510224f86de6ce4a4b006ac": {
-   "id": "4f9f811ec510224f86de6ce4a4b006ac",
-   "company": "Indra group",
-   "role": "Ingeniero/a Front Vue.js Intermediate / Ciberdefensa / Barcelona (híbrido)",
+  "4ce96410db232b03f07da86d6f9f9692": {
+   "id": "4ce96410db232b03f07da86d6f9f9692",
+   "company": "Merkle",
+   "role": "Junior Java Software Engineer Community (Spain)",
    "location": "Barcelona"
   },
-  "82e3002c06775f856c75cc205e45ce12": {
-   "id": "82e3002c06775f856c75cc205e45ce12",
-   "company": "Indra group",
-   "role": "Ingeniero/a De Software C/c++ Para Desarrollo, Integración Y Bancos De Pruebas",
-   "location": "Madrid"
-  },
-  "4a567c3a4286554105fc10eba5315fb7": {
-   "id": "4a567c3a4286554105fc10eba5315fb7",
-   "company": "Indra group",
-   "role": "Ingeniero/a De Software Aviónico Y Estándares",
-   "location": "Madrid"
+  "465e1d0af57b15692833187dd5584664": {
+   "id": "465e1d0af57b15692833187dd5584664",
+   "company": "Amazon Commercial Services Pty Ltd - F47",
+   "role": "Software Development Engineer - 2027",
+   "location": "Barcelona +1"
   },
   "29e5f347b7f0374a47640109cb2af0b3": {
    "id": "29e5f347b7f0374a47640109cb2af0b3",
@@ -1020,6 +1014,12 @@
    "id": "55f3dcd0d7c38e0a644b149830c60153",
    "company": "Ericsson",
    "role": "Data Scientist (early Career Program)",
+   "location": "Madrid"
+  },
+  "4e78edc31c98fd76bf22085b2ce49c36": {
+   "id": "4e78edc31c98fd76bf22085b2ce49c36",
+   "company": "Selectra S.A.R.L",
+   "role": "Junior Ai Engineer (h/f) - Cdi - Madrid",
    "location": "Madrid"
   },
   "d019b9f60d6fd5a218cc534d847fb56a": {
@@ -1430,12 +1430,6 @@
    "role": "Ai Engineer",
    "location": "Madrid"
   },
-  "59ab37b61012b0e55ba120fe0d9ce085": {
-   "id": "59ab37b61012b0e55ba120fe0d9ce085",
-   "company": "Indra group",
-   "role": "Data Scientist/data Engineer Junior",
-   "location": "Es"
-  },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
    "id": "17604ff8bcbbf94b5013ecf41d4e122f",
    "company": "Alignerr",
@@ -1561,6 +1555,12 @@
    "company": "Ubisoft",
    "role": "Accountant Trainee",
    "location": "Barcelona"
+  },
+  "eca3109a029b35c32bc0f1ab0f0b967a": {
+   "id": "eca3109a029b35c32bc0f1ab0f0b967a",
+   "company": "EY",
+   "role": "Consultor/a De Infraestructura Cloud Azure",
+   "location": "Madrid +1"
   },
   "a4878e6b8130e220f54783e313d62ffe": {
    "id": "a4878e6b8130e220f54783e313d62ffe",
@@ -2024,22 +2024,16 @@
    "role": "Técnico Contable",
    "location": "Barcelona"
   },
-  "d7bd6d607f85458fe9f650ea187c66f9": {
-   "id": "d7bd6d607f85458fe9f650ea187c66f9",
-   "company": "Veolia Environnement SA",
-   "role": "Técnico/a De Auditoría Y Reporting.",
-   "location": "Barcelona"
-  },
-  "37489c462c5847bda9d2bcb9cb0f3509": {
-   "id": "37489c462c5847bda9d2bcb9cb0f3509",
-   "company": "Indra group",
-   "role": "Consultor/a Sap",
-   "location": "ES"
-  },
   "514e0c4f0499f2df6d4e89d9c6ffe86f": {
    "id": "514e0c4f0499f2df6d4e89d9c6ffe86f",
    "company": "Merkle",
    "role": "Beca Growth & Business Analyst",
+   "location": "Barcelona"
+  },
+  "415198cd869c31e4a306e0620e0a1723": {
+   "id": "415198cd869c31e4a306e0620e0a1723",
+   "company": "Setesca",
+   "role": "Consultor/a Business Central",
    "location": "Barcelona"
   },
   "bb247d5d802c92ddb912ff6f34242412": {
@@ -2060,6 +2054,12 @@
    "role": "Assistant CRA",
    "location": "Barcelona +1"
   },
+  "d66204b8186e494af865963ba81ae6e9": {
+   "id": "d66204b8186e494af865963ba81ae6e9",
+   "company": "Siemens Healthineers",
+   "role": "Field Service Engineer - Galicia, Spain",
+   "location": "Madrid"
+  },
   "7398a97ab5a1ea8c08a8cb984c78e201": {
    "id": "7398a97ab5a1ea8c08a8cb984c78e201",
    "company": "moeveglobal",
@@ -2070,6 +2070,24 @@
    "id": "d54debfc1c396cb936bca1c516d146d8",
    "company": "Airbus Operations SL",
    "role": "Maintenance Engineer",
+   "location": "Madrid"
+  },
+  "3bf84d009ce967d4f93c2778a7d2c63a": {
+   "id": "3bf84d009ce967d4f93c2778a7d2c63a",
+   "company": "Temporing",
+   "role": "Montador/a Reparador/a De Equipos",
+   "location": "Barcelona"
+  },
+  "abae3f0bffe3f02e909f56a91f8b79f2": {
+   "id": "abae3f0bffe3f02e909f56a91f8b79f2",
+   "company": "Schneider Electric",
+   "role": "Services Technicians Academy - Sta27",
+   "location": "Madrid"
+  },
+  "f642c9d9544a2380ad5353d8157f556d": {
+   "id": "f642c9d9544a2380ad5353d8157f556d",
+   "company": "Schneider Electric",
+   "role": "Services Technicians Academy Cooling - Sta27",
    "location": "Madrid"
   },
   "6b769c7c4b1b9768beb48fa83393ff39": {
@@ -2516,29 +2534,23 @@
    "role": "Tecnico De Mantenimiento De Infraestructuras Criticas (nivel Iii)",
    "location": "Madrid"
   },
-  "f480d402c82191a2446125b23cfd198e": {
-   "id": "f480d402c82191a2446125b23cfd198e",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Madrid Técnicoa Power Service 36h Mediamarkt La Vaguada 28029",
+  "540987254e86d4c53af39cad6aebd7b3": {
+   "id": "540987254e86d4c53af39cad6aebd7b3",
+   "company": "TORY BURCH",
+   "role": "Sales Associate",
    "location": "Madrid"
   },
-  "3cad9949b3a870a3239b94dbee0e556a": {
-   "id": "3cad9949b3a870a3239b94dbee0e556a",
-   "company": "Coty Inc",
-   "role": "Electromecánico/a Linea De Envasado",
+  "351b0598d456f76cd2f48fbdf66b4d7e": {
+   "id": "351b0598d456f76cd2f48fbdf66b4d7e",
+   "company": "Coach (Tapestry, Inc.)",
+   "role": "Sales Associate",
    "location": "Barcelona"
   },
-  "f54755131c0bf74b75711ba954916691": {
-   "id": "f54755131c0bf74b75711ba954916691",
-   "company": "Coty",
-   "role": "Electromecánico/a Linea De Envasado",
+  "e12146c213dcbd1f6b89dc56b19bdf7f": {
+   "id": "e12146c213dcbd1f6b89dc56b19bdf7f",
+   "company": "The North Face",
+   "role": "Vendedor/a - 15h The North Face La Roca",
    "location": "Barcelona"
-  },
-  "1c340391467e172f5e35c057ed086f79": {
-   "id": "1c340391467e172f5e35c057ed086f79",
-   "company": "VIE-INDIA",
-   "role": "Tma Aircraft Maintenance Technician (base Aerea De Gando)",
-   "location": "Madrid"
   },
   "4bed8f48bf33c7709029b284c8a5aadc": {
    "id": "4bed8f48bf33c7709029b284c8a5aadc",
@@ -2652,12 +2664,6 @@
    "id": "269a53f7a7b9dd6ca67c15c2bd15d9d1",
    "company": "Temporing",
    "role": "Carretillero/a Preparador/a De Pedidos",
-   "location": "Barcelona"
-  },
-  "9dec597ff2d941fb3a56bc4e55c3e2a2": {
-   "id": "9dec597ff2d941fb3a56bc4e55c3e2a2",
-   "company": "Coach (Tapestry, Inc.)",
-   "role": "Sales Associate",
    "location": "Barcelona"
   },
   "79b441cf71d7e9ad244175177e1a0b9a": {
@@ -3008,16 +3014,22 @@
    "role": "Asesor-a De Ventas / Sales Associates W/m - 30h Fijo Discontinuo",
    "location": "Madrid"
   },
-  "d96da7a623509ee6fe4f1c167b24496e": {
-   "id": "d96da7a623509ee6fe4f1c167b24496e",
-   "company": "Skechers U.S.A.",
-   "role": "Vendedor/a Part Time 18h - Style Outlet Las Rozas",
+  "233fdb379f2fed343053e0e331b316f9": {
+   "id": "233fdb379f2fed343053e0e331b316f9",
+   "company": "serveo",
+   "role": "Administrativo/a De Finanzas - Madrid",
    "location": "Madrid"
   },
-  "94b9b2ae3ab0ee1180ac1e73e6b5bc44": {
-   "id": "94b9b2ae3ab0ee1180ac1e73e6b5bc44",
-   "company": "Levis Media",
-   "role": "Sales Stylist 25h Levis Callao",
+  "53324dea7cf6bd4d058bee168f30679d": {
+   "id": "53324dea7cf6bd4d058bee168f30679d",
+   "company": "KION North America Corporation",
+   "role": "Service Coordinator Support",
+   "location": "Salamanca"
+  },
+  "d4c38d555ccd8fa63a412ff04cbc0f13": {
+   "id": "d4c38d555ccd8fa63a412ff04cbc0f13",
+   "company": "Medpace",
+   "role": "Administrative Assistant - Contracts Team",
    "location": "Madrid"
   },
   "2e3e96f04ac8fa4de8152e4cd31702ff": {

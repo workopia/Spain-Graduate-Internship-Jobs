@@ -3942,4 +3942,24 @@
 <tr><td>Honeywell International Inc.</td><td>Field Service Technician M/f/d</td><td>Madrid</td><td>2026-12-04</td></tr>
 <tr><td>Honeywell 3</td><td>Field Service Technician M/f/d</td><td>Madrid</td><td>2026-12-04</td></tr>
 <tr><td>Mt</td><td>Communication And Administrative Coordinator</td><td>Barcelona</td><td>2026-12-04</td></tr>
+<tr><td>Testia</td><td>#discover I 2027-2028 Operational Quality Horizontal Tail Plane Intern</td><td>Madrid</td><td>2026-12-05</td></tr>
+<tr><td>Testia</td><td>#discover I 2027/2028 Quality Team (cádiz)- Support To Transformation Project Internship</td><td>CáDiz Area</td><td>2026-12-05</td></tr>
+<tr><td>Mondelez</td><td>Pasante De Calidad</td><td>Valencia +1</td><td>2026-12-05</td></tr>
+<tr><td>EDP - ENERGIAS DE PORTUGAL S.A</td><td>Renewable Energy Performance Analyst Intern</td><td>Zaragoza</td><td>2026-12-05</td></tr>
+<tr><td>HP</td><td>Data & Ai Intern - Intelligent Operations</td><td>Barcelona +1</td><td>2026-12-05</td></tr>
+<tr><td>AXA UK</td><td>Hr & Communication Internship</td><td>Emilio Vargas 6</td><td>2026-12-05</td></tr>
+<tr><td>Jobgether</td><td>Founding Engineer</td><td>Spain</td><td>2026-12-05</td></tr>
+<tr><td>Indra group</td><td>Ingeniero/a Front Vue.js Intermediate / Ciberdefensa / Barcelona (híbrido)</td><td>Barcelona</td><td>2026-12-05</td></tr>
+<tr><td>Indra group</td><td>Ingeniero/a De Software C/c++ Para Desarrollo, Integración Y Bancos De Pruebas</td><td>Madrid</td><td>2026-12-05</td></tr>
+<tr><td>Indra group</td><td>Ingeniero/a De Software Aviónico Y Estándares</td><td>Madrid</td><td>2026-12-05</td></tr>
+<tr><td>Indra group</td><td>Data Scientist/data Engineer Junior</td><td>Es</td><td>2026-12-05</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Técnico/a De Auditoría Y Reporting.</td><td>Barcelona</td><td>2026-12-05</td></tr>
+<tr><td>Indra group</td><td>Consultor/a Sap</td><td>ES</td><td>2026-12-05</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Madrid Técnicoa Power Service 36h Mediamarkt La Vaguada 28029</td><td>Madrid</td><td>2026-12-05</td></tr>
+<tr><td>Coty Inc</td><td>Electromecánico/a Linea De Envasado</td><td>Barcelona</td><td>2026-12-05</td></tr>
+<tr><td>Coty</td><td>Electromecánico/a Linea De Envasado</td><td>Barcelona</td><td>2026-12-05</td></tr>
+<tr><td>VIE-INDIA</td><td>Tma Aircraft Maintenance Technician (base Aerea De Gando)</td><td>Madrid</td><td>2026-12-05</td></tr>
+<tr><td>Coach (Tapestry, Inc.)</td><td>Sales Associate</td><td>Barcelona</td><td>2026-12-05</td></tr>
+<tr><td>Skechers U.S.A.</td><td>Vendedor/a Part Time 18h - Style Outlet Las Rozas</td><td>Madrid</td><td>2026-12-05</td></tr>
+<tr><td>Levis Media</td><td>Sales Stylist 25h Levis Callao</td><td>Madrid</td><td>2026-12-05</td></tr>
 </table>
