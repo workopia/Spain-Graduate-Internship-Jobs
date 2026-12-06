@@ -1,7 +1,25 @@
 {
- "asOf": "2026-12-05",
- "count": 533,
+ "asOf": "2026-12-06",
+ "count": 526,
  "jobs": {
+  "0383d0051cc818222ccea860f265307b": {
+   "id": "0383d0051cc818222ccea860f265307b",
+   "company": "Haier Europe",
+   "role": "Product Market Analyst Intern",
+   "location": "Barcelona"
+  },
+  "1e20462b990c93cac408cbf955c17d17": {
+   "id": "1e20462b990c93cac408cbf955c17d17",
+   "company": "Apple",
+   "role": "Internship - Machine Learning Research (recurrent Models / Generative Models / Interpretability)",
+   "location": "Spain"
+  },
+  "80739fdef08b5a10200e80907e3fdaa0": {
+   "id": "80739fdef08b5a10200e80907e3fdaa0",
+   "company": "Sofitel Sydney Wentworth",
+   "role": "People & Culture Internship",
+   "location": "Barcelona +2"
+  },
   "a521da99b274f62516c617d179fbb590": {
    "id": "a521da99b274f62516c617d179fbb590",
    "company": "Thunes",
@@ -46,9 +64,9 @@
   },
   "ae66807c6a99a1dff972ed0e28b90c51": {
    "id": "ae66807c6a99a1dff972ed0e28b90c51",
-   "company": "Acciona",
+   "company": "ACCIONA",
    "role": "Beca Arquitectura",
-   "location": "Madrid"
+   "location": "Madrid +1"
   },
   "0ba635f829795968388f257bea917f0b": {
    "id": "0ba635f829795968388f257bea917f0b",
@@ -463,24 +481,6 @@
    "company": "Novanta Inc.",
    "role": "Supply Chain Intern",
    "location": "Barcelona"
-  },
-  "9b2049eab93b6f01ce813b07d74464a9": {
-   "id": "9b2049eab93b6f01ce813b07d74464a9",
-   "company": "Power Solutions",
-   "role": "Intern Service - Refill",
-   "location": "Madrid"
-  },
-  "bcaab8a4892365def925460245aff5ca": {
-   "id": "bcaab8a4892365def925460245aff5ca",
-   "company": "Johnson & Johnson",
-   "role": "Market Access Intern",
-   "location": "Madrid +1"
-  },
-  "6b3a122b494b91649d3aeb88e67374f2": {
-   "id": "6b3a122b494b91649d3aeb88e67374f2",
-   "company": "Testia",
-   "role": "#discover I 2027-2028 Quality Support & Improvement Getafe Internship",
-   "location": "Getafe Area"
   },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
@@ -937,18 +937,6 @@
    "company": "Telefónica",
    "role": "Beca Desarrollo Software Ai Gigafactory",
    "location": "Spain"
-  },
-  "18a7f3c642dce69e878668cba3ed2345": {
-   "id": "18a7f3c642dce69e878668cba3ed2345",
-   "company": "Accenture Australia",
-   "role": "Microservices Software Engineering",
-   "location": "Madrid"
-  },
-  "9bbcc34a75e2bddde2baba3409871ce7": {
-   "id": "9bbcc34a75e2bddde2baba3409871ce7",
-   "company": "ATR (Airbus/Leonardo)",
-   "role": "Onboard Safety Critical Software Engineer",
-   "location": "Getafe Area"
   },
   "4ce96410db232b03f07da86d6f9f9692": {
    "id": "4ce96410db232b03f07da86d6f9f9692",
@@ -1412,24 +1400,6 @@
    "role": "Beca En Gestión Del Dato (personas Y Organización)",
    "location": "Madrid"
   },
-  "022894eb9625f6ad18d454c5e60e520d": {
-   "id": "022894eb9625f6ad18d454c5e60e520d",
-   "company": "ANZ",
-   "role": "Data Analyst",
-   "location": "Madrid"
-  },
-  "8be2a29a8d42b1dd5cfb0f811462389d": {
-   "id": "8be2a29a8d42b1dd5cfb0f811462389d",
-   "company": "Delivery Hero (foodpanda)",
-   "role": "Data Analyst I Courier Rto Global Hq",
-   "location": "Barcelona"
-  },
-  "f61642437e024dd717ad6f7afe78e890": {
-   "id": "f61642437e024dd717ad6f7afe78e890",
-   "company": "Swiss Re",
-   "role": "Ai Engineer",
-   "location": "Madrid"
-  },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
    "id": "17604ff8bcbbf94b5013ecf41d4e122f",
    "company": "Alignerr",
@@ -1645,6 +1615,12 @@
    "company": "Houlihan Lokey",
    "role": "Financial Analyst, Financial Restructuring - Madrid",
    "location": "Madrid"
+  },
+  "cce4ed34d77330bad46ba781f5aede2f": {
+   "id": "cce4ed34d77330bad46ba781f5aede2f",
+   "company": "Telefonica",
+   "role": "Tech_analista Perfilado N1",
+   "location": "Spain"
   },
   "6ca91801c9b9e0bd0f36343bfce8e2a7": {
    "id": "6ca91801c9b9e0bd0f36343bfce8e2a7",
@@ -2006,24 +1982,6 @@
    "role": "Business Success Partner",
    "location": "Madrid"
   },
-  "3589fd61aa68815de649c934249362a2": {
-   "id": "3589fd61aa68815de649c934249362a2",
-   "company": "jaxlabs.be",
-   "role": "Business Analyst 100% (f/m/d)",
-   "location": "Madrid"
-  },
-  "46ac67528360f9101cbcf731a9a62356": {
-   "id": "46ac67528360f9101cbcf731a9a62356",
-   "company": "Sabina Divosi",
-   "role": "Analista Junior De Financiación Inmobiliaria – Strategic Consultancy &amp; Advisory",
-   "location": "Madrid"
-  },
-  "2f4a5ce1ee359dc1483c4c6549683ac3": {
-   "id": "2f4a5ce1ee359dc1483c4c6549683ac3",
-   "company": "Pierre Fabre",
-   "role": "Técnico Contable",
-   "location": "Barcelona"
-  },
   "514e0c4f0499f2df6d4e89d9c6ffe86f": {
    "id": "514e0c4f0499f2df6d4e89d9c6ffe86f",
    "company": "Merkle",
@@ -2053,6 +2011,12 @@
    "company": "Thermo Fisher Scientific",
    "role": "Assistant CRA",
    "location": "Barcelona +1"
+  },
+  "f0053d5c303381d8ab54b4cfdbc6845e": {
+   "id": "f0053d5c303381d8ab54b4cfdbc6845e",
+   "company": "Otis",
+   "role": "Técnico (h/m) Mantenimiento Puertas Automáticas Portis Ciudad Real",
+   "location": "Madrid"
   },
   "d66204b8186e494af865963ba81ae6e9": {
    "id": "d66204b8186e494af865963ba81ae6e9",
@@ -2528,10 +2492,10 @@
    "role": "Associate Field Service Engineer",
    "location": "Madrid"
   },
-  "5cf46fe7a47d1459b52f47fde79014de": {
-   "id": "5cf46fe7a47d1459b52f47fde79014de",
-   "company": "Equinix Inc.",
-   "role": "Tecnico De Mantenimiento De Infraestructuras Criticas (nivel Iii)",
+  "57ec5f8573fe0680a818bfd180ffddad": {
+   "id": "57ec5f8573fe0680a818bfd180ffddad",
+   "company": "Levi Strauss & Co.",
+   "role": "Vacante Sales Stilyst 30h ( Ls Eci Castellana)",
    "location": "Madrid"
   },
   "540987254e86d4c53af39cad6aebd7b3": {
@@ -3006,12 +2970,6 @@
    "id": "55304d6816e132b90c4c3b4bdad7a440",
    "company": "obramat.es",
    "role": "Almacen Leganes _ Vendedor/a Cerámica (40hs Indefinido)",
-   "location": "Madrid"
-  },
-  "63550dd486f2ae90999de964d94449ad": {
-   "id": "63550dd486f2ae90999de964d94449ad",
-   "company": "Salomon",
-   "role": "Asesor-a De Ventas / Sales Associates W/m - 30h Fijo Discontinuo",
    "location": "Madrid"
   },
   "233fdb379f2fed343053e0e331b316f9": {

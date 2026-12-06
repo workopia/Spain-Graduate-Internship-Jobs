@@ -3962,4 +3962,17 @@
 <tr><td>Coach (Tapestry, Inc.)</td><td>Sales Associate</td><td>Barcelona</td><td>2026-12-05</td></tr>
 <tr><td>Skechers U.S.A.</td><td>Vendedor/a Part Time 18h - Style Outlet Las Rozas</td><td>Madrid</td><td>2026-12-05</td></tr>
 <tr><td>Levis Media</td><td>Sales Stylist 25h Levis Callao</td><td>Madrid</td><td>2026-12-05</td></tr>
+<tr><td>Power Solutions</td><td>Intern Service - Refill</td><td>Madrid</td><td>2026-12-06</td></tr>
+<tr><td>Johnson & Johnson</td><td>Market Access Intern</td><td>Madrid +1</td><td>2026-12-06</td></tr>
+<tr><td>Testia</td><td>#discover I 2027-2028 Quality Support & Improvement Getafe Internship</td><td>Getafe Area</td><td>2026-12-06</td></tr>
+<tr><td>Accenture Australia</td><td>Microservices Software Engineering</td><td>Madrid</td><td>2026-12-06</td></tr>
+<tr><td>ATR (Airbus/Leonardo)</td><td>Onboard Safety Critical Software Engineer</td><td>Getafe Area</td><td>2026-12-06</td></tr>
+<tr><td>ANZ</td><td>Data Analyst</td><td>Madrid</td><td>2026-12-06</td></tr>
+<tr><td>Delivery Hero (foodpanda)</td><td>Data Analyst I Courier Rto Global Hq</td><td>Barcelona</td><td>2026-12-06</td></tr>
+<tr><td>Swiss Re</td><td>Ai Engineer</td><td>Madrid</td><td>2026-12-06</td></tr>
+<tr><td>jaxlabs.be</td><td>Business Analyst 100% (f/m/d)</td><td>Madrid</td><td>2026-12-06</td></tr>
+<tr><td>Sabina Divosi</td><td>Analista Junior De Financiación Inmobiliaria – Strategic Consultancy &amp; Advisory</td><td>Madrid</td><td>2026-12-06</td></tr>
+<tr><td>Pierre Fabre</td><td>Técnico Contable</td><td>Barcelona</td><td>2026-12-06</td></tr>
+<tr><td>Equinix Inc.</td><td>Tecnico De Mantenimiento De Infraestructuras Criticas (nivel Iii)</td><td>Madrid</td><td>2026-12-06</td></tr>
+<tr><td>Salomon</td><td>Asesor-a De Ventas / Sales Associates W/m - 30h Fijo Discontinuo</td><td>Madrid</td><td>2026-12-06</td></tr>
 </table>
