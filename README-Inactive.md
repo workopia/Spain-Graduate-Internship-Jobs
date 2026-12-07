@@ -3975,4 +3975,11 @@
 <tr><td>Pierre Fabre</td><td>Técnico Contable</td><td>Barcelona</td><td>2026-12-06</td></tr>
 <tr><td>Equinix Inc.</td><td>Tecnico De Mantenimiento De Infraestructuras Criticas (nivel Iii)</td><td>Madrid</td><td>2026-12-06</td></tr>
 <tr><td>Salomon</td><td>Asesor-a De Ventas / Sales Associates W/m - 30h Fijo Discontinuo</td><td>Madrid</td><td>2026-12-06</td></tr>
+<tr><td>Telefónica</td><td>Beca Desarrollo Software Ai Gigafactory</td><td>Spain</td><td>2026-12-07</td></tr>
+<tr><td>Ericsson</td><td>Data Scientist (early Career Program)</td><td>Madrid</td><td>2026-12-07</td></tr>
+<tr><td>Airbus Defence and Space SAU</td><td>#xplorer 2027 Ai-driven Scenario Generation And Exploration For Aerospace Simulation</td><td>Madrid</td><td>2026-12-07</td></tr>
+<tr><td>Roche UK</td><td>Biostatistician/data Scientist In Personalized Healthcare (m/f/d)</td><td>Barcelona</td><td>2026-12-07</td></tr>
+<tr><td>Telefonica</td><td>Tech_ai Engineer</td><td>Madrid</td><td>2026-12-07</td></tr>
+<tr><td>MAPFRE</td><td>Beca En Gestión Del Dato (personas Y Organización)</td><td>Madrid</td><td>2026-12-07</td></tr>
+<tr><td>MSX International Ltd</td><td>Business Success Partner</td><td>Madrid</td><td>2026-12-07</td></tr>
 </table>

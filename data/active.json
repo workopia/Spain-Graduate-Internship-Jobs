@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-06",
- "count": 526,
+ "asOf": "2026-12-07",
+ "count": 519,
  "jobs": {
   "0383d0051cc818222ccea860f265307b": {
    "id": "0383d0051cc818222ccea860f265307b",
@@ -932,12 +932,6 @@
    "role": "Technical Support Specialist - Barcelona (m/f/nb)",
    "location": "Barcelona"
   },
-  "8f04672576195bb15e77cf092239f126": {
-   "id": "8f04672576195bb15e77cf092239f126",
-   "company": "Telefónica",
-   "role": "Beca Desarrollo Software Ai Gigafactory",
-   "location": "Spain"
-  },
   "4ce96410db232b03f07da86d6f9f9692": {
    "id": "4ce96410db232b03f07da86d6f9f9692",
    "company": "Merkle",
@@ -996,12 +990,6 @@
    "id": "486375b3440a90b4e318f1011cd1ac48",
    "company": "IQVIA UK",
    "role": "Fresh Graduate Data Analyst (python/sql) - French Native Speaker (spain Remote)",
-   "location": "Madrid"
-  },
-  "55f3dcd0d7c38e0a644b149830c60153": {
-   "id": "55f3dcd0d7c38e0a644b149830c60153",
-   "company": "Ericsson",
-   "role": "Data Scientist (early Career Program)",
    "location": "Madrid"
   },
   "4e78edc31c98fd76bf22085b2ce49c36": {
@@ -1375,30 +1363,6 @@
    "company": "Datavant2",
    "role": "Data Scientist",
    "location": "Barcelona"
-  },
-  "286ad1fea525082d121c48f1618621cf": {
-   "id": "286ad1fea525082d121c48f1618621cf",
-   "company": "Airbus Defence and Space SAU",
-   "role": "#xplorer 2027 Ai-driven Scenario Generation And Exploration For Aerospace Simulation",
-   "location": "Madrid"
-  },
-  "5e0b610ce821823b6ea332708c6f899a": {
-   "id": "5e0b610ce821823b6ea332708c6f899a",
-   "company": "Roche UK",
-   "role": "Biostatistician/data Scientist In Personalized Healthcare (m/f/d)",
-   "location": "Barcelona"
-  },
-  "f716ed225dc232033e9190dc9a0c1a47": {
-   "id": "f716ed225dc232033e9190dc9a0c1a47",
-   "company": "Telefonica",
-   "role": "Tech_ai Engineer",
-   "location": "Madrid"
-  },
-  "0ec603abe309705583132a5f2a0353c9": {
-   "id": "0ec603abe309705583132a5f2a0353c9",
-   "company": "MAPFRE",
-   "role": "Beca En Gestión Del Dato (personas Y Organización)",
-   "location": "Madrid"
   },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
    "id": "17604ff8bcbbf94b5013ecf41d4e122f",
@@ -1975,12 +1939,6 @@
    "company": "Innovamat Education",
    "role": "Business Analyst &amp; Strategy",
    "location": "Barcelona"
-  },
-  "1319024bc490246830870d7786ee890f": {
-   "id": "1319024bc490246830870d7786ee890f",
-   "company": "MSX International Ltd",
-   "role": "Business Success Partner",
-   "location": "Madrid"
   },
   "514e0c4f0499f2df6d4e89d9c6ffe86f": {
    "id": "514e0c4f0499f2df6d4e89d9c6ffe86f",
