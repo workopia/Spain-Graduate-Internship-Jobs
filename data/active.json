@@ -1,7 +1,31 @@
 {
- "asOf": "2026-12-07",
- "count": 519,
+ "asOf": "2026-12-08",
+ "count": 509,
  "jobs": {
+  "f1187f33e32e9d19ee4f97b62ab8f972": {
+   "id": "f1187f33e32e9d19ee4f97b62ab8f972",
+   "company": "Four Seasons Hotels & Resorts",
+   "role": "Communication Intern (pbx) - Four Seasons Resort Mallorca At Formentor (2027)",
+   "location": "Formentor"
+  },
+  "ea2d85db3ddd153fd614b37b5699d4df": {
+   "id": "ea2d85db3ddd153fd614b37b5699d4df",
+   "company": "mci Group",
+   "role": "Market Research & Business Insights Intern",
+   "location": "Barcelona"
+  },
+  "b8b21edc03f2fbac10f0bdc3883b4091": {
+   "id": "b8b21edc03f2fbac10f0bdc3883b4091",
+   "company": "Sofitel Sydney Wentworth",
+   "role": "People & Culture Internship",
+   "location": "Barcelona"
+  },
+  "c380a40a20d0602f0cb6735793c4571b": {
+   "id": "c380a40a20d0602f0cb6735793c4571b",
+   "company": "Accor",
+   "role": "People & Culture Internship",
+   "location": "Barcelona"
+  },
   "0383d0051cc818222ccea860f265307b": {
    "id": "0383d0051cc818222ccea860f265307b",
    "company": "Haier Europe",
@@ -13,12 +37,6 @@
    "company": "Apple",
    "role": "Internship - Machine Learning Research (recurrent Models / Generative Models / Interpretability)",
    "location": "Spain"
-  },
-  "80739fdef08b5a10200e80907e3fdaa0": {
-   "id": "80739fdef08b5a10200e80907e3fdaa0",
-   "company": "Sofitel Sydney Wentworth",
-   "role": "People & Culture Internship",
-   "location": "Barcelona +2"
   },
   "a521da99b274f62516c617d179fbb590": {
    "id": "a521da99b274f62516c617d179fbb590",
@@ -464,24 +482,6 @@
    "role": "Product Intern",
    "location": "Madrid +1"
   },
-  "c4d5a8b66e0a2c6db4e2c206ebb81521": {
-   "id": "c4d5a8b66e0a2c6db4e2c206ebb81521",
-   "company": "SAP SE",
-   "role": "Finance Intern – Cfo Office",
-   "location": "Madrid +1"
-  },
-  "462b6c1055473b97ea443411aaa5d1d8": {
-   "id": "462b6c1055473b97ea443411aaa5d1d8",
-   "company": "Microsoft",
-   "role": "Data Center Technician - Intern",
-   "location": "Madrid"
-  },
-  "f63dac79077c13f9c1d5ffbf3c781c00": {
-   "id": "f63dac79077c13f9c1d5ffbf3c781c00",
-   "company": "Novanta Inc.",
-   "role": "Supply Chain Intern",
-   "location": "Barcelona"
-  },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
    "company": "Jobgether",
@@ -914,24 +914,6 @@
    "role": "Application Programmer",
    "location": "Spain"
   },
-  "4cd9bd756b1bf5468fc1053ab21b2f28": {
-   "id": "4cd9bd756b1bf5468fc1053ab21b2f28",
-   "company": "E80 Group",
-   "role": "Lgv Cs Programmer - Barcelona",
-   "location": "Barcelona"
-  },
-  "0bf0cdf57849f05fedbae1876f29b507": {
-   "id": "0bf0cdf57849f05fedbae1876f29b507",
-   "company": "minsait",
-   "role": "Ingeniero/a Front Vue.js Intermediate / Ciberdefensa / Barcelona (híbrido)",
-   "location": "Barcelona"
-  },
-  "61369ab1deec86673fce796902c1ea79": {
-   "id": "61369ab1deec86673fce796902c1ea79",
-   "company": "D-EDGE",
-   "role": "Technical Support Specialist - Barcelona (m/f/nb)",
-   "location": "Barcelona"
-  },
   "4ce96410db232b03f07da86d6f9f9692": {
    "id": "4ce96410db232b03f07da86d6f9f9692",
    "company": "Merkle",
@@ -1352,18 +1334,6 @@
    "role": "Artificial Intelligence Engineer (3d Modeling On Freecad / Solidworks)",
    "location": "Madrid"
   },
-  "9b3e36eb47014a241eb33fb28b0b019f": {
-   "id": "9b3e36eb47014a241eb33fb28b0b019f",
-   "company": "kellanova",
-   "role": "Field Sales Data Analyst",
-   "location": "Madrid"
-  },
-  "af4e4be4f5744131a929afe1e9f68d33": {
-   "id": "af4e4be4f5744131a929afe1e9f68d33",
-   "company": "Datavant2",
-   "role": "Data Scientist",
-   "location": "Barcelona"
-  },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
    "id": "17604ff8bcbbf94b5013ecf41d4e122f",
    "company": "Alignerr",
@@ -1496,6 +1466,12 @@
    "role": "Consultor/a De Infraestructura Cloud Azure",
    "location": "Madrid +1"
   },
+  "a6ff8935c8a644d0e2b045516fcff0ac": {
+   "id": "a6ff8935c8a644d0e2b045516fcff0ac",
+   "company": "Telefonica",
+   "role": "Tech_analista Perfilado N1",
+   "location": "Unknown +1"
+  },
   "a4878e6b8130e220f54783e313d62ffe": {
    "id": "a4878e6b8130e220f54783e313d62ffe",
    "company": "IQVIA Holdings",
@@ -1579,12 +1555,6 @@
    "company": "Houlihan Lokey",
    "role": "Financial Analyst, Financial Restructuring - Madrid",
    "location": "Madrid"
-  },
-  "cce4ed34d77330bad46ba781f5aede2f": {
-   "id": "cce4ed34d77330bad46ba781f5aede2f",
-   "company": "Telefonica",
-   "role": "Tech_analista Perfilado N1",
-   "location": "Spain"
   },
   "6ca91801c9b9e0bd0f36343bfce8e2a7": {
    "id": "6ca91801c9b9e0bd0f36343bfce8e2a7",
@@ -1922,24 +1892,6 @@
    "role": "Business Analyst Comercial",
    "location": "Barcelona"
   },
-  "c9fb9426f3797e44e0590f12db1dd384": {
-   "id": "c9fb9426f3797e44e0590f12db1dd384",
-   "company": "CGI",
-   "role": "Analista De Mercados. Python/google App Script",
-   "location": "Madrid"
-  },
-  "3cb7c3005236e2cebe86726c6d794edf": {
-   "id": "3cb7c3005236e2cebe86726c6d794edf",
-   "company": "Spauldingridge",
-   "role": "Salesforce Analyst",
-   "location": "Madrid"
-  },
-  "2cfcc2cb0f1d44f5fc749dc600be4d00": {
-   "id": "2cfcc2cb0f1d44f5fc749dc600be4d00",
-   "company": "Innovamat Education",
-   "role": "Business Analyst &amp; Strategy",
-   "location": "Barcelona"
-  },
   "514e0c4f0499f2df6d4e89d9c6ffe86f": {
    "id": "514e0c4f0499f2df6d4e89d9c6ffe86f",
    "company": "Merkle",
@@ -1969,6 +1921,12 @@
    "company": "Thermo Fisher Scientific",
    "role": "Assistant CRA",
    "location": "Barcelona +1"
+  },
+  "0fa3cfa2bc931735323619fe062f2e8d": {
+   "id": "0fa3cfa2bc931735323619fe062f2e8d",
+   "company": "Nordex SE",
+   "role": "Commissioning Technician (m/f/d)",
+   "location": "Madrid"
   },
   "f0053d5c303381d8ab54b4cfdbc6845e": {
    "id": "f0053d5c303381d8ab54b4cfdbc6845e",
@@ -2444,11 +2402,11 @@
    "role": "Mecánico/a Mantenimiento Industrial",
    "location": "Barcelona"
   },
-  "eadcb047142a801485c57d57578bf556": {
-   "id": "eadcb047142a801485c57d57578bf556",
-   "company": "Danaher UK",
-   "role": "Associate Field Service Engineer",
-   "location": "Madrid"
+  "dd4fbed2733c27f48657c5ff88d00632": {
+   "id": "dd4fbed2733c27f48657c5ff88d00632",
+   "company": "Grifols",
+   "role": "Operario/a Almacén",
+   "location": "Barcelona"
   },
   "57ec5f8573fe0680a818bfd180ffddad": {
    "id": "57ec5f8573fe0680a818bfd180ffddad",
@@ -2924,12 +2882,6 @@
    "role": "Vendedor/a Part Time 18h - Style Outlet Las Rozas",
    "location": "Madrid"
   },
-  "55304d6816e132b90c4c3b4bdad7a440": {
-   "id": "55304d6816e132b90c4c3b4bdad7a440",
-   "company": "obramat.es",
-   "role": "Almacen Leganes _ Vendedor/a Cerámica (40hs Indefinido)",
-   "location": "Madrid"
-  },
   "233fdb379f2fed343053e0e331b316f9": {
    "id": "233fdb379f2fed343053e0e331b316f9",
    "company": "serveo",
@@ -3103,18 +3055,6 @@
    "company": "Richemont Australia Pty Ltd",
    "role": "Boutique Assistant",
    "location": "Barcelona"
-  },
-  "4a89f06baf4bfe4d823a9d26fbfa29b1": {
-   "id": "4a89f06baf4bfe4d823a9d26fbfa29b1",
-   "company": "Temporing",
-   "role": "Administrativo/a Logística - Gavà",
-   "location": "Barcelona"
-  },
-  "ed87fb085f62d75c8935bf753083fbce": {
-   "id": "ed87fb085f62d75c8935bf753083fbce",
-   "company": "Novartis",
-   "role": "Value & Access Team Assistant",
-   "location": "Madrid DelegacióN"
   }
  }
 }

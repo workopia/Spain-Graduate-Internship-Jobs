@@ -3982,4 +3982,21 @@
 <tr><td>Telefonica</td><td>Tech_ai Engineer</td><td>Madrid</td><td>2026-12-07</td></tr>
 <tr><td>MAPFRE</td><td>Beca En Gestión Del Dato (personas Y Organización)</td><td>Madrid</td><td>2026-12-07</td></tr>
 <tr><td>MSX International Ltd</td><td>Business Success Partner</td><td>Madrid</td><td>2026-12-07</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>People & Culture Internship</td><td>Barcelona +2</td><td>2026-12-08</td></tr>
+<tr><td>SAP SE</td><td>Finance Intern – Cfo Office</td><td>Madrid +1</td><td>2026-12-08</td></tr>
+<tr><td>Microsoft</td><td>Data Center Technician - Intern</td><td>Madrid</td><td>2026-12-08</td></tr>
+<tr><td>Novanta Inc.</td><td>Supply Chain Intern</td><td>Barcelona</td><td>2026-12-08</td></tr>
+<tr><td>E80 Group</td><td>Lgv Cs Programmer - Barcelona</td><td>Barcelona</td><td>2026-12-08</td></tr>
+<tr><td>minsait</td><td>Ingeniero/a Front Vue.js Intermediate / Ciberdefensa / Barcelona (híbrido)</td><td>Barcelona</td><td>2026-12-08</td></tr>
+<tr><td>D-EDGE</td><td>Technical Support Specialist - Barcelona (m/f/nb)</td><td>Barcelona</td><td>2026-12-08</td></tr>
+<tr><td>kellanova</td><td>Field Sales Data Analyst</td><td>Madrid</td><td>2026-12-08</td></tr>
+<tr><td>Datavant2</td><td>Data Scientist</td><td>Barcelona</td><td>2026-12-08</td></tr>
+<tr><td>Telefonica</td><td>Tech_analista Perfilado N1</td><td>Spain</td><td>2026-12-08</td></tr>
+<tr><td>CGI</td><td>Analista De Mercados. Python/google App Script</td><td>Madrid</td><td>2026-12-08</td></tr>
+<tr><td>Spauldingridge</td><td>Salesforce Analyst</td><td>Madrid</td><td>2026-12-08</td></tr>
+<tr><td>Innovamat Education</td><td>Business Analyst &amp; Strategy</td><td>Barcelona</td><td>2026-12-08</td></tr>
+<tr><td>Danaher UK</td><td>Associate Field Service Engineer</td><td>Madrid</td><td>2026-12-08</td></tr>
+<tr><td>obramat.es</td><td>Almacen Leganes _ Vendedor/a Cerámica (40hs Indefinido)</td><td>Madrid</td><td>2026-12-08</td></tr>
+<tr><td>Temporing</td><td>Administrativo/a Logística - Gavà</td><td>Barcelona</td><td>2026-12-08</td></tr>
+<tr><td>Novartis</td><td>Value & Access Team Assistant</td><td>Madrid DelegacióN</td><td>2026-12-08</td></tr>
 </table>
