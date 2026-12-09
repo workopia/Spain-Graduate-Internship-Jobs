@@ -3999,4 +3999,11 @@
 <tr><td>obramat.es</td><td>Almacen Leganes _ Vendedor/a Cerámica (40hs Indefinido)</td><td>Madrid</td><td>2026-12-08</td></tr>
 <tr><td>Temporing</td><td>Administrativo/a Logística - Gavà</td><td>Barcelona</td><td>2026-12-08</td></tr>
 <tr><td>Novartis</td><td>Value & Access Team Assistant</td><td>Madrid DelegacióN</td><td>2026-12-08</td></tr>
+<tr><td>Securitize</td><td>Product Intern</td><td>Madrid +1</td><td>2026-12-09</td></tr>
+<tr><td>Julius Baer</td><td>Junior Frontend Engineer 100% (f/m/d)</td><td>Madrid</td><td>2026-12-09</td></tr>
+<tr><td>Industria de Turbo Propulsores, S.A</td><td>Control Systems Software Engineer (f,m,x)</td><td>Ajalvir</td><td>2026-12-09</td></tr>
+<tr><td>Jet Aviation</td><td>Crestron / Av Control Systems Programmer</td><td>Madrid</td><td>2026-12-09</td></tr>
+<tr><td>Ernst & Young</td><td>Desarrollador/a Abap</td><td>Madrid</td><td>2026-12-09</td></tr>
+<tr><td>Jobgether</td><td>Application Programmer</td><td>Spain</td><td>2026-12-09</td></tr>
+<tr><td>Penguin Random House Grupo Editorial</td><td>Business Analyst Comercial</td><td>Barcelona</td><td>2026-12-09</td></tr>
 </table>

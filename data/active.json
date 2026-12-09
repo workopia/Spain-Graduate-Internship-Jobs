@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-08",
- "count": 509,
+ "asOf": "2026-12-09",
+ "count": 507,
  "jobs": {
   "f1187f33e32e9d19ee4f97b62ab8f972": {
    "id": "f1187f33e32e9d19ee4f97b62ab8f972",
@@ -25,6 +25,12 @@
    "company": "Accor",
    "role": "People & Culture Internship",
    "location": "Barcelona"
+  },
+  "28d72d8dc87d20e8d20c907424da5d2a": {
+   "id": "28d72d8dc87d20e8d20c907424da5d2a",
+   "company": "Four Seasons Hotels and Resorts",
+   "role": "Communication Intern (pbx) - Four Seasons Resort Mallorca At Formentor (2027)",
+   "location": "Illes Balears"
   },
   "0383d0051cc818222ccea860f265307b": {
    "id": "0383d0051cc818222ccea860f265307b",
@@ -476,17 +482,17 @@
    "role": "Group Customer Intelligence Intern",
    "location": "Madrid"
   },
-  "a91d74187daf557ec88548f48885a732": {
-   "id": "a91d74187daf557ec88548f48885a732",
-   "company": "Securitize",
-   "role": "Product Intern",
-   "location": "Madrid +1"
-  },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
    "company": "Jobgether",
    "role": "Graduate Software Engineer, Open Source And Linux, Canonical Ubuntu",
    "location": "Spain"
+  },
+  "d262b84ba768f561ca3e8198b656b892": {
+   "id": "d262b84ba768f561ca3e8198b656b892",
+   "company": "Julius Baer",
+   "role": "Junior Frontend Engineer 100% (f/m/d)",
+   "location": "Madrid"
   },
   "3ed37c15d0109d5090a2383ae1bbb5ed": {
    "id": "3ed37c15d0109d5090a2383ae1bbb5ed",
@@ -722,12 +728,6 @@
    "role": "Software Engineer (internal Tools)",
    "location": "Barcelona"
   },
-  "bf8052885ff78eb8265cbfe57fa29954": {
-   "id": "bf8052885ff78eb8265cbfe57fa29954",
-   "company": "Julius Baer",
-   "role": "Junior Frontend Engineer 100% (f/m/d)",
-   "location": "Madrid"
-  },
   "285f5d7272a1ba314883b767b870beb7": {
    "id": "285f5d7272a1ba314883b767b870beb7",
    "company": "MediamarktSaturn - Webshop Foundation",
@@ -890,30 +890,6 @@
    "role": "Software Engineer Web Java",
    "location": "Mexico +1"
   },
-  "baea95e3d5c29ea51bae67d6ae4b1dce": {
-   "id": "baea95e3d5c29ea51bae67d6ae4b1dce",
-   "company": "Industria de Turbo Propulsores, S.A",
-   "role": "Control Systems Software Engineer (f,m,x)",
-   "location": "Ajalvir"
-  },
-  "9acc006c5709490d37eddd56afb6c8ac": {
-   "id": "9acc006c5709490d37eddd56afb6c8ac",
-   "company": "Jet Aviation",
-   "role": "Crestron / Av Control Systems Programmer",
-   "location": "Madrid"
-  },
-  "0f1764f1f3622e01a139e654d0ea5296": {
-   "id": "0f1764f1f3622e01a139e654d0ea5296",
-   "company": "Ernst & Young",
-   "role": "Desarrollador/a Abap",
-   "location": "Madrid"
-  },
-  "0d81b893ef7489f8e8a284540dcfadb5": {
-   "id": "0d81b893ef7489f8e8a284540dcfadb5",
-   "company": "Jobgether",
-   "role": "Application Programmer",
-   "location": "Spain"
-  },
   "4ce96410db232b03f07da86d6f9f9692": {
    "id": "4ce96410db232b03f07da86d6f9f9692",
    "company": "Merkle",
@@ -972,6 +948,12 @@
    "id": "486375b3440a90b4e318f1011cd1ac48",
    "company": "IQVIA UK",
    "role": "Fresh Graduate Data Analyst (python/sql) - French Native Speaker (spain Remote)",
+   "location": "Madrid"
+  },
+  "40bc5ec1284c704cf4327653fbe6ba71": {
+   "id": "40bc5ec1284c704cf4327653fbe6ba71",
+   "company": "Selectra S.A.R.L",
+   "role": "Junior Ai Engineer (h/f) - Vie- Madrid",
    "location": "Madrid"
   },
   "4e78edc31c98fd76bf22085b2ce49c36": {
@@ -1885,12 +1867,6 @@
    "company": "Arvato",
    "role": "Business Analyst (h/m)",
    "location": "Madrid"
-  },
-  "2fc11d50f8f74828eb5913a705e27f9d": {
-   "id": "2fc11d50f8f74828eb5913a705e27f9d",
-   "company": "Penguin Random House Grupo Editorial",
-   "role": "Business Analyst Comercial",
-   "location": "Barcelona"
   },
   "514e0c4f0499f2df6d4e89d9c6ffe86f": {
    "id": "514e0c4f0499f2df6d4e89d9c6ffe86f",
@@ -2881,6 +2857,18 @@
    "company": "Skechers",
    "role": "Vendedor/a Part Time 18h - Style Outlet Las Rozas",
    "location": "Madrid"
+  },
+  "a0b026dbb364e2f4c9b7948a3bc39aaf": {
+   "id": "a0b026dbb364e2f4c9b7948a3bc39aaf",
+   "company": "Grupo Hotusa",
+   "role": "Administrativo/a De Mantenimiento De Instalaciones - Madrid",
+   "location": "Madrid"
+  },
+  "fa3ad7b58d94e7ccb4571cefecc04666": {
+   "id": "fa3ad7b58d94e7ccb4571cefecc04666",
+   "company": "JumpYard",
+   "role": "Administrativo(a) - Jumpyard Getafe Madrid",
+   "location": "Getafe +2"
   },
   "233fdb379f2fed343053e0e331b316f9": {
    "id": "233fdb379f2fed343053e0e331b316f9",
