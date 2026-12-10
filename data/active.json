@@ -1,7 +1,13 @@
 {
- "asOf": "2026-12-09",
- "count": 507,
+ "asOf": "2026-12-10",
+ "count": 508,
  "jobs": {
+  "c3953acde7a65953525f56ccf243ae55": {
+   "id": "c3953acde7a65953525f56ccf243ae55",
+   "company": "International Flavors & Fragrances Inc. (IFF)",
+   "role": "Flavors Laboratory Intern",
+   "location": "Barcelona"
+  },
   "f1187f33e32e9d19ee4f97b62ab8f972": {
    "id": "f1187f33e32e9d19ee4f97b62ab8f972",
    "company": "Four Seasons Hotels & Resorts",
@@ -476,17 +482,17 @@
    "role": "Esg & Compliance Intern",
    "location": "Pozuelo De AlarcóN +1"
   },
-  "f04ace0244b325e5024a54fe41435086": {
-   "id": "f04ace0244b325e5024a54fe41435086",
-   "company": "Verisure S.A.",
-   "role": "Group Customer Intelligence Intern",
-   "location": "Madrid"
-  },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
    "company": "Jobgether",
    "role": "Graduate Software Engineer, Open Source And Linux, Canonical Ubuntu",
    "location": "Spain"
+  },
+  "7a0ac8a40b9579bb57d698f6977bc0d2": {
+   "id": "7a0ac8a40b9579bb57d698f6977bc0d2",
+   "company": "Delivery Hero (foodpanda)",
+   "role": "Backend Engineer I (they/she/he)",
+   "location": "Barcelona"
   },
   "d262b84ba768f561ca3e8198b656b892": {
    "id": "d262b84ba768f561ca3e8198b656b892",
@@ -1310,12 +1316,6 @@
    "role": "Data Scientist - Mantenimiento Predictivo E Ia Para Sistemas Aeronáuticos",
    "location": "28906"
   },
-  "4e9c8979bb3f6f27229ca4736a755c3f": {
-   "id": "4e9c8979bb3f6f27229ca4736a755c3f",
-   "company": "Avanade",
-   "role": "Artificial Intelligence Engineer (3d Modeling On Freecad / Solidworks)",
-   "location": "Madrid"
-  },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
    "id": "17604ff8bcbbf94b5013ecf41d4e122f",
    "company": "Alignerr",
@@ -1880,6 +1880,12 @@
    "role": "Consultor/a Business Central",
    "location": "Barcelona"
   },
+  "2918f1ed16baefb60dd3e76f5b875f2b": {
+   "id": "2918f1ed16baefb60dd3e76f5b875f2b",
+   "company": "ICON",
+   "role": "Ssu Associate I",
+   "location": "Barcelona +1"
+  },
   "bb247d5d802c92ddb912ff6f34242412": {
    "id": "bb247d5d802c92ddb912ff6f34242412",
    "company": "TFS HealthScience",
@@ -2378,6 +2384,24 @@
    "role": "Mecánico/a Mantenimiento Industrial",
    "location": "Barcelona"
   },
+  "af0ff22a84f093bcd4e20a39f4bbd8af": {
+   "id": "af0ff22a84f093bcd4e20a39f4bbd8af",
+   "company": "JYSK",
+   "role": "Vendedor/a - 30h - Leganés (contrato Temporario)",
+   "location": "Madrid"
+  },
+  "663ead7e6be129ffae2c89aaaa396a70": {
+   "id": "663ead7e6be129ffae2c89aaaa396a70",
+   "company": "JYSK",
+   "role": "Vendedor/a - 30 H - Tres Cantos",
+   "location": "Salamanca"
+  },
+  "ef8f85235f9390078efd3fc928d7c7fd": {
+   "id": "ef8f85235f9390078efd3fc928d7c7fd",
+   "company": "Free People (URBN)",
+   "role": "Urban Outfitters Sales Associate/ Asistente De Ventas (dependiente/a) - 20 Horas - Madrid, Gran Via, Es",
+   "location": "Madrid"
+  },
   "dd4fbed2733c27f48657c5ff88d00632": {
    "id": "dd4fbed2733c27f48657c5ff88d00632",
    "company": "Grifols",
@@ -2684,12 +2708,6 @@
    "role": "Sales Associate La Roca Village Men",
    "location": "Barcelona"
   },
-  "134698b568050f21b0a3d4a3bd12a0b7": {
-   "id": "134698b568050f21b0a3d4a3bd12a0b7",
-   "company": "Free People (URBN)",
-   "role": "Urban Outfitters Sales Associate/ Asistente De Ventas (dependiente/a) - 20 Horas - Madrid, Gran Via, Es",
-   "location": "Madrid"
-  },
   "2c07e809d160ee8f8d2bd797457c8081": {
    "id": "2c07e809d160ee8f8d2bd797457c8081",
    "company": "BOARDRIDERS",
@@ -2844,18 +2862,6 @@
    "id": "e6b368758d6b53fe077e2425caa506c4",
    "company": "Swarovski Australia",
    "role": "Dependiente/ Part Time 20h Store Eci Goya",
-   "location": "Madrid"
-  },
-  "269f0f00730e441081e4a072bb5b7d5a": {
-   "id": "269f0f00730e441081e4a072bb5b7d5a",
-   "company": "VFC Corporation",
-   "role": "Vendedores/as Vans - Madrid",
-   "location": "Madrid"
-  },
-  "34803d890481b678c559df4a0239bb89": {
-   "id": "34803d890481b678c559df4a0239bb89",
-   "company": "Skechers",
-   "role": "Vendedor/a Part Time 18h - Style Outlet Las Rozas",
    "location": "Madrid"
   },
   "a0b026dbb364e2f4c9b7948a3bc39aaf": {

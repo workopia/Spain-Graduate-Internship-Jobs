@@ -4006,4 +4006,9 @@
 <tr><td>Ernst & Young</td><td>Desarrollador/a Abap</td><td>Madrid</td><td>2026-12-09</td></tr>
 <tr><td>Jobgether</td><td>Application Programmer</td><td>Spain</td><td>2026-12-09</td></tr>
 <tr><td>Penguin Random House Grupo Editorial</td><td>Business Analyst Comercial</td><td>Barcelona</td><td>2026-12-09</td></tr>
+<tr><td>Verisure S.A.</td><td>Group Customer Intelligence Intern</td><td>Madrid</td><td>2026-12-10</td></tr>
+<tr><td>Avanade</td><td>Artificial Intelligence Engineer (3d Modeling On Freecad / Solidworks)</td><td>Madrid</td><td>2026-12-10</td></tr>
+<tr><td>Free People (URBN)</td><td>Urban Outfitters Sales Associate/ Asistente De Ventas (dependiente/a) - 20 Horas - Madrid, Gran Via, Es</td><td>Madrid</td><td>2026-12-10</td></tr>
+<tr><td>VFC Corporation</td><td>Vendedores/as Vans - Madrid</td><td>Madrid</td><td>2026-12-10</td></tr>
+<tr><td>Skechers</td><td>Vendedor/a Part Time 18h - Style Outlet Las Rozas</td><td>Madrid</td><td>2026-12-10</td></tr>
 </table>
