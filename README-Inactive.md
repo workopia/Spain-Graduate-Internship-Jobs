@@ -4011,4 +4011,23 @@
 <tr><td>Free People (URBN)</td><td>Urban Outfitters Sales Associate/ Asistente De Ventas (dependiente/a) - 20 Horas - Madrid, Gran Via, Es</td><td>Madrid</td><td>2026-12-10</td></tr>
 <tr><td>VFC Corporation</td><td>Vendedores/as Vans - Madrid</td><td>Madrid</td><td>2026-12-10</td></tr>
 <tr><td>Skechers</td><td>Vendedor/a Part Time 18h - Style Outlet Las Rozas</td><td>Madrid</td><td>2026-12-10</td></tr>
+<tr><td>SAP SE</td><td>Student / Intern</td><td>Barcelona +1</td><td>2026-12-11</td></tr>
+<tr><td>Verisure S.A.</td><td>Legal & Eu Regulatory Affairs Intern</td><td>Pozuelo De AlarcóN +1</td><td>2026-12-11</td></tr>
+<tr><td>Amplifon</td><td>Retail Strategy & Operations Intern</td><td>Barcelona +1</td><td>2026-12-11</td></tr>
+<tr><td>IDOM - INDEPENDENT PROFESSIONAL SERVICES COMPANY</td><td>Architecture Internship</td><td>Madrid</td><td>2026-12-11</td></tr>
+<tr><td>ENGIE ENERGIE SERVICES</td><td>Finance Controlling Internship</td><td>Madrid +1</td><td>2026-12-11</td></tr>
+<tr><td>Smith & Nephew Inc</td><td>Supply Chain Intern</td><td>Barcelona +1</td><td>2026-12-11</td></tr>
+<tr><td>EDP - ENERGIAS DE PORTUGAL S.A</td><td>Business Project Analyst Intern</td><td>Madrid</td><td>2026-12-11</td></tr>
+<tr><td>Airbus</td><td>#discover I 2027-2028 Flight Line Support A330 Mrtt Internship</td><td>Madrid</td><td>2026-12-11</td></tr>
+<tr><td>VIE-INDIA</td><td>#discover I 2027-2028 Configuration & Management Systems Support Internship</td><td>Getafe +2</td><td>2026-12-11</td></tr>
+<tr><td>Zynga</td><td>Product Manager Intern - Socialpoint</td><td>Barcelona</td><td>2026-12-11</td></tr>
+<tr><td>BARCELO CORPORACION EMPRESARIAL SA</td><td>Prácticas Barceló Pro Rewards</td><td>Gremi Fusters</td><td>2026-12-11</td></tr>
+<tr><td>Testia</td><td>#discover I 2027-2028 Digital Customer Services Internship</td><td>Getafe +1</td><td>2026-12-11</td></tr>
+<tr><td>Glovo</td><td>Intern Regions Spain</td><td>Las Palmas De Gran Canarias</td><td>2026-12-11</td></tr>
+<tr><td>Papernest</td><td>Business Developer New Projects Trust/ Edl - Intern</td><td>Barcelona</td><td>2026-12-11</td></tr>
+<tr><td>COTY Inc</td><td>Hr Internship</td><td>Madrid</td><td>2026-12-11</td></tr>
+<tr><td>Testia</td><td>#discover I 2027-2028 A330 Mrtt Industrial Performance Improvement Internship</td><td>Madrid</td><td>2026-12-11</td></tr>
+<tr><td>Verisure S.A.</td><td>Esg & Compliance Intern</td><td>Pozuelo De AlarcóN +1</td><td>2026-12-11</td></tr>
+<tr><td>Softtek</td><td>Software Engineer Web Java</td><td>Mexico +1</td><td>2026-12-11</td></tr>
+<tr><td>Arvato</td><td>Business Analyst (h/m)</td><td>Madrid</td><td>2026-12-11</td></tr>
 </table>

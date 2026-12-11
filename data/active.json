@@ -1,12 +1,114 @@
 {
- "asOf": "2026-12-10",
- "count": 508,
+ "asOf": "2026-12-11",
+ "count": 511,
  "jobs": {
+  "d43ed7f32cecb91998e206a7e53a05e5": {
+   "id": "d43ed7f32cecb91998e206a7e53a05e5",
+   "company": "Airbus",
+   "role": "#discover I 2027/2028 Quality Team (cádiz)- Support To Transformation Project Internship",
+   "location": "CáDiz Area"
+  },
+  "c2c5b5ff3fd2f4ab5e8fb747ec925f07": {
+   "id": "c2c5b5ff3fd2f4ab5e8fb747ec925f07",
+   "company": "PPD (Thermo Fisher) UK",
+   "role": "Intern - Fsp Clinical Operations",
+   "location": "Madrid +1"
+  },
+  "4bad750d50f9399008f6ef9e0ddf863c": {
+   "id": "4bad750d50f9399008f6ef9e0ddf863c",
+   "company": "Sofitel Sydney Wentworth",
+   "role": "Food & Beverage Internship",
+   "location": "Barcelona"
+  },
+  "52f2d03c37680c8b6b4979231432205e": {
+   "id": "52f2d03c37680c8b6b4979231432205e",
+   "company": "Sofitel Sydney Wentworth",
+   "role": "Kitchen Internship",
+   "location": "Barcelona"
+  },
+  "2fb3df4963861a1e8741c2837f2549ca": {
+   "id": "2fb3df4963861a1e8741c2837f2549ca",
+   "company": "Sofitel Sydney Wentworth",
+   "role": "Reservation Internship",
+   "location": "Barcelona"
+  },
+  "fdcd0824cac2b231bffd77976a7b3dc9": {
+   "id": "fdcd0824cac2b231bffd77976a7b3dc9",
+   "company": "Sofitel Sydney Wentworth",
+   "role": "Finance Internship",
+   "location": "Barcelona"
+  },
+  "c2cea2d6baa7327b8f2656bcc2180b7f": {
+   "id": "c2cea2d6baa7327b8f2656bcc2180b7f",
+   "company": "Sofitel Sydney Wentworth",
+   "role": "Front Office Internship",
+   "location": "Barcelona"
+  },
+  "c40790a3bce7a974d9b0bcd7429d70ac": {
+   "id": "c40790a3bce7a974d9b0bcd7429d70ac",
+   "company": "SAP SE",
+   "role": "Student / Intern",
+   "location": "Barcelona +1"
+  },
+  "ef658a31fd7b83bfadeb0e023feca495": {
+   "id": "ef658a31fd7b83bfadeb0e023feca495",
+   "company": "164",
+   "role": "Beca Relaciones Laborales",
+   "location": "Madrid"
+  },
+  "b7f578754e97e0090c9cc492c2735716": {
+   "id": "b7f578754e97e0090c9cc492c2735716",
+   "company": "Amplifon",
+   "role": "Sales Performance Internship",
+   "location": "Barcelona +1"
+  },
   "c3953acde7a65953525f56ccf243ae55": {
    "id": "c3953acde7a65953525f56ccf243ae55",
    "company": "International Flavors & Fragrances Inc. (IFF)",
    "role": "Flavors Laboratory Intern",
    "location": "Barcelona"
+  },
+  "96d075b8e36ea66fcd0c38b78e33c8b9": {
+   "id": "96d075b8e36ea66fcd0c38b78e33c8b9",
+   "company": "Allianz Technology",
+   "role": "Communities Of Practice Development & Events Internship",
+   "location": "Barcelona +1"
+  },
+  "26c6dade43d09948932ea3dcb4f32c8a": {
+   "id": "26c6dade43d09948932ea3dcb4f32c8a",
+   "company": "Allianz Technology SE",
+   "role": "Communities Of Practice Development &amp; Events Internship",
+   "location": "Barcelona"
+  },
+  "2077a18e1afc32ae9a6807c49790a742": {
+   "id": "2077a18e1afc32ae9a6807c49790a742",
+   "company": "Verisure S.A.",
+   "role": "Group Hr Operations Intern",
+   "location": "Pozuelo De AlarcóN +1"
+  },
+  "13ce1a957c9ac46e873d9a881f8a1cbd": {
+   "id": "13ce1a957c9ac46e873d9a881f8a1cbd",
+   "company": "Hilton",
+   "role": "Reservations Intern",
+   "location": "Madrid"
+  },
+  "b8d1342ce3863a61881983ba02d8b82f": {
+   "id": "b8d1342ce3863a61881983ba02d8b82f",
+   "company": "Hilton",
+   "role": "Food And Drinks Intern",
+   "location": "Madrid"
+  },
+  "60501cd861db788198ace2fc6cd93515": {
+   "id": "60501cd861db788198ace2fc6cd93515",
+   "company": "Hilton Worldwide",
+   "role": "Reservations Intern",
+   "location": "Madrid"
+  },
+  "329903a7152504e49483e7e666691291": {
+   "id": "329903a7152504e49483e7e666691291",
+   "company": "Hilton Worldwide",
+   "role": "Food And Drinks Intern",
+   "location": "Madrid"
   },
   "f1187f33e32e9d19ee4f97b62ab8f972": {
    "id": "f1187f33e32e9d19ee4f97b62ab8f972",
@@ -139,12 +241,6 @@
    "company": "VIE-INDIA",
    "role": "#discover I 2027/2028 Production Support Internship",
    "location": "Madrid"
-  },
-  "869c8ffccafc1621ce8da1d0803fb1fe": {
-   "id": "869c8ffccafc1621ce8da1d0803fb1fe",
-   "company": "SAP SE",
-   "role": "Student / Intern",
-   "location": "Barcelona +1"
   },
   "50e9c72a4e4c71da56555fc96a0f3b11": {
    "id": "50e9c72a4e4c71da56555fc96a0f3b11",
@@ -386,107 +482,17 @@
    "role": "Ipa Infrastructure Intern",
    "location": "Madrid"
   },
-  "d90f55c0ea1dd5044450b1a1550137b7": {
-   "id": "d90f55c0ea1dd5044450b1a1550137b7",
-   "company": "Verisure S.A.",
-   "role": "Legal & Eu Regulatory Affairs Intern",
-   "location": "Pozuelo De AlarcóN +1"
-  },
-  "7aa8dc0a2d9d8b347e2b898141c2c3b7": {
-   "id": "7aa8dc0a2d9d8b347e2b898141c2c3b7",
-   "company": "Amplifon",
-   "role": "Retail Strategy & Operations Intern",
-   "location": "Barcelona +1"
-  },
-  "97c5af3c3e93f9ab2eba61c81882d092": {
-   "id": "97c5af3c3e93f9ab2eba61c81882d092",
-   "company": "IDOM - INDEPENDENT PROFESSIONAL SERVICES COMPANY",
-   "role": "Architecture Internship",
-   "location": "Madrid"
-  },
-  "a579aef6449986f9707623121fbdc3c1": {
-   "id": "a579aef6449986f9707623121fbdc3c1",
-   "company": "ENGIE ENERGIE SERVICES",
-   "role": "Finance Controlling Internship",
-   "location": "Madrid +1"
-  },
-  "cdda43eb66e53d817fe2d8ad6d5c6710": {
-   "id": "cdda43eb66e53d817fe2d8ad6d5c6710",
-   "company": "Smith & Nephew Inc",
-   "role": "Supply Chain Intern",
-   "location": "Barcelona +1"
-  },
-  "b394dc0b893e14baa6c850d6cdbdcc6b": {
-   "id": "b394dc0b893e14baa6c850d6cdbdcc6b",
-   "company": "EDP - ENERGIAS DE PORTUGAL S.A",
-   "role": "Business Project Analyst Intern",
-   "location": "Madrid"
-  },
-  "ada18db8d1310b7db7f268ea35750990": {
-   "id": "ada18db8d1310b7db7f268ea35750990",
-   "company": "Airbus",
-   "role": "#discover I 2027-2028 Flight Line Support A330 Mrtt Internship",
-   "location": "Madrid"
-  },
-  "f7eb02a89e5c04aafeab3e4d14c0a66d": {
-   "id": "f7eb02a89e5c04aafeab3e4d14c0a66d",
-   "company": "VIE-INDIA",
-   "role": "#discover I 2027-2028 Configuration & Management Systems Support Internship",
-   "location": "Getafe +2"
-  },
-  "652626dc69e4ffab9d7d483c3dc8a2ed": {
-   "id": "652626dc69e4ffab9d7d483c3dc8a2ed",
-   "company": "Zynga",
-   "role": "Product Manager Intern - Socialpoint",
-   "location": "Barcelona"
-  },
-  "ba9518542145a8769855066af1d52de7": {
-   "id": "ba9518542145a8769855066af1d52de7",
-   "company": "BARCELO CORPORACION EMPRESARIAL SA",
-   "role": "Prácticas Barceló Pro Rewards",
-   "location": "Gremi Fusters"
-  },
-  "e3258057112c587535c77a50fa86c387": {
-   "id": "e3258057112c587535c77a50fa86c387",
-   "company": "Testia",
-   "role": "#discover I 2027-2028 Digital Customer Services Internship",
-   "location": "Getafe +1"
-  },
-  "20a40d3a0575765236328ea48cd51605": {
-   "id": "20a40d3a0575765236328ea48cd51605",
-   "company": "Glovo",
-   "role": "Intern Regions Spain",
-   "location": "Las Palmas De Gran Canarias"
-  },
-  "588631767e90ec880e779b05571d9aa2": {
-   "id": "588631767e90ec880e779b05571d9aa2",
-   "company": "Papernest",
-   "role": "Business Developer New Projects Trust/ Edl - Intern",
-   "location": "Barcelona"
-  },
-  "f2ac1e231ab415c3272d9e865076a5b9": {
-   "id": "f2ac1e231ab415c3272d9e865076a5b9",
-   "company": "COTY Inc",
-   "role": "Hr Internship",
-   "location": "Madrid"
-  },
-  "13cd24ec31c85f553662101dcbfa07ec": {
-   "id": "13cd24ec31c85f553662101dcbfa07ec",
-   "company": "Testia",
-   "role": "#discover I 2027-2028 A330 Mrtt Industrial Performance Improvement Internship",
-   "location": "Madrid"
-  },
-  "ede2c5cf972a239486e7ff34dfe7fdbf": {
-   "id": "ede2c5cf972a239486e7ff34dfe7fdbf",
-   "company": "Verisure S.A.",
-   "role": "Esg & Compliance Intern",
-   "location": "Pozuelo De AlarcóN +1"
-  },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
    "company": "Jobgether",
    "role": "Graduate Software Engineer, Open Source And Linux, Canonical Ubuntu",
    "location": "Spain"
+  },
+  "d0e1417c6908f4b5609c818505cf8572": {
+   "id": "d0e1417c6908f4b5609c818505cf8572",
+   "company": "Softtek",
+   "role": "Software Engineer Backend Springboot Pr",
+   "location": "Madrid"
   },
   "7a0ac8a40b9579bb57d698f6977bc0d2": {
    "id": "7a0ac8a40b9579bb57d698f6977bc0d2",
@@ -889,12 +895,6 @@
    "company": "Amazon",
    "role": "Software Development Engineer, Books",
    "location": "Madrid"
-  },
-  "3e59fb94887752cfc70dc804cb3a6444": {
-   "id": "3e59fb94887752cfc70dc804cb3a6444",
-   "company": "Softtek",
-   "role": "Software Engineer Web Java",
-   "location": "Mexico +1"
   },
   "4ce96410db232b03f07da86d6f9f9692": {
    "id": "4ce96410db232b03f07da86d6f9f9692",
@@ -1322,6 +1322,12 @@
    "role": "Spanish Workspace Evaluator – Gmail & Google AI Reviewer",
    "location": "Madrid"
   },
+  "e5722a275c5f8f92feffd82c6db5f30d": {
+   "id": "e5722a275c5f8f92feffd82c6db5f30d",
+   "company": "Celonis",
+   "role": "Intern Ai & Management Consulting (value Engineering)",
+   "location": "Paris +1"
+  },
   "67343cc97b3a45fdc160ed9f2650d49b": {
    "id": "67343cc97b3a45fdc160ed9f2650d49b",
    "company": "NTT Data",
@@ -1441,6 +1447,18 @@
    "company": "Ubisoft",
    "role": "Accountant Trainee",
    "location": "Barcelona"
+  },
+  "d2de78efb867763793833ba02249dbfe": {
+   "id": "d2de78efb867763793833ba02249dbfe",
+   "company": "Ferrovial SE",
+   "role": "Digital Solutions & Asset Management Business Analyst",
+   "location": "Madrid +1"
+  },
+  "a4a8d7a81de35a3159395facc3ab6a91": {
+   "id": "a4a8d7a81de35a3159395facc3ab6a91",
+   "company": "Ernst & Young",
+   "role": "Consultor/a Junior - Sostenibilidad Ambiental",
+   "location": "Spain"
   },
   "eca3109a029b35c32bc0f1ab0f0b967a": {
    "id": "eca3109a029b35c32bc0f1ab0f0b967a",
@@ -1861,12 +1879,6 @@
    "company": "Verisure S.A.",
    "role": "Consultor/a Customer Insights",
    "location": "Pozuelo De AlarcóN +1"
-  },
-  "0fec44933aef63393f62e1fffd29a94d": {
-   "id": "0fec44933aef63393f62e1fffd29a94d",
-   "company": "Arvato",
-   "role": "Business Analyst (h/m)",
-   "location": "Madrid"
   },
   "514e0c4f0499f2df6d4e89d9c6ffe86f": {
    "id": "514e0c4f0499f2df6d4e89d9c6ffe86f",
@@ -2864,6 +2876,12 @@
    "role": "Dependiente/ Part Time 20h Store Eci Goya",
    "location": "Madrid"
   },
+  "6be608c207ce95ec4738bb527a3b91d8": {
+   "id": "6be608c207ce95ec4738bb527a3b91d8",
+   "company": "FMC Corporation",
+   "role": "Erdc Administrative Assistant",
+   "location": "Nambsheim +1"
+  },
   "a0b026dbb364e2f4c9b7948a3bc39aaf": {
    "id": "a0b026dbb364e2f4c9b7948a3bc39aaf",
    "company": "Grupo Hotusa",
@@ -2892,7 +2910,7 @@
    "id": "d4c38d555ccd8fa63a412ff04cbc0f13",
    "company": "Medpace",
    "role": "Administrative Assistant - Contracts Team",
-   "location": "Madrid"
+   "location": "Madrid +1"
   },
   "2e3e96f04ac8fa4de8152e4cd31702ff": {
    "id": "2e3e96f04ac8fa4de8152e4cd31702ff",
