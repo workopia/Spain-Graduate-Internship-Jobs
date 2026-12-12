@@ -1,7 +1,91 @@
 {
- "asOf": "2026-12-11",
- "count": 511,
+ "asOf": "2026-12-12",
+ "count": 514,
  "jobs": {
+  "fe146cc217e5b132843ef6bd468334b2": {
+   "id": "fe146cc217e5b132843ef6bd468334b2",
+   "company": "Zurich Insurance Group",
+   "role": "Multinational Knowledge Operations Intern",
+   "location": "Barcelona"
+  },
+  "6feeec740c9e009b27b4116e5c0abb26": {
+   "id": "6feeec740c9e009b27b4116e5c0abb26",
+   "company": "Bausch + Lomb",
+   "role": "Intern",
+   "location": "Madrid"
+  },
+  "e28ecebd4fce91351062c3a0e0a154dc": {
+   "id": "e28ecebd4fce91351062c3a0e0a154dc",
+   "company": "ContourGlobal Plc",
+   "role": "Human Resources Intern",
+   "location": "Madrid +1"
+  },
+  "30e587b5388292cb4a943eca76521748": {
+   "id": "30e587b5388292cb4a943eca76521748",
+   "company": "Lidl Ltd",
+   "role": "Prácticas Universitarias Construcciones",
+   "location": "Barcelona"
+  },
+  "6ecc2da3d20dc73b6e3970db8cf5ab6b": {
+   "id": "6ecc2da3d20dc73b6e3970db8cf5ab6b",
+   "company": "Scuffers",
+   "role": "Buyer Intern",
+   "location": "Oficina"
+  },
+  "b5e09f5d4c26e2fd0d6a8a8d64447a3b": {
+   "id": "b5e09f5d4c26e2fd0d6a8a8d64447a3b",
+   "company": "ACCIONA",
+   "role": "Beca Relaciones Laborales",
+   "location": "Madrid +1"
+  },
+  "29af04187137580fa96c8a08f5553651": {
+   "id": "29af04187137580fa96c8a08f5553651",
+   "company": "Dow Jones and Company",
+   "role": "Spring 2027 Internship Program - Product Designer Intern",
+   "location": "Barcelona"
+  },
+  "22909a8a7aa2ff7f06e4806a3d22834a": {
+   "id": "22909a8a7aa2ff7f06e4806a3d22834a",
+   "company": "Dow Jones and Company",
+   "role": "Spring 2027 Internship - Product Analyst Intern",
+   "location": "Barcelona"
+  },
+  "0f344a78a95f0cb58b673bb706a7fc1b": {
+   "id": "0f344a78a95f0cb58b673bb706a7fc1b",
+   "company": "Dow Jones and Company",
+   "role": "Spring 2027 Internship Program - Automation & Reporting Intern",
+   "location": "Barcelona"
+  },
+  "0a24570327dbed474e0c94829a7494c7": {
+   "id": "0a24570327dbed474e0c94829a7494c7",
+   "company": "Dow Jones and Company",
+   "role": "Spring 2027 Internship Program - Tech Operations Intern",
+   "location": "Barcelona"
+  },
+  "05325ffada17211408d0cfa4a6b7e9c8": {
+   "id": "05325ffada17211408d0cfa4a6b7e9c8",
+   "company": "Dow Jones and Company",
+   "role": "Spring 2027 Internship Program - People Team Intern",
+   "location": "Barcelona +1"
+  },
+  "8c10bcc1a25ef798f826d2a60543e188": {
+   "id": "8c10bcc1a25ef798f826d2a60543e188",
+   "company": "Zurich Insurance Company Ltd",
+   "role": "Multinational Knowledge Operations Intern",
+   "location": "Barcelona +1"
+  },
+  "d395b97c235e171fd544865dd484088f": {
+   "id": "d395b97c235e171fd544865dd484088f",
+   "company": "Allianz Technology SE",
+   "role": "Risk (tprm) Intern",
+   "location": "Barcelona"
+  },
+  "1951ce97ac76c923041f23875dbe9ec7": {
+   "id": "1951ce97ac76c923041f23875dbe9ec7",
+   "company": "Allianz Technology SE",
+   "role": "Finance &amp; Controlling Internship",
+   "location": "Barcelona"
+  },
   "d43ed7f32cecb91998e206a7e53a05e5": {
    "id": "d43ed7f32cecb91998e206a7e53a05e5",
    "company": "Airbus",
@@ -13,6 +97,12 @@
    "company": "PPD (Thermo Fisher) UK",
    "role": "Intern - Fsp Clinical Operations",
    "location": "Madrid +1"
+  },
+  "3884bde977e89169d794890f5fc61e60": {
+   "id": "3884bde977e89169d794890f5fc61e60",
+   "company": "NUDE PROJECT",
+   "role": "Brand Samples Intern",
+   "location": "Barcelona +1"
   },
   "4bad750d50f9399008f6ef9e0ddf863c": {
    "id": "4bad750d50f9399008f6ef9e0ddf863c",
@@ -61,6 +151,12 @@
    "company": "Amplifon",
    "role": "Sales Performance Internship",
    "location": "Barcelona +1"
+  },
+  "9d88e3c983972c24d1f19566a3305a92": {
+   "id": "9d88e3c983972c24d1f19566a3305a92",
+   "company": "Thermo Fisher Scientific",
+   "role": "Intern - Fsp Clinical Operations",
+   "location": "Madrid +1"
   },
   "c3953acde7a65953525f56ccf243ae55": {
    "id": "c3953acde7a65953525f56ccf243ae55",
@@ -386,107 +482,29 @@
    "role": "Becario",
    "location": "Palencia +1"
   },
-  "f22ded19450ee6a5c2bd4714aca72a99": {
-   "id": "f22ded19450ee6a5c2bd4714aca72a99",
-   "company": "Johnson & Johnson",
-   "role": "Finance Intern",
-   "location": "Madrid"
-  },
-  "5e24edc7f0b995f03e8a76f47e0fd2a7": {
-   "id": "5e24edc7f0b995f03e8a76f47e0fd2a7",
-   "company": "Valeo Service",
-   "role": "Norms & Regulation Engineer Internship",
-   "location": "Jaen"
-  },
-  "2d3928812b8482485c42f527049d9226": {
-   "id": "2d3928812b8482485c42f527049d9226",
-   "company": "Mango",
-   "role": "Intern Diseño - Teen",
-   "location": "Palau"
-  },
-  "09eb4a221272a53bbb08bc47ff60357f": {
-   "id": "09eb4a221272a53bbb08bc47ff60357f",
-   "company": "Sofitel Sydney Wentworth",
-   "role": "Rooms Operations Intern",
-   "location": "Barcelona"
-  },
-  "ad596a9ce6146e2a0ecf90f1b8bcb2c5": {
-   "id": "ad596a9ce6146e2a0ecf90f1b8bcb2c5",
-   "company": "VIE-INDIA",
-   "role": "#discover I 2027-2028 Procurement And Site Support Internship",
-   "location": "Getafe Area"
-  },
-  "3a84982ff2b96c8005184dfdb437606e": {
-   "id": "3a84982ff2b96c8005184dfdb437606e",
-   "company": "Ericsson",
-   "role": "Ai Adoption Developer Internship",
-   "location": "Madrid +1"
-  },
-  "1274a0393db1956c7fd00fdfd98e651c": {
-   "id": "1274a0393db1956c7fd00fdfd98e651c",
-   "company": "Mango",
-   "role": "Intern Project Management Comunicación",
-   "location": "Palau"
-  },
-  "35eb15287c0aa542b5fcf6c86926902b": {
-   "id": "35eb15287c0aa542b5fcf6c86926902b",
-   "company": "Apple",
-   "role": "Internship - Agentic Data Generation For High-fidelity Personal Data, Global Siri",
-   "location": "Spain"
-  },
-  "e027de4b0b3b5950ca211d38f2a7aafb": {
-   "id": "e027de4b0b3b5950ca211d38f2a7aafb",
-   "company": "Apple",
-   "role": "Internship - Multilingual & Multimodal Understanding And Generation, Global Siri",
-   "location": "Spain"
-  },
-  "7a4c46daa0f88c30d47a0e75de500f32": {
-   "id": "7a4c46daa0f88c30d47a0e75de500f32",
-   "company": "VIE-INDIA",
-   "role": "#discover I 2027-2028 Ariane 6 Production Support Intern",
-   "location": "Getafe +1"
-  },
-  "9147bd649f6c10397ea19b126e434362": {
-   "id": "9147bd649f6c10397ea19b126e434362",
-   "company": "VIE-INDIA",
-   "role": "#discover I 2027-2028 Technical Areas Production Support Intern",
-   "location": "Getafe +1"
-  },
-  "512feaea62f1b351bb8424bd41ea782f": {
-   "id": "512feaea62f1b351bb8424bd41ea782f",
-   "company": "VIE-INDIA",
-   "role": "Discover I 2027-2028 Structural Dynamics And Aeroelasticity Intern",
-   "location": "Getafe Area"
-  },
-  "611c1a7fcbdabec81b98b18f02d48ec0": {
-   "id": "611c1a7fcbdabec81b98b18f02d48ec0",
-   "company": "VIE-INDIA",
-   "role": "Discover I 2027-2028 / Applying The V-model In A Real-world Space Mission Development Internship",
-   "location": "Getafe Area"
-  },
-  "cc4e03c42f03b500a65a41cf81cc4931": {
-   "id": "cc4e03c42f03b500a65a41cf81cc4931",
-   "company": "VIE-INDIA",
-   "role": "#discover I 2026-2027 New Technologies Development And Implementation In Future Industrial Systems Intern",
-   "location": "Getafe +1"
-  },
-  "7f25acd49349c25a727ea43d333bbed1": {
-   "id": "7f25acd49349c25a727ea43d333bbed1",
-   "company": "VIE-INDIA",
-   "role": "#discover I 2027-2028 Manufacturing Engineering S19 Internship",
-   "location": "Getafe +1"
-  },
-  "584636671e6f4aa160339b33e240ed8a": {
-   "id": "584636671e6f4aa160339b33e240ed8a",
-   "company": "ALS Limited",
-   "role": "Ipa Infrastructure Intern",
-   "location": "Madrid"
-  },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
    "company": "Jobgether",
    "role": "Graduate Software Engineer, Open Source And Linux, Canonical Ubuntu",
    "location": "Spain"
+  },
+  "1f490c274f5312646409ba4c1ff5d2b8": {
+   "id": "1f490c274f5312646409ba4c1ff5d2b8",
+   "company": "Airbus",
+   "role": "Ground Station Software Engineer",
+   "location": "Madrid"
+  },
+  "f827e0bc29255ea30907343e208948cd": {
+   "id": "f827e0bc29255ea30907343e208948cd",
+   "company": "Sopra Steria",
+   "role": "Desarrollador/a Backend Experiencia Tesorería",
+   "location": "Madrid"
+  },
+  "9ef8b358328c88475e550fb0b1b220aa": {
+   "id": "9ef8b358328c88475e550fb0b1b220aa",
+   "company": "Ayvens Group",
+   "role": "Software Engineer",
+   "location": "Madrid +2"
   },
   "d0e1417c6908f4b5609c818505cf8572": {
    "id": "d0e1417c6908f4b5609c818505cf8572",
@@ -1310,12 +1328,6 @@
    "role": "Ai Automation Engineer",
    "location": "Barcelona"
   },
-  "5f78460e5d4998c7cc819157517e3137": {
-   "id": "5f78460e5d4998c7cc819157517e3137",
-   "company": "Bertrandt Group",
-   "role": "Data Scientist - Mantenimiento Predictivo E Ia Para Sistemas Aeronáuticos",
-   "location": "28906"
-  },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
    "id": "17604ff8bcbbf94b5013ecf41d4e122f",
    "company": "Alignerr",
@@ -1447,6 +1459,24 @@
    "company": "Ubisoft",
    "role": "Accountant Trainee",
    "location": "Barcelona"
+  },
+  "be6d959ba99d96f3d3eb924647ad31a4": {
+   "id": "be6d959ba99d96f3d3eb924647ad31a4",
+   "company": "MediamarktSaturn - Webshop Foundation",
+   "role": "Change & Adoption Analyst",
+   "location": "Es"
+  },
+  "7f29282046ef40654624d18a605871b9": {
+   "id": "7f29282046ef40654624d18a605871b9",
+   "company": "EY",
+   "role": "Consultor/a Junior - Sostenibilidad Ambiental",
+   "location": "Madrid +1"
+  },
+  "ae8fc48edc58524b8d3d96d15dc420ee": {
+   "id": "ae8fc48edc58524b8d3d96d15dc420ee",
+   "company": "Raona",
+   "role": "Consultor/a En Gestión Del Cambio Y Copilot",
+   "location": "Madrid +1"
   },
   "d2de78efb867763793833ba02249dbfe": {
    "id": "d2de78efb867763793833ba02249dbfe",
@@ -1826,12 +1856,6 @@
    "role": "Trabaja Con Nosotros - Profesionales Con Experiencia",
    "location": "Madrid"
   },
-  "c7876a29c65de395ae0819551f572eeb": {
-   "id": "c7876a29c65de395ae0819551f572eeb",
-   "company": "Raona",
-   "role": "Consultor/a En Gestión Del Cambio Y Copilot",
-   "location": "Madrid"
-  },
   "f996a40c6265194ded06faf9383843b0": {
    "id": "f996a40c6265194ded06faf9383843b0",
    "company": "Accenture Australia",
@@ -1874,12 +1898,6 @@
    "role": "Analista Financiero/a",
    "location": "Madrid"
   },
-  "d3aa4d679d136cd9b693adaa8daf15b0": {
-   "id": "d3aa4d679d136cd9b693adaa8daf15b0",
-   "company": "Verisure S.A.",
-   "role": "Consultor/a Customer Insights",
-   "location": "Pozuelo De AlarcóN +1"
-  },
   "514e0c4f0499f2df6d4e89d9c6ffe86f": {
    "id": "514e0c4f0499f2df6d4e89d9c6ffe86f",
    "company": "Merkle",
@@ -1915,6 +1933,30 @@
    "company": "Thermo Fisher Scientific",
    "role": "Assistant CRA",
    "location": "Barcelona +1"
+  },
+  "cb23399cf672f08fee1ec11239d5bb09": {
+   "id": "cb23399cf672f08fee1ec11239d5bb09",
+   "company": "serveo",
+   "role": "Operations Technician Government - Madrid",
+   "location": "Madrid"
+  },
+  "383cda9b619f5ec670b3b2c65a380305": {
+   "id": "383cda9b619f5ec670b3b2c65a380305",
+   "company": "Equinix",
+   "role": "Tecnico de Mantenimiento de Infraestructuras Criticas (nivel III)",
+   "location": "Madrid"
+  },
+  "90936a53443172b8d5f54a4bf1dedb32": {
+   "id": "90936a53443172b8d5f54a4bf1dedb32",
+   "company": "Otis",
+   "role": "Técnico (h/m) Aprendiz Grupo Otis Madrid",
+   "location": "Madrid"
+  },
+  "876b31abc94e68aee7639241b4398470": {
+   "id": "876b31abc94e68aee7639241b4398470",
+   "company": "WTW (Willis Towers Watson)",
+   "role": "Tramitador/a De Mantenimiento Y Averías",
+   "location": "Madrid"
   },
   "0fa3cfa2bc931735323619fe062f2e8d": {
    "id": "0fa3cfa2bc931735323619fe062f2e8d",
@@ -2372,29 +2414,11 @@
    "role": "Técnido De Servicios Técnicos - Gran Melia Fénix",
    "location": "Madrid"
   },
-  "ce20a711a6456ccdcbe473a4103b970b": {
-   "id": "ce20a711a6456ccdcbe473a4103b970b",
-   "company": "Wabtec Corporation",
-   "role": "Fiels Services Operator",
+  "50fb73e7d530216d74cb8b0442597599": {
+   "id": "50fb73e7d530216d74cb8b0442597599",
+   "company": "JYSK",
+   "role": "Vendedor/a - 30h - Madrid City (bravo Murillo)",
    "location": "Madrid"
-  },
-  "e0750a9415b5835b7c2ca5afeb07cf6b": {
-   "id": "e0750a9415b5835b7c2ca5afeb07cf6b",
-   "company": "Westinghouse Air Brake Technologies",
-   "role": "Fiels Services Operator",
-   "location": "Madrid"
-  },
-  "a4d777d495a73e5f2bc53e555eace658": {
-   "id": "a4d777d495a73e5f2bc53e555eace658",
-   "company": "VIE-INDIA",
-   "role": "Operador/a Mantenimiento De Máquinas",
-   "location": "Madrid"
-  },
-  "4d92c10d1d180b67ce7cd71cc2055ce6": {
-   "id": "4d92c10d1d180b67ce7cd71cc2055ce6",
-   "company": "PIMEC Jobs",
-   "role": "Mecánico/a Mantenimiento Industrial",
-   "location": "Barcelona"
   },
   "af0ff22a84f093bcd4e20a39f4bbd8af": {
    "id": "af0ff22a84f093bcd4e20a39f4bbd8af",
@@ -2545,12 +2569,6 @@
    "company": "Mango",
    "role": "Mozo/a De Almacen - Lliça D'amunt",
    "location": "Barcelona"
-  },
-  "b9f79d67564bb1ed175f67f06a08834d": {
-   "id": "b9f79d67564bb1ed175f67f06a08834d",
-   "company": "JYSK",
-   "role": "Vendedor/a - 30h - Madrid City (bravo Murillo)",
-   "location": "Madrid"
   },
   "269a53f7a7b9dd6ca67c15c2bd15d9d1": {
    "id": "269a53f7a7b9dd6ca67c15c2bd15d9d1",

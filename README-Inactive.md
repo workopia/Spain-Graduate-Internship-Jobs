@@ -4030,4 +4030,28 @@
 <tr><td>Verisure S.A.</td><td>Esg & Compliance Intern</td><td>Pozuelo De AlarcóN +1</td><td>2026-12-11</td></tr>
 <tr><td>Softtek</td><td>Software Engineer Web Java</td><td>Mexico +1</td><td>2026-12-11</td></tr>
 <tr><td>Arvato</td><td>Business Analyst (h/m)</td><td>Madrid</td><td>2026-12-11</td></tr>
+<tr><td>Johnson & Johnson</td><td>Finance Intern</td><td>Madrid</td><td>2026-12-12</td></tr>
+<tr><td>Valeo Service</td><td>Norms & Regulation Engineer Internship</td><td>Jaen</td><td>2026-12-12</td></tr>
+<tr><td>Mango</td><td>Intern Diseño - Teen</td><td>Palau</td><td>2026-12-12</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Rooms Operations Intern</td><td>Barcelona</td><td>2026-12-12</td></tr>
+<tr><td>VIE-INDIA</td><td>#discover I 2027-2028 Procurement And Site Support Internship</td><td>Getafe Area</td><td>2026-12-12</td></tr>
+<tr><td>Ericsson</td><td>Ai Adoption Developer Internship</td><td>Madrid +1</td><td>2026-12-12</td></tr>
+<tr><td>Mango</td><td>Intern Project Management Comunicación</td><td>Palau</td><td>2026-12-12</td></tr>
+<tr><td>Apple</td><td>Internship - Agentic Data Generation For High-fidelity Personal Data, Global Siri</td><td>Spain</td><td>2026-12-12</td></tr>
+<tr><td>Apple</td><td>Internship - Multilingual & Multimodal Understanding And Generation, Global Siri</td><td>Spain</td><td>2026-12-12</td></tr>
+<tr><td>VIE-INDIA</td><td>#discover I 2027-2028 Ariane 6 Production Support Intern</td><td>Getafe +1</td><td>2026-12-12</td></tr>
+<tr><td>VIE-INDIA</td><td>#discover I 2027-2028 Technical Areas Production Support Intern</td><td>Getafe +1</td><td>2026-12-12</td></tr>
+<tr><td>VIE-INDIA</td><td>Discover I 2027-2028 Structural Dynamics And Aeroelasticity Intern</td><td>Getafe Area</td><td>2026-12-12</td></tr>
+<tr><td>VIE-INDIA</td><td>Discover I 2027-2028 / Applying The V-model In A Real-world Space Mission Development Internship</td><td>Getafe Area</td><td>2026-12-12</td></tr>
+<tr><td>VIE-INDIA</td><td>#discover I 2026-2027 New Technologies Development And Implementation In Future Industrial Systems Intern</td><td>Getafe +1</td><td>2026-12-12</td></tr>
+<tr><td>VIE-INDIA</td><td>#discover I 2027-2028 Manufacturing Engineering S19 Internship</td><td>Getafe +1</td><td>2026-12-12</td></tr>
+<tr><td>ALS Limited</td><td>Ipa Infrastructure Intern</td><td>Madrid</td><td>2026-12-12</td></tr>
+<tr><td>Bertrandt Group</td><td>Data Scientist - Mantenimiento Predictivo E Ia Para Sistemas Aeronáuticos</td><td>28906</td><td>2026-12-12</td></tr>
+<tr><td>Raona</td><td>Consultor/a En Gestión Del Cambio Y Copilot</td><td>Madrid</td><td>2026-12-12</td></tr>
+<tr><td>Verisure S.A.</td><td>Consultor/a Customer Insights</td><td>Pozuelo De AlarcóN +1</td><td>2026-12-12</td></tr>
+<tr><td>Wabtec Corporation</td><td>Fiels Services Operator</td><td>Madrid</td><td>2026-12-12</td></tr>
+<tr><td>Westinghouse Air Brake Technologies</td><td>Fiels Services Operator</td><td>Madrid</td><td>2026-12-12</td></tr>
+<tr><td>VIE-INDIA</td><td>Operador/a Mantenimiento De Máquinas</td><td>Madrid</td><td>2026-12-12</td></tr>
+<tr><td>PIMEC Jobs</td><td>Mecánico/a Mantenimiento Industrial</td><td>Barcelona</td><td>2026-12-12</td></tr>
+<tr><td>JYSK</td><td>Vendedor/a - 30h - Madrid City (bravo Murillo)</td><td>Madrid</td><td>2026-12-12</td></tr>
 </table>
