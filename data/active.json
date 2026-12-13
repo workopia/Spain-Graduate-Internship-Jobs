@@ -1,7 +1,13 @@
 {
- "asOf": "2026-12-12",
- "count": 514,
+ "asOf": "2026-12-13",
+ "count": 512,
  "jobs": {
+  "1eb0ba92a110f6513067238196654932": {
+   "id": "1eb0ba92a110f6513067238196654932",
+   "company": "Mango",
+   "role": "Intern Calidad - Woman",
+   "location": "Palau"
+  },
   "fe146cc217e5b132843ef6bd468334b2": {
    "id": "fe146cc217e5b132843ef6bd468334b2",
    "company": "Zurich Insurance Group",
@@ -13,6 +19,12 @@
    "company": "Bausch + Lomb",
    "role": "Intern",
    "location": "Madrid"
+  },
+  "5321bd68349df22d856425694acad416": {
+   "id": "5321bd68349df22d856425694acad416",
+   "company": "Delivery Hero (foodpanda)",
+   "role": "Intern Catalog Content Global Hq",
+   "location": "Barcelona"
   },
   "e28ecebd4fce91351062c3a0e0a154dc": {
    "id": "e28ecebd4fce91351062c3a0e0a154dc",
@@ -26,11 +38,23 @@
    "role": "Prácticas Universitarias Construcciones",
    "location": "Barcelona"
   },
+  "dfdf8b3e5409f138e22d71b16952d66a": {
+   "id": "dfdf8b3e5409f138e22d71b16952d66a",
+   "company": "Allianz SE",
+   "role": "Risk (tprm) Intern",
+   "location": "Barcelona"
+  },
   "6ecc2da3d20dc73b6e3970db8cf5ab6b": {
    "id": "6ecc2da3d20dc73b6e3970db8cf5ab6b",
    "company": "Scuffers",
    "role": "Buyer Intern",
    "location": "Oficina"
+  },
+  "4bf6cd8465fc8c29d2a2094611dcf986": {
+   "id": "4bf6cd8465fc8c29d2a2094611dcf986",
+   "company": "Allianz SE",
+   "role": "Finance & Controlling Internship",
+   "location": "Barcelona +1"
   },
   "b5e09f5d4c26e2fd0d6a8a8d64447a3b": {
    "id": "b5e09f5d4c26e2fd0d6a8a8d64447a3b",
@@ -374,12 +398,6 @@
    "role": "Beca Industrialización",
    "location": "Barcelona"
   },
-  "6e96ddf46def4d32c68b48e42ed09ed8": {
-   "id": "6e96ddf46def4d32c68b48e42ed09ed8",
-   "company": "Delivery Hero (foodpanda)",
-   "role": "Intern Catalog Content Global Hq",
-   "location": "Barcelona"
-  },
   "d4a07d975dddeaa5a45ad2c35103f739": {
    "id": "d4a07d975dddeaa5a45ad2c35103f739",
    "company": "SAP SE",
@@ -464,29 +482,23 @@
    "role": "Analytical Consultant Intern/ Careerstart Internship Program 2027",
    "location": "Madrid"
   },
-  "d1a81cf8ca3b8ee48b39abe7277f7dfe": {
-   "id": "d1a81cf8ca3b8ee48b39abe7277f7dfe",
-   "company": "Four Seasons Hotels and Resorts",
-   "role": "Housekeeping Intern - Four Seasons Resort Mallorca At Formentor (season 2027)",
-   "location": "Illes Balears"
-  },
-  "35024d739c78ba5f62e865201024e1e1": {
-   "id": "35024d739c78ba5f62e865201024e1e1",
-   "company": "Ernst & Young",
-   "role": "Prácticas Comunicación Externa",
-   "location": "Madrid"
-  },
-  "2431c3bebde62f62d759374313ec92cb": {
-   "id": "2431c3bebde62f62d759374313ec92cb",
-   "company": "dacia",
-   "role": "Becario",
-   "location": "Palencia +1"
-  },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
    "company": "Jobgether",
    "role": "Graduate Software Engineer, Open Source And Linux, Canonical Ubuntu",
    "location": "Spain"
+  },
+  "5840654b5f1a3d75df534a42fc463361": {
+   "id": "5840654b5f1a3d75df534a42fc463361",
+   "company": "GK SOFTWARE SE",
+   "role": "Junior Software Engineer (all Genders)",
+   "location": "Barcelona"
+  },
+  "522a6b9f384da356cfd860fa76416936": {
+   "id": "522a6b9f384da356cfd860fa76416936",
+   "company": "Delivery Hero (foodpanda)",
+   "role": "Backend Engineer I (they/she/he)",
+   "location": "Barcelona"
   },
   "1f490c274f5312646409ba4c1ff5d2b8": {
    "id": "1f490c274f5312646409ba4c1ff5d2b8",
@@ -494,8 +506,8 @@
    "role": "Ground Station Software Engineer",
    "location": "Madrid"
   },
-  "f827e0bc29255ea30907343e208948cd": {
-   "id": "f827e0bc29255ea30907343e208948cd",
+  "333f566523b5c79cec4fffe56455d520": {
+   "id": "333f566523b5c79cec4fffe56455d520",
    "company": "Sopra Steria",
    "role": "Desarrollador/a Backend Experiencia Tesorería",
    "location": "Madrid"
@@ -511,12 +523,6 @@
    "company": "Softtek",
    "role": "Software Engineer Backend Springboot Pr",
    "location": "Madrid"
-  },
-  "7a0ac8a40b9579bb57d698f6977bc0d2": {
-   "id": "7a0ac8a40b9579bb57d698f6977bc0d2",
-   "company": "Delivery Hero (foodpanda)",
-   "role": "Backend Engineer I (they/she/he)",
-   "location": "Barcelona"
   },
   "d262b84ba768f561ca3e8198b656b892": {
    "id": "d262b84ba768f561ca3e8198b656b892",
@@ -906,12 +912,6 @@
    "id": "ba3433e4e271ed9cd8ccb6a241dbdc54",
    "company": "Airbus Defence and Space SAU",
    "role": "Onboard Safety-critical Firmware And Software Engineer",
-   "location": "Madrid"
-  },
-  "34acf9536fd71baf9ce5f8fde7e164df": {
-   "id": "34acf9536fd71baf9ce5f8fde7e164df",
-   "company": "Amazon",
-   "role": "Software Development Engineer, Books",
    "location": "Madrid"
   },
   "4ce96410db232b03f07da86d6f9f9692": {
@@ -3073,18 +3073,6 @@
    "company": "Melia",
    "role": "F&b Luxury B & Sa Out Specialist",
    "location": "Islas Baleares"
-  },
-  "fd18b76e4a2ee12bc321ff35102a78e9": {
-   "id": "fd18b76e4a2ee12bc321ff35102a78e9",
-   "company": "Temporing",
-   "role": "Administrativo/a Customer Service - Sant Boi De Llobregat",
-   "location": "Barcelona"
-  },
-  "9f1ed0a973b4b1c469c00cd1b3c56137": {
-   "id": "9f1ed0a973b4b1c469c00cd1b3c56137",
-   "company": "Richemont Australia Pty Ltd",
-   "role": "Boutique Assistant",
-   "location": "Barcelona"
   }
  }
 }

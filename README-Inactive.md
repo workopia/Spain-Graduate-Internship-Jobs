@@ -4054,4 +4054,13 @@
 <tr><td>VIE-INDIA</td><td>Operador/a Mantenimiento De Máquinas</td><td>Madrid</td><td>2026-12-12</td></tr>
 <tr><td>PIMEC Jobs</td><td>Mecánico/a Mantenimiento Industrial</td><td>Barcelona</td><td>2026-12-12</td></tr>
 <tr><td>JYSK</td><td>Vendedor/a - 30h - Madrid City (bravo Murillo)</td><td>Madrid</td><td>2026-12-12</td></tr>
+<tr><td>Delivery Hero (foodpanda)</td><td>Intern Catalog Content Global Hq</td><td>Barcelona</td><td>2026-12-13</td></tr>
+<tr><td>Four Seasons Hotels and Resorts</td><td>Housekeeping Intern - Four Seasons Resort Mallorca At Formentor (season 2027)</td><td>Illes Balears</td><td>2026-12-13</td></tr>
+<tr><td>Ernst & Young</td><td>Prácticas Comunicación Externa</td><td>Madrid</td><td>2026-12-13</td></tr>
+<tr><td>dacia</td><td>Becario</td><td>Palencia +1</td><td>2026-12-13</td></tr>
+<tr><td>Sopra Steria</td><td>Desarrollador/a Backend Experiencia Tesorería</td><td>Madrid</td><td>2026-12-13</td></tr>
+<tr><td>Delivery Hero (foodpanda)</td><td>Backend Engineer I (they/she/he)</td><td>Barcelona</td><td>2026-12-13</td></tr>
+<tr><td>Amazon</td><td>Software Development Engineer, Books</td><td>Madrid</td><td>2026-12-13</td></tr>
+<tr><td>Temporing</td><td>Administrativo/a Customer Service - Sant Boi De Llobregat</td><td>Barcelona</td><td>2026-12-13</td></tr>
+<tr><td>Richemont Australia Pty Ltd</td><td>Boutique Assistant</td><td>Barcelona</td><td>2026-12-13</td></tr>
 </table>
