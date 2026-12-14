@@ -4063,4 +4063,12 @@
 <tr><td>Amazon</td><td>Software Development Engineer, Books</td><td>Madrid</td><td>2026-12-13</td></tr>
 <tr><td>Temporing</td><td>Administrativo/a Customer Service - Sant Boi De Llobregat</td><td>Barcelona</td><td>2026-12-13</td></tr>
 <tr><td>Richemont Australia Pty Ltd</td><td>Boutique Assistant</td><td>Barcelona</td><td>2026-12-13</td></tr>
+<tr><td>SAS</td><td>Analytical Consultant Intern/ Careerstart Internship Program 2027</td><td>Madrid</td><td>2026-12-14</td></tr>
+<tr><td>Indra group</td><td>Ingeniero/a De Desarrollo Software C++</td><td>Madrid</td><td>2026-12-14</td></tr>
+<tr><td>Airbus Defence and Space SAU</td><td>Onboard Safety-critical Firmware And Software Engineer</td><td>Madrid</td><td>2026-12-14</td></tr>
+<tr><td>Softtek</td><td>Data Scientist</td><td>Madrid</td><td>2026-12-14</td></tr>
+<tr><td>NIQ</td><td>Data Operations Analyst</td><td>Madrid</td><td>2026-12-14</td></tr>
+<tr><td>Salesforce</td><td>Ai Builder, Emerging Talent - Spanish Market</td><td>Madrid</td><td>2026-12-14</td></tr>
+<tr><td>Onespan</td><td>Ai Automation Engineer</td><td>Barcelona</td><td>2026-12-14</td></tr>
+<tr><td>ACCIONA Energia</td><td>Analista Financiero/a</td><td>Madrid</td><td>2026-12-14</td></tr>
 </table>

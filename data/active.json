@@ -1,7 +1,13 @@
 {
- "asOf": "2026-12-13",
- "count": 512,
+ "asOf": "2026-12-14",
+ "count": 507,
  "jobs": {
+  "3149911357bcd14422b5927d640d6861": {
+   "id": "3149911357bcd14422b5927d640d6861",
+   "company": "Jet Aviation",
+   "role": "Internship - Electrical Engineering - 6 Months In Madrid",
+   "location": "Madrid"
+  },
   "1eb0ba92a110f6513067238196654932": {
    "id": "1eb0ba92a110f6513067238196654932",
    "company": "Mango",
@@ -476,12 +482,6 @@
    "role": "Technical Consultant Intern/ Careerstart Internship Program 2027",
    "location": "Madrid"
   },
-  "ced09c14fe4bc8c69d41ca95b68d7ca6": {
-   "id": "ced09c14fe4bc8c69d41ca95b68d7ca6",
-   "company": "SAS",
-   "role": "Analytical Consultant Intern/ Careerstart Internship Program 2027",
-   "location": "Madrid"
-  },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
    "company": "Jobgether",
@@ -902,18 +902,6 @@
    "role": "Simulation Software Engineer – Eurofighter Flight Simulator",
    "location": "Madrid"
   },
-  "f273396b522efdd7feb5f255f3985d2a": {
-   "id": "f273396b522efdd7feb5f255f3985d2a",
-   "company": "Indra group",
-   "role": "Ingeniero/a De Desarrollo Software C++",
-   "location": "Madrid"
-  },
-  "ba3433e4e271ed9cd8ccb6a241dbdc54": {
-   "id": "ba3433e4e271ed9cd8ccb6a241dbdc54",
-   "company": "Airbus Defence and Space SAU",
-   "role": "Onboard Safety-critical Firmware And Software Engineer",
-   "location": "Madrid"
-  },
   "4ce96410db232b03f07da86d6f9f9692": {
    "id": "4ce96410db232b03f07da86d6f9f9692",
    "company": "Merkle",
@@ -972,6 +960,12 @@
    "id": "486375b3440a90b4e318f1011cd1ac48",
    "company": "IQVIA UK",
    "role": "Fresh Graduate Data Analyst (python/sql) - French Native Speaker (spain Remote)",
+   "location": "Madrid"
+  },
+  "978b51a5c7c9876b9d1b3432e68e37cc": {
+   "id": "978b51a5c7c9876b9d1b3432e68e37cc",
+   "company": "CGI",
+   "role": "Data Analyst. Inglés Alto",
    "location": "Madrid"
   },
   "40bc5ec1284c704cf4327653fbe6ba71": {
@@ -1302,30 +1296,6 @@
    "id": "b01a33be241646921620ce8493f89ee9",
    "company": "Buynomics",
    "role": "Junior Data Scientist - Commercial Excellence (m/f/d)",
-   "location": "Barcelona"
-  },
-  "56efeb3a38f1c85fd4d68760f68bff34": {
-   "id": "56efeb3a38f1c85fd4d68760f68bff34",
-   "company": "Softtek",
-   "role": "Data Scientist",
-   "location": "Madrid"
-  },
-  "c43ce186cf76267f90ad0dcb06f73db9": {
-   "id": "c43ce186cf76267f90ad0dcb06f73db9",
-   "company": "NIQ",
-   "role": "Data Operations Analyst",
-   "location": "Madrid"
-  },
-  "29ea1e94f31bcaeea83733385982e47d": {
-   "id": "29ea1e94f31bcaeea83733385982e47d",
-   "company": "Salesforce",
-   "role": "Ai Builder, Emerging Talent - Spanish Market",
-   "location": "Madrid"
-  },
-  "81f89974e3aeeb57f9e5e6872d055604": {
-   "id": "81f89974e3aeeb57f9e5e6872d055604",
-   "company": "Onespan",
-   "role": "Ai Automation Engineer",
    "location": "Barcelona"
   },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
@@ -1891,12 +1861,6 @@
    "company": "Accenture Australia",
    "role": "Accounting Business Analyst",
    "location": "Barcelona"
-  },
-  "2ab5edcf2a2dfb821fa11479acc2ee63": {
-   "id": "2ab5edcf2a2dfb821fa11479acc2ee63",
-   "company": "ACCIONA Energia",
-   "role": "Analista Financiero/a",
-   "location": "Madrid"
   },
   "514e0c4f0499f2df6d4e89d9c6ffe86f": {
    "id": "514e0c4f0499f2df6d4e89d9c6ffe86f",
@@ -2923,6 +2887,12 @@
    "company": "KION North America Corporation",
    "role": "Service Coordinator Support",
    "location": "Salamanca"
+  },
+  "fd7c9d4849b332d03bade47d18c031ba": {
+   "id": "fd7c9d4849b332d03bade47d18c031ba",
+   "company": "Marriott International",
+   "role": "Administrative Internship (starting Summer 2027) - Hotel Arts Barcelona",
+   "location": "Barcelona"
   },
   "d4c38d555ccd8fa63a412ff04cbc0f13": {
    "id": "d4c38d555ccd8fa63a412ff04cbc0f13",
