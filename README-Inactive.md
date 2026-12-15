@@ -4071,4 +4071,24 @@
 <tr><td>Salesforce</td><td>Ai Builder, Emerging Talent - Spanish Market</td><td>Madrid</td><td>2026-12-14</td></tr>
 <tr><td>Onespan</td><td>Ai Automation Engineer</td><td>Barcelona</td><td>2026-12-14</td></tr>
 <tr><td>ACCIONA Energia</td><td>Analista Financiero/a</td><td>Madrid</td><td>2026-12-14</td></tr>
+<tr><td>Satair (an Airbus Services Company)</td><td>#discover I 2027-2028 Data Analytics For Sa Internship</td><td>Getafe Area</td><td>2026-12-15</td></tr>
+<tr><td>Satair (an Airbus Services Company)</td><td>#discover I 2027-2028 Production Support A350 S19 Line 1 Internship</td><td>Getafe +1</td><td>2026-12-15</td></tr>
+<tr><td>Satair (an Airbus Services Company)</td><td>#discover I 2027-2028 Systems Installation Intern</td><td>Madrid</td><td>2026-12-15</td></tr>
+<tr><td>SAS</td><td>Technical Consultant Intern/ Careerstart Internship Program 2027</td><td>Madrid</td><td>2026-12-15</td></tr>
+<tr><td>Jobgether</td><td>Forward Deployed Agile Software Engineer</td><td>Spain</td><td>2026-12-15</td></tr>
+<tr><td>Airbus Defence and Space SAU</td><td>Modelling And Simulation Junior Software Engineer</td><td>Madrid</td><td>2026-12-15</td></tr>
+<tr><td>Airbus Defence and Space SAU</td><td>Simulation Software Engineer – Eurofighter Flight Simulator</td><td>Madrid</td><td>2026-12-15</td></tr>
+<tr><td>IQVIA UK</td><td>Fresh Graduate Data Analyst (python/sql) - French Native Speaker (spain Remote)</td><td>Madrid</td><td>2026-12-15</td></tr>
+<tr><td>Zurich Insurance Company Ltd</td><td>Ai &amp; Process Automation Engineer (agents, Automation &amp; Digitalisation)</td><td>Barcelona</td><td>2026-12-15</td></tr>
+<tr><td>Buynomics</td><td>Junior Data Scientist - Commercial Excellence (m/f/d)</td><td>Barcelona</td><td>2026-12-15</td></tr>
+<tr><td>Zurich Insurance Company Ltd</td><td>Servicenow Business Analyst Intern</td><td>Barcelona</td><td>2026-12-15</td></tr>
+<tr><td>Zurich Insurance Company Ltd</td><td>Consultor/a Grandes Empresas Madrid - Temporal</td><td>Madrid</td><td>2026-12-15</td></tr>
+<tr><td>MSX International Ltd</td><td>Consultor/a De Digitalización De Postventa</td><td>Madrid</td><td>2026-12-15</td></tr>
+<tr><td>Accenture Australia</td><td>Business Analyst</td><td>Madrid</td><td>2026-12-15</td></tr>
+<tr><td>Accenture Australia</td><td>Accounting Business Analyst</td><td>Barcelona</td><td>2026-12-15</td></tr>
+<tr><td>Eulen S.A</td><td>Oficial De Teleasistencia-técnico En Emergencias Sustitución Fines De Semana</td><td>Madrid</td><td>2026-12-15</td></tr>
+<tr><td>Melia</td><td>Técnido De Servicios Técnicos - Gran Melia Fénix</td><td>Madrid</td><td>2026-12-15</td></tr>
+<tr><td>Swarovski Australia</td><td>Dependiente/a (campaña Part Time 20h) - Eci Campo Naciones</td><td>Madrid</td><td>2026-12-15</td></tr>
+<tr><td>Swarovski Australia</td><td>Dependiente/ Part Time 20h Store Eci Goya</td><td>Madrid</td><td>2026-12-15</td></tr>
+<tr><td>Melia</td><td>F&b Luxury B & Sa Out Specialist</td><td>Islas Baleares</td><td>2026-12-15</td></tr>
 </table>

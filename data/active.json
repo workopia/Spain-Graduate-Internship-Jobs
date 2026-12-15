@@ -1,7 +1,31 @@
 {
- "asOf": "2026-12-14",
- "count": 507,
+ "asOf": "2026-12-15",
+ "count": 500,
  "jobs": {
+  "0394a5bb973f3284067600d295ee226f": {
+   "id": "0394a5bb973f3284067600d295ee226f",
+   "company": "EDP - ENERGIAS DE PORTUGAL S.A",
+   "role": "Energy Assessment Intern",
+   "location": "Madrid"
+  },
+  "2c13801a54be1b50f776b36e18a46250": {
+   "id": "2c13801a54be1b50f776b36e18a46250",
+   "company": "GE Vernova",
+   "role": "Customer Fulfilment Intern",
+   "location": "Madrid +1"
+  },
+  "6af2043e91d669c3c668e7afb81375a6": {
+   "id": "6af2043e91d669c3c668e7afb81375a6",
+   "company": "General Mills Inc.",
+   "role": "Sales Ooh Intern",
+   "location": "Madrid +1"
+  },
+  "d9686befc93d18c1fb2cd82b6e5e8a1d": {
+   "id": "d9686befc93d18c1fb2cd82b6e5e8a1d",
+   "company": "Grupo Hotusa",
+   "role": "Becario/a Comercial",
+   "location": "Barcelona"
+  },
   "3149911357bcd14422b5927d640d6861": {
    "id": "3149911357bcd14422b5927d640d6861",
    "company": "Jet Aviation",
@@ -458,35 +482,23 @@
    "role": "#mair2027 Stress Methods Internship",
    "location": "Getafe Area"
   },
-  "652280b7fff7f66ea1eaa1883145811c": {
-   "id": "652280b7fff7f66ea1eaa1883145811c",
-   "company": "Satair (an Airbus Services Company)",
-   "role": "#discover I 2027-2028 Data Analytics For Sa Internship",
-   "location": "Getafe Area"
-  },
-  "b9e22738f372cc3ac16918dfd2c5b632": {
-   "id": "b9e22738f372cc3ac16918dfd2c5b632",
-   "company": "Satair (an Airbus Services Company)",
-   "role": "#discover I 2027-2028 Production Support A350 S19 Line 1 Internship",
-   "location": "Getafe +1"
-  },
-  "b37b924cdb3fbd6fa76f02590c39da7f": {
-   "id": "b37b924cdb3fbd6fa76f02590c39da7f",
-   "company": "Satair (an Airbus Services Company)",
-   "role": "#discover I 2027-2028 Systems Installation Intern",
-   "location": "Madrid"
-  },
-  "7bd4a20446cbaed12b6e4264781525f8": {
-   "id": "7bd4a20446cbaed12b6e4264781525f8",
-   "company": "SAS",
-   "role": "Technical Consultant Intern/ Careerstart Internship Program 2027",
-   "location": "Madrid"
-  },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
    "company": "Jobgether",
    "role": "Graduate Software Engineer, Open Source And Linux, Canonical Ubuntu",
    "location": "Spain"
+  },
+  "16017ce5686847d878ded9ad10e9dad6": {
+   "id": "16017ce5686847d878ded9ad10e9dad6",
+   "company": "Roche",
+   "role": "Software Engineer",
+   "location": "Sant Cugat Del Vall +1"
+  },
+  "3c2985537df00a51c9d73653111ce0bc": {
+   "id": "3c2985537df00a51c9d73653111ce0bc",
+   "company": "Airbus",
+   "role": "Simulation Software Engineer",
+   "location": "Madrid"
   },
   "5840654b5f1a3d75df534a42fc463361": {
    "id": "5840654b5f1a3d75df534a42fc463361",
@@ -884,24 +896,6 @@
    "role": "Ingeniero/a De Desarrollo Software C++",
    "location": "Madrid"
   },
-  "0726e8d8bd7af4732a75fe24f6b0ce09": {
-   "id": "0726e8d8bd7af4732a75fe24f6b0ce09",
-   "company": "Jobgether",
-   "role": "Forward Deployed Agile Software Engineer",
-   "location": "Spain"
-  },
-  "7f2256187c634f065b742b20a16f1baa": {
-   "id": "7f2256187c634f065b742b20a16f1baa",
-   "company": "Airbus Defence and Space SAU",
-   "role": "Modelling And Simulation Junior Software Engineer",
-   "location": "Madrid"
-  },
-  "65af18bbcf5b9539db7bdb2e34936e81": {
-   "id": "65af18bbcf5b9539db7bdb2e34936e81",
-   "company": "Airbus Defence and Space SAU",
-   "role": "Simulation Software Engineer – Eurofighter Flight Simulator",
-   "location": "Madrid"
-  },
   "4ce96410db232b03f07da86d6f9f9692": {
    "id": "4ce96410db232b03f07da86d6f9f9692",
    "company": "Merkle",
@@ -956,10 +950,10 @@
    "role": "Senior Data Scientist – Finance Catalyst Program (leadership Development Rotational Program)",
    "location": "Barcelona +1"
   },
-  "486375b3440a90b4e318f1011cd1ac48": {
-   "id": "486375b3440a90b4e318f1011cd1ac48",
-   "company": "IQVIA UK",
-   "role": "Fresh Graduate Data Analyst (python/sql) - French Native Speaker (spain Remote)",
+  "d92ce7beffdd991602187068532ab057": {
+   "id": "d92ce7beffdd991602187068532ab057",
+   "company": "Schindler Elevator Ltd",
+   "role": "Técnico/a Junior De Reporting Y Data Analytics",
    "location": "Madrid"
   },
   "978b51a5c7c9876b9d1b3432e68e37cc": {
@@ -1286,18 +1280,6 @@
    "role": "System Engineering & Ai (hybrid)",
    "location": "Madrid"
   },
-  "abcd3f80933499a78e6321659bfe9074": {
-   "id": "abcd3f80933499a78e6321659bfe9074",
-   "company": "Zurich Insurance Company Ltd",
-   "role": "Ai &amp; Process Automation Engineer (agents, Automation &amp; Digitalisation)",
-   "location": "Barcelona"
-  },
-  "b01a33be241646921620ce8493f89ee9": {
-   "id": "b01a33be241646921620ce8493f89ee9",
-   "company": "Buynomics",
-   "role": "Junior Data Scientist - Commercial Excellence (m/f/d)",
-   "location": "Barcelona"
-  },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
    "id": "17604ff8bcbbf94b5013ecf41d4e122f",
    "company": "Alignerr",
@@ -1394,12 +1376,6 @@
    "role": "Business Analyst Intern - Emea Marketplaces Online Cx",
    "location": "Barcelona"
   },
-  "2a01dfcaf6d2ed3b7e0908550138f82a": {
-   "id": "2a01dfcaf6d2ed3b7e0908550138f82a",
-   "company": "Zurich Insurance Company Ltd",
-   "role": "Servicenow Business Analyst Intern",
-   "location": "Barcelona"
-  },
   "b396576cb4041ef7a74199e5a6fa4f6a": {
    "id": "b396576cb4041ef7a74199e5a6fa4f6a",
    "company": "Amazon Commercial Services Pty Ltd - F47",
@@ -1429,6 +1405,12 @@
    "company": "Ubisoft",
    "role": "Accountant Trainee",
    "location": "Barcelona"
+  },
+  "427e2a88e3af50f5459c9f1cd7b2010e": {
+   "id": "427e2a88e3af50f5459c9f1cd7b2010e",
+   "company": "SANTANDER CONSUMER BANK S.p.A",
+   "role": "Bpm (appian) - Ods",
+   "location": "Madrid"
   },
   "be6d959ba99d96f3d3eb924647ad31a4": {
    "id": "be6d959ba99d96f3d3eb924647ad31a4",
@@ -1838,30 +1820,6 @@
    "role": "Junior Finance Analyst",
    "location": "Madrid"
   },
-  "1615ff211c3490ab469f94582be87bcf": {
-   "id": "1615ff211c3490ab469f94582be87bcf",
-   "company": "Zurich Insurance Company Ltd",
-   "role": "Consultor/a Grandes Empresas Madrid - Temporal",
-   "location": "Madrid"
-  },
-  "08643742f1311f8142dbd74e55a6bdc5": {
-   "id": "08643742f1311f8142dbd74e55a6bdc5",
-   "company": "MSX International Ltd",
-   "role": "Consultor/a De Digitalización De Postventa",
-   "location": "Madrid"
-  },
-  "ee4e4f0fad71602efde58a9f4bb97930": {
-   "id": "ee4e4f0fad71602efde58a9f4bb97930",
-   "company": "Accenture Australia",
-   "role": "Business Analyst",
-   "location": "Madrid"
-  },
-  "02ec56ca42075970febc746017c00117": {
-   "id": "02ec56ca42075970febc746017c00117",
-   "company": "Accenture Australia",
-   "role": "Accounting Business Analyst",
-   "location": "Barcelona"
-  },
   "514e0c4f0499f2df6d4e89d9c6ffe86f": {
    "id": "514e0c4f0499f2df6d4e89d9c6ffe86f",
    "company": "Merkle",
@@ -1897,6 +1855,18 @@
    "company": "Thermo Fisher Scientific",
    "role": "Assistant CRA",
    "location": "Barcelona +1"
+  },
+  "e54e6245883b9f945f9492821d1be883": {
+   "id": "e54e6245883b9f945f9492821d1be883",
+   "company": "Schindler Elevator Ltd",
+   "role": "Técnico/a De Montaje Modernización De Ascensores - Madrid",
+   "location": "Madrid"
+  },
+  "d55ee5e96a81b713d35b5171a88e12ca": {
+   "id": "d55ee5e96a81b713d35b5171a88e12ca",
+   "company": "Gallagher Group Ltd",
+   "role": "Service Technician",
+   "location": "Madrid"
   },
   "cb23399cf672f08fee1ec11239d5bb09": {
    "id": "cb23399cf672f08fee1ec11239d5bb09",
@@ -2366,17 +2336,17 @@
    "role": "Técnico/a Mantenimiento Eléctrico / Clima",
    "location": "Barcelona"
   },
-  "15bf955f0a6b69357e45cf563a7a919a": {
-   "id": "15bf955f0a6b69357e45cf563a7a919a",
-   "company": "Eulen S.A",
-   "role": "Oficial De Teleasistencia-técnico En Emergencias Sustitución Fines De Semana",
+  "f27f1b8a54042a80f1afde91f6073972": {
+   "id": "f27f1b8a54042a80f1afde91f6073972",
+   "company": "Merkal Calzados S.L",
+   "role": "Vendedor/a 10 Horas Semanales",
    "location": "Madrid"
   },
-  "ea4de46acea4ea31437ec22f13414bbe": {
-   "id": "ea4de46acea4ea31437ec22f13414bbe",
-   "company": "Melia",
-   "role": "Técnido De Servicios Técnicos - Gran Melia Fénix",
-   "location": "Madrid"
+  "819e25f1bb74a3abd5fbe6d1cce1812e": {
+   "id": "819e25f1bb74a3abd5fbe6d1cce1812e",
+   "company": "JYSK",
+   "role": "Vendedor/a - 30 H - Sant Quirze Del Vallès",
+   "location": "Barcelona"
   },
   "50fb73e7d530216d74cb8b0442597599": {
    "id": "50fb73e7d530216d74cb8b0442597599",
@@ -2846,17 +2816,11 @@
    "role": "Vendedor/a Black Friday Parquesur",
    "location": "Madrid"
   },
-  "5dd17b089381feb9371ca461bb93dc19": {
-   "id": "5dd17b089381feb9371ca461bb93dc19",
-   "company": "Swarovski Australia",
-   "role": "Dependiente/a (campaña Part Time 20h) - Eci Campo Naciones",
-   "location": "Madrid"
-  },
-  "e6b368758d6b53fe077e2425caa506c4": {
-   "id": "e6b368758d6b53fe077e2425caa506c4",
-   "company": "Swarovski Australia",
-   "role": "Dependiente/ Part Time 20h Store Eci Goya",
-   "location": "Madrid"
+  "e48fc247e75400fd7e17a7af1479b2e9": {
+   "id": "e48fc247e75400fd7e17a7af1479b2e9",
+   "company": "New York State Electric & Gas",
+   "role": "Tecnico/a Auxiliar Administracion A",
+   "location": "Madrid +1"
   },
   "6be608c207ce95ec4738bb527a3b91d8": {
    "id": "6be608c207ce95ec4738bb527a3b91d8",
@@ -3037,12 +3001,6 @@
    "company": "Hospiten",
    "role": "Administrativo/a Con Inglés Para Hospiten Sur",
    "location": "Madrid"
-  },
-  "334c8873038da7b79b3cab8813cda133": {
-   "id": "334c8873038da7b79b3cab8813cda133",
-   "company": "Melia",
-   "role": "F&b Luxury B & Sa Out Specialist",
-   "location": "Islas Baleares"
   }
  }
 }
