@@ -1,18 +1,54 @@
 {
- "asOf": "2026-12-15",
- "count": 500,
+ "asOf": "2026-12-16",
+ "count": 495,
  "jobs": {
+  "8d2b8d760e0c39d7007515f17474e937": {
+   "id": "8d2b8d760e0c39d7007515f17474e937",
+   "company": "Allianz SE",
+   "role": "Culture And Engagement Internship",
+   "location": "Madrid +1"
+  },
+  "d12688303b08288c0aa1944987fabd48": {
+   "id": "d12688303b08288c0aa1944987fabd48",
+   "company": "Westinghouse Electric Company LLC",
+   "role": "Fluid Systems Intern",
+   "location": "Vila +1"
+  },
+  "2aad6a6669de2b02286ff742c329cc43": {
+   "id": "2aad6a6669de2b02286ff742c329cc43",
+   "company": "Dow Jones and Company",
+   "role": "Spring 2027 Internship Program - Product Analyst Intern",
+   "location": "Barcelona"
+  },
+  "7ce8d6944c56db5e98c5cf1cb88dba65": {
+   "id": "7ce8d6944c56db5e98c5cf1cb88dba65",
+   "company": "Allianz Technology SE",
+   "role": "Culture And Engagement Internship",
+   "location": "Madrid"
+  },
   "0394a5bb973f3284067600d295ee226f": {
    "id": "0394a5bb973f3284067600d295ee226f",
    "company": "EDP - ENERGIAS DE PORTUGAL S.A",
    "role": "Energy Assessment Intern",
    "location": "Madrid"
   },
+  "9deeefbd803c4b5191c0373ac1fc0a0b": {
+   "id": "9deeefbd803c4b5191c0373ac1fc0a0b",
+   "company": "Satair (an Airbus Services Company)",
+   "role": "#discover I 2027-2028 Airbus Cadiz Programme Management (vsm) Internship",
+   "location": "Cadiz Area"
+  },
   "2c13801a54be1b50f776b36e18a46250": {
    "id": "2c13801a54be1b50f776b36e18a46250",
    "company": "GE Vernova",
    "role": "Customer Fulfilment Intern",
    "location": "Madrid +1"
+  },
+  "198b365ce2bd6a39c0fff8997b634e61": {
+   "id": "198b365ce2bd6a39c0fff8997b634e61",
+   "company": "TEAM LEWIS",
+   "role": "Pr Intern",
+   "location": "Barcelona"
   },
   "6af2043e91d669c3c668e7afb81375a6": {
    "id": "6af2043e91d669c3c668e7afb81375a6",
@@ -25,6 +61,12 @@
    "company": "Grupo Hotusa",
    "role": "Becario/a Comercial",
    "location": "Barcelona"
+  },
+  "336dd30e739ebc3802f8de511ea6e459": {
+   "id": "336dd30e739ebc3802f8de511ea6e459",
+   "company": "Verisure S.A.",
+   "role": "Digital Procurement Transformation Intern",
+   "location": "Madrid +1"
   },
   "3149911357bcd14422b5927d640d6861": {
    "id": "3149911357bcd14422b5927d640d6861",
@@ -440,53 +482,17 @@
    "role": "Discover I 2027-2028 A330 Chief Engineer Office Internship",
    "location": "Madrid"
   },
-  "d1774c35b44ffbcc4a36b69669930bd1": {
-   "id": "d1774c35b44ffbcc4a36b69669930bd1",
-   "company": "Zurich Insurance Company Ltd",
-   "role": "Data Management Compliance Intern",
-   "location": "Spain"
-  },
-  "110bb721559f979cf3f824e2f6611b23": {
-   "id": "110bb721559f979cf3f824e2f6611b23",
-   "company": "BARCELO CORPORACION EMPRESARIAL SA",
-   "role": "Prácticas Expansión Corporativa",
-   "location": "Motta +1"
-  },
-  "f0c8edc8dab33579929f092dca8fb592": {
-   "id": "f0c8edc8dab33579929f092dca8fb592",
-   "company": "VIE-INDIA",
-   "role": "#discover 2027-2028 Maintenance Support To New Production Line In Illescas Plant Internship",
-   "location": "Madrid"
-  },
-  "f06194e437468457b1ad7f0f2bccbf1e": {
-   "id": "f06194e437468457b1ad7f0f2bccbf1e",
-   "company": "Zurich Insurance UK",
-   "role": "Data Management Compliance Intern",
-   "location": "Barcelona"
-  },
-  "0dca15e8fcf8564ecc573e3f00f7c8c1": {
-   "id": "0dca15e8fcf8564ecc573e3f00f7c8c1",
-   "company": "Four Seasons Hotels & Resorts",
-   "role": "Housekeeping Intern - Four Seasons Resort Mallorca At Formentor (season 2027)",
-   "location": "Formentor"
-  },
-  "62a1863059b14825ee011fcb9b43bdfc": {
-   "id": "62a1863059b14825ee011fcb9b43bdfc",
-   "company": "Satair (an Airbus Services Company)",
-   "role": "#mair2027 Stress Methods F&dt Internship",
-   "location": "Getafe Area"
-  },
-  "0d7a8ee7f44afb67e052d8a78c44feb2": {
-   "id": "0d7a8ee7f44afb67e052d8a78c44feb2",
-   "company": "Satair (an Airbus Services Company)",
-   "role": "#mair2027 Stress Methods Internship",
-   "location": "Getafe Area"
-  },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
    "company": "Jobgether",
    "role": "Graduate Software Engineer, Open Source And Linux, Canonical Ubuntu",
    "location": "Spain"
+  },
+  "2a17cb8127d1c4a4eb8bf9941f2d4f0d": {
+   "id": "2a17cb8127d1c4a4eb8bf9941f2d4f0d",
+   "company": "Airbus",
+   "role": "Onboard Safety Critical Software Engineer",
+   "location": "Getafe Area"
   },
   "16017ce5686847d878ded9ad10e9dad6": {
    "id": "16017ce5686847d878ded9ad10e9dad6",
@@ -498,6 +504,12 @@
    "id": "3c2985537df00a51c9d73653111ce0bc",
    "company": "Airbus",
    "role": "Simulation Software Engineer",
+   "location": "Madrid"
+  },
+  "78ee9c4af26cea3c9c2745e76523523f": {
+   "id": "78ee9c4af26cea3c9c2745e76523523f",
+   "company": "Sopra Steria",
+   "role": "Desarrollador/a Backend Experiencia Tesorería",
    "location": "Madrid"
   },
   "5840654b5f1a3d75df534a42fc463361": {
@@ -516,12 +528,6 @@
    "id": "1f490c274f5312646409ba4c1ff5d2b8",
    "company": "Airbus",
    "role": "Ground Station Software Engineer",
-   "location": "Madrid"
-  },
-  "333f566523b5c79cec4fffe56455d520": {
-   "id": "333f566523b5c79cec4fffe56455d520",
-   "company": "Sopra Steria",
-   "role": "Desarrollador/a Backend Experiencia Tesorería",
    "location": "Madrid"
   },
   "9ef8b358328c88475e550fb0b1b220aa": {
@@ -883,18 +889,6 @@
    "company": "Sanofi",
    "role": "Software Engineer Specialist - Data And Ai",
    "location": "Barcelona"
-  },
-  "f8504be1cce6876f4ca989e23bfdd316": {
-   "id": "f8504be1cce6876f4ca989e23bfdd316",
-   "company": "Allianz SE",
-   "role": "Forward Deployed Engineer(m/f/d)",
-   "location": "Barcelona"
-  },
-  "0d8d43be2a56ed8b5cf99d0b658a4b7f": {
-   "id": "0d8d43be2a56ed8b5cf99d0b658a4b7f",
-   "company": "minsait",
-   "role": "Ingeniero/a De Desarrollo Software C++",
-   "location": "Madrid"
   },
   "4ce96410db232b03f07da86d6f9f9692": {
    "id": "4ce96410db232b03f07da86d6f9f9692",
@@ -1261,24 +1255,6 @@
    "company": "Levis Media",
    "role": "Data Scientist",
    "location": "Barcelona"
-  },
-  "194c752842e6a7818c8dbbdb7d0c7bb5": {
-   "id": "194c752842e6a7818c8dbbdb7d0c7bb5",
-   "company": "Roche Holding AG",
-   "role": "Ai Engineer",
-   "location": "Madrid"
-  },
-  "7de9c632d986110e967113c9ed3da1e2": {
-   "id": "7de9c632d986110e967113c9ed3da1e2",
-   "company": "Datavant",
-   "role": "Data Scientist (privacy)",
-   "location": "Barcelona"
-  },
-  "6cbdaa5bf4070d4cda2583257b1510e9": {
-   "id": "6cbdaa5bf4070d4cda2583257b1510e9",
-   "company": "THALES",
-   "role": "System Engineering & Ai (hybrid)",
-   "location": "Madrid"
   },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
    "id": "17604ff8bcbbf94b5013ecf41d4e122f",
@@ -1808,18 +1784,6 @@
    "role": "Trabaja Con Nosotros - Profesionales Con Experiencia",
    "location": "Madrid"
   },
-  "f996a40c6265194ded06faf9383843b0": {
-   "id": "f996a40c6265194ded06faf9383843b0",
-   "company": "Accenture Australia",
-   "role": "Consultor Funcional Salesforce",
-   "location": "Madrid"
-  },
-  "df25d06a5ee91f40c67c114888633ff7": {
-   "id": "df25d06a5ee91f40c67c114888633ff7",
-   "company": "Corby Spirit and Wine Ltd",
-   "role": "Junior Finance Analyst",
-   "location": "Madrid"
-  },
   "514e0c4f0499f2df6d4e89d9c6ffe86f": {
    "id": "514e0c4f0499f2df6d4e89d9c6ffe86f",
    "company": "Merkle",
@@ -1855,6 +1819,12 @@
    "company": "Thermo Fisher Scientific",
    "role": "Assistant CRA",
    "location": "Barcelona +1"
+  },
+  "a45dbecf1690af91949678141c0043e8": {
+   "id": "a45dbecf1690af91949678141c0043e8",
+   "company": "ENGIE ENERGIE SERVICES",
+   "role": "Técnico/a De Mantenimiento",
+   "location": "Barcelona"
   },
   "e54e6245883b9f945f9492821d1be883": {
    "id": "e54e6245883b9f945f9492821d1be883",
@@ -2144,12 +2114,6 @@
    "role": "Técnico/a De Mantenimiento Correturnos",
    "location": "Madrid"
   },
-  "4a9be3df98efdd662f654131d28061cf": {
-   "id": "4a9be3df98efdd662f654131d28061cf",
-   "company": "ENGIE ENERGIE SERVICES",
-   "role": "Técnico/a De Mantenimiento",
-   "location": "Madrid"
-  },
   "039fe7e705f10f3178b56e62e45302af": {
    "id": "039fe7e705f10f3178b56e62e45302af",
    "company": "Cooltra",
@@ -2334,6 +2298,18 @@
    "id": "29186aa58c5e4935003b15671dc4a632",
    "company": "Eulen S.A",
    "role": "Técnico/a Mantenimiento Eléctrico / Clima",
+   "location": "Barcelona"
+  },
+  "76cc618abd8b419a8a01148a06a6f8ad": {
+   "id": "76cc618abd8b419a8a01148a06a6f8ad",
+   "company": "JYSK",
+   "role": "Vendedor/a - 30h - Torrejón De Ardoz",
+   "location": "Salamanca"
+  },
+  "f1a2d7909d921bbeb2f5ae4e802b85a2": {
+   "id": "f1a2d7909d921bbeb2f5ae4e802b85a2",
+   "company": "HUGO BOSS AG",
+   "role": "Sales Associate La Roca Village Outlet 30h (f/m/x)",
    "location": "Barcelona"
   },
   "f27f1b8a54042a80f1afde91f6073972": {
@@ -2804,17 +2780,11 @@
    "role": "Vendedores/as Vans - Barcelona",
    "location": "Barcelona"
   },
-  "b81a9b734d8a5c679eb3b88ac8afeb7c": {
-   "id": "b81a9b734d8a5c679eb3b88ac8afeb7c",
-   "company": "Mango",
-   "role": "Vendedor/a Campaña De Navidad",
-   "location": "Barcelona"
-  },
-  "72b7663eb775564b24fd8ae388c2bad1": {
-   "id": "72b7663eb775564b24fd8ae388c2bad1",
-   "company": "Mango",
-   "role": "Vendedor/a Black Friday Parquesur",
-   "location": "Madrid"
+  "ba0edfa00ddd4490337cbc948be61022": {
+   "id": "ba0edfa00ddd4490337cbc948be61022",
+   "company": "unjobs.asia",
+   "role": "Administrative Assistant",
+   "location": "Madrid +1"
   },
   "e48fc247e75400fd7e17a7af1479b2e9": {
    "id": "e48fc247e75400fd7e17a7af1479b2e9",

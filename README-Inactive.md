@@ -4091,4 +4091,22 @@
 <tr><td>Swarovski Australia</td><td>Dependiente/a (campaña Part Time 20h) - Eci Campo Naciones</td><td>Madrid</td><td>2026-12-15</td></tr>
 <tr><td>Swarovski Australia</td><td>Dependiente/ Part Time 20h Store Eci Goya</td><td>Madrid</td><td>2026-12-15</td></tr>
 <tr><td>Melia</td><td>F&b Luxury B & Sa Out Specialist</td><td>Islas Baleares</td><td>2026-12-15</td></tr>
+<tr><td>Zurich Insurance Company Ltd</td><td>Data Management Compliance Intern</td><td>Spain</td><td>2026-12-16</td></tr>
+<tr><td>BARCELO CORPORACION EMPRESARIAL SA</td><td>Prácticas Expansión Corporativa</td><td>Motta +1</td><td>2026-12-16</td></tr>
+<tr><td>VIE-INDIA</td><td>#discover 2027-2028 Maintenance Support To New Production Line In Illescas Plant Internship</td><td>Madrid</td><td>2026-12-16</td></tr>
+<tr><td>Zurich Insurance UK</td><td>Data Management Compliance Intern</td><td>Barcelona</td><td>2026-12-16</td></tr>
+<tr><td>Four Seasons Hotels & Resorts</td><td>Housekeeping Intern - Four Seasons Resort Mallorca At Formentor (season 2027)</td><td>Formentor</td><td>2026-12-16</td></tr>
+<tr><td>Satair (an Airbus Services Company)</td><td>#mair2027 Stress Methods F&dt Internship</td><td>Getafe Area</td><td>2026-12-16</td></tr>
+<tr><td>Satair (an Airbus Services Company)</td><td>#mair2027 Stress Methods Internship</td><td>Getafe Area</td><td>2026-12-16</td></tr>
+<tr><td>Sopra Steria</td><td>Desarrollador/a Backend Experiencia Tesorería</td><td>Madrid</td><td>2026-12-16</td></tr>
+<tr><td>Allianz SE</td><td>Forward Deployed Engineer(m/f/d)</td><td>Barcelona</td><td>2026-12-16</td></tr>
+<tr><td>minsait</td><td>Ingeniero/a De Desarrollo Software C++</td><td>Madrid</td><td>2026-12-16</td></tr>
+<tr><td>Roche Holding AG</td><td>Ai Engineer</td><td>Madrid</td><td>2026-12-16</td></tr>
+<tr><td>Datavant</td><td>Data Scientist (privacy)</td><td>Barcelona</td><td>2026-12-16</td></tr>
+<tr><td>THALES</td><td>System Engineering & Ai (hybrid)</td><td>Madrid</td><td>2026-12-16</td></tr>
+<tr><td>Accenture Australia</td><td>Consultor Funcional Salesforce</td><td>Madrid</td><td>2026-12-16</td></tr>
+<tr><td>Corby Spirit and Wine Ltd</td><td>Junior Finance Analyst</td><td>Madrid</td><td>2026-12-16</td></tr>
+<tr><td>ENGIE ENERGIE SERVICES</td><td>Técnico/a De Mantenimiento</td><td>Madrid</td><td>2026-12-16</td></tr>
+<tr><td>Mango</td><td>Vendedor/a Campaña De Navidad</td><td>Barcelona</td><td>2026-12-16</td></tr>
+<tr><td>Mango</td><td>Vendedor/a Black Friday Parquesur</td><td>Madrid</td><td>2026-12-16</td></tr>
 </table>
