@@ -4109,4 +4109,19 @@
 <tr><td>ENGIE ENERGIE SERVICES</td><td>Técnico/a De Mantenimiento</td><td>Madrid</td><td>2026-12-16</td></tr>
 <tr><td>Mango</td><td>Vendedor/a Campaña De Navidad</td><td>Barcelona</td><td>2026-12-16</td></tr>
 <tr><td>Mango</td><td>Vendedor/a Black Friday Parquesur</td><td>Madrid</td><td>2026-12-16</td></tr>
+<tr><td>Airbus</td><td>Discover I 2027-2028 A330 Chief Engineer Office Internship</td><td>Madrid</td><td>2026-12-17</td></tr>
+<tr><td>NTT AUSTRALIA PTY</td><td>Cics Mainframe Systems Programmer</td><td>Madrid</td><td>2026-12-17</td></tr>
+<tr><td>Willenbrock Fordertechnik GmbH & Co. KG</td><td>System Software Engineer</td><td>Barcelona</td><td>2026-12-17</td></tr>
+<tr><td>Sanofi</td><td>Software Engineer Specialist - Data And Ai</td><td>Barcelona</td><td>2026-12-17</td></tr>
+<tr><td>Halfspace ApS</td><td>Especialista En Customer Insights & Analytics</td><td>Madrid</td><td>2026-12-17</td></tr>
+<tr><td>Levis Media</td><td>Data Scientist</td><td>Barcelona</td><td>2026-12-17</td></tr>
+<tr><td>Sulzer</td><td>Business Analyst, Wibu Operations</td><td>Cornellá</td><td>2026-12-17</td></tr>
+<tr><td>PwC UK</td><td>Consultor/a Sap Successfactors</td><td>Madrid</td><td>2026-12-17</td></tr>
+<tr><td>PwC UK</td><td>Trabaja Con Nosotros - Profesionales Con Experiencia</td><td>Madrid</td><td>2026-12-17</td></tr>
+<tr><td>Eulen S.A</td><td>Técnico/a De Mantenimiento</td><td>Madrid</td><td>2026-12-17</td></tr>
+<tr><td>Eulen S.A</td><td>Técnico/a Mantenimiento Eléctrico / Clima</td><td>Barcelona</td><td>2026-12-17</td></tr>
+<tr><td>IKEA</td><td>Vendedor/a / 20 Hrs, Indefinida, Ikea Torrejón</td><td>Madrid</td><td>2026-12-17</td></tr>
+<tr><td>Skechers U.S.A.</td><td>Vendedor/a-jornada Parcial 16h - Skechers Getafe</td><td>Madrid</td><td>2026-12-17</td></tr>
+<tr><td>VFC Corporation</td><td>Vendedores/as Vans - Barcelona</td><td>Barcelona</td><td>2026-12-17</td></tr>
+<tr><td>Hospiten</td><td>Administrativo/a Con Inglés Para Hospiten Sur</td><td>Madrid</td><td>2026-12-17</td></tr>
 </table>

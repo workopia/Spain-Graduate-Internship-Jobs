@@ -1,7 +1,13 @@
 {
- "asOf": "2026-12-16",
- "count": 495,
+ "asOf": "2026-12-17",
+ "count": 489,
  "jobs": {
+  "c88d9d0d76e4b48177a0ce078ef34835": {
+   "id": "c88d9d0d76e4b48177a0ce078ef34835",
+   "company": "Allianz SE",
+   "role": "Skills & Learning Intern",
+   "location": "Barcelona +1"
+  },
   "8d2b8d760e0c39d7007515f17474e937": {
    "id": "8d2b8d760e0c39d7007515f17474e937",
    "company": "Allianz SE",
@@ -476,17 +482,17 @@
    "role": "Diploma Student / Intern",
    "location": "Barcelona"
   },
-  "802018eb6ddf4960f7fc02d50af417b4": {
-   "id": "802018eb6ddf4960f7fc02d50af417b4",
-   "company": "Airbus",
-   "role": "Discover I 2027-2028 A330 Chief Engineer Office Internship",
-   "location": "Madrid"
-  },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
    "company": "Jobgether",
    "role": "Graduate Software Engineer, Open Source And Linux, Canonical Ubuntu",
    "location": "Spain"
+  },
+  "f15e297ee45eca81c046fed95adbf31b": {
+   "id": "f15e297ee45eca81c046fed95adbf31b",
+   "company": "GTT Communications",
+   "role": "Software Engineer",
+   "location": "Barcelona"
   },
   "2a17cb8127d1c4a4eb8bf9941f2d4f0d": {
    "id": "2a17cb8127d1c4a4eb8bf9941f2d4f0d",
@@ -872,24 +878,6 @@
    "role": "Desarrollador/a Backend .net",
    "location": "Madrid"
   },
-  "a20358146144da7a8604680864be021b": {
-   "id": "a20358146144da7a8604680864be021b",
-   "company": "NTT AUSTRALIA PTY",
-   "role": "Cics Mainframe Systems Programmer",
-   "location": "Madrid"
-  },
-  "101d0ad7b9669577e02c116d9afdb27c": {
-   "id": "101d0ad7b9669577e02c116d9afdb27c",
-   "company": "Willenbrock Fordertechnik GmbH & Co. KG",
-   "role": "System Software Engineer",
-   "location": "Barcelona"
-  },
-  "9582cf0c69b8c399b36d7b626698a131": {
-   "id": "9582cf0c69b8c399b36d7b626698a131",
-   "company": "Sanofi",
-   "role": "Software Engineer Specialist - Data And Ai",
-   "location": "Barcelona"
-  },
   "4ce96410db232b03f07da86d6f9f9692": {
    "id": "4ce96410db232b03f07da86d6f9f9692",
    "company": "Merkle",
@@ -1242,18 +1230,6 @@
    "id": "3830ae69cd236cc071dbd8fe368dd633",
    "company": "MediamarktSaturn - Webshop Foundation",
    "role": "Experienced Data Analyst - Digital Sales (m/f/d)",
-   "location": "Barcelona"
-  },
-  "ca2cfbcd85595806dbe34e326545c1fd": {
-   "id": "ca2cfbcd85595806dbe34e326545c1fd",
-   "company": "Halfspace ApS",
-   "role": "Especialista En Customer Insights & Analytics",
-   "location": "Madrid"
-  },
-  "168ef28527e93528546bbc8bb52b0eb9": {
-   "id": "168ef28527e93528546bbc8bb52b0eb9",
-   "company": "Levis Media",
-   "role": "Data Scientist",
    "location": "Barcelona"
   },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
@@ -1766,24 +1742,6 @@
    "role": "Analyst, Gcib Corporate Coverage",
    "location": "Madrid"
   },
-  "891048d61c0a021c1dfeb5f9f0c6bdc3": {
-   "id": "891048d61c0a021c1dfeb5f9f0c6bdc3",
-   "company": "Sulzer",
-   "role": "Business Analyst, Wibu Operations",
-   "location": "Cornellá"
-  },
-  "1f186350cf3e49d098fdbc95832e2524": {
-   "id": "1f186350cf3e49d098fdbc95832e2524",
-   "company": "PwC UK",
-   "role": "Consultor/a Sap Successfactors",
-   "location": "Madrid"
-  },
-  "58b9e2b1fac40fcdd1ba570d3c3fd943": {
-   "id": "58b9e2b1fac40fcdd1ba570d3c3fd943",
-   "company": "PwC UK",
-   "role": "Trabaja Con Nosotros - Profesionales Con Experiencia",
-   "location": "Madrid"
-  },
   "514e0c4f0499f2df6d4e89d9c6ffe86f": {
    "id": "514e0c4f0499f2df6d4e89d9c6ffe86f",
    "company": "Merkle",
@@ -1819,6 +1777,18 @@
    "company": "Thermo Fisher Scientific",
    "role": "Assistant CRA",
    "location": "Barcelona +1"
+  },
+  "b8e0c6c31ed296f46372abb1c6af7bc7": {
+   "id": "b8e0c6c31ed296f46372abb1c6af7bc7",
+   "company": "Valmet",
+   "role": "Técnico De Mantenimiento Mecánico",
+   "location": "Zaragoza"
+  },
+  "b004363b60ebe9a803cec00ed0571bd3": {
+   "id": "b004363b60ebe9a803cec00ed0571bd3",
+   "company": "SANDVIK",
+   "role": "Técnico De Taller (madrid)",
+   "location": "Madrid"
   },
   "a45dbecf1690af91949678141c0043e8": {
    "id": "a45dbecf1690af91949678141c0043e8",
@@ -2288,17 +2258,23 @@
    "role": "Responsable De Servicios Técnicos Y Soluciones",
    "location": "Madrid"
   },
-  "bcc310940b5a24c96871afe2d5255cb1": {
-   "id": "bcc310940b5a24c96871afe2d5255cb1",
-   "company": "Eulen S.A",
-   "role": "Técnico/a De Mantenimiento",
+  "75826d849f142238364710aad26397ca": {
+   "id": "75826d849f142238364710aad26397ca",
+   "company": "Perk",
+   "role": "Enterprise Sales Associate - France",
+   "location": "Barcelona"
+  },
+  "85b31c2350d0374db5346e80769f5343": {
+   "id": "85b31c2350d0374db5346e80769f5343",
+   "company": "obramat.es",
+   "role": "Vendedor/a Retail (40h Indefinido)_almacén Leganés",
    "location": "Madrid"
   },
-  "29186aa58c5e4935003b15671dc4a632": {
-   "id": "29186aa58c5e4935003b15671dc4a632",
-   "company": "Eulen S.A",
-   "role": "Técnico/a Mantenimiento Eléctrico / Clima",
-   "location": "Barcelona"
+  "9a8926893bd8ecee69d921c9db1f72fb": {
+   "id": "9a8926893bd8ecee69d921c9db1f72fb",
+   "company": "obramat.es",
+   "role": "Almacén Rivas_ Vendedor/a Retail Indefinido 40h",
+   "location": "Madrid"
   },
   "76cc618abd8b419a8a01148a06a6f8ad": {
    "id": "76cc618abd8b419a8a01148a06a6f8ad",
@@ -2762,23 +2738,17 @@
    "role": "Sales Development Representative / Fx Sales Associate",
    "location": "Barcelona"
   },
-  "34ca3637995426372a274ec148c22778": {
-   "id": "34ca3637995426372a274ec148c22778",
-   "company": "IKEA",
-   "role": "Vendedor/a / 20 Hrs, Indefinida, Ikea Torrejón",
-   "location": "Madrid"
+  "9e5f831eefda5b3991feff1dfc9d677c": {
+   "id": "9e5f831eefda5b3991feff1dfc9d677c",
+   "company": "Regal Rexnord Corporation",
+   "role": "Contract Specialist",
+   "location": "Zizurkil"
   },
-  "7bc64af0b6b53167e003f566d4750afb": {
-   "id": "7bc64af0b6b53167e003f566d4750afb",
-   "company": "Skechers U.S.A.",
-   "role": "Vendedor/a-jornada Parcial 16h - Skechers Getafe",
-   "location": "Madrid"
-  },
-  "f06ddad52d768b4312801b3e8ebbd37d": {
-   "id": "f06ddad52d768b4312801b3e8ebbd37d",
-   "company": "VFC Corporation",
-   "role": "Vendedores/as Vans - Barcelona",
-   "location": "Barcelona"
+  "7c357b3cf53904b4fa4cd06436322e60": {
+   "id": "7c357b3cf53904b4fa4cd06436322e60",
+   "company": "UPS",
+   "role": "Admin For Saturdays",
+   "location": "Es +1"
   },
   "ba0edfa00ddd4490337cbc948be61022": {
    "id": "ba0edfa00ddd4490337cbc948be61022",
@@ -2965,12 +2935,6 @@
    "company": "MediamarktSaturn - Webshop Foundation",
    "role": "Administrativo/a Contable Junior",
    "location": "Barcelona"
-  },
-  "32f725266c31e8030c978572de3ece09": {
-   "id": "32f725266c31e8030c978572de3ece09",
-   "company": "Hospiten",
-   "role": "Administrativo/a Con Inglés Para Hospiten Sur",
-   "location": "Madrid"
   }
  }
 }
