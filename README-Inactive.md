@@ -4124,4 +4124,19 @@
 <tr><td>Skechers U.S.A.</td><td>Vendedor/a-jornada Parcial 16h - Skechers Getafe</td><td>Madrid</td><td>2026-12-17</td></tr>
 <tr><td>VFC Corporation</td><td>Vendedores/as Vans - Barcelona</td><td>Barcelona</td><td>2026-12-17</td></tr>
 <tr><td>Hospiten</td><td>Administrativo/a Con Inglés Para Hospiten Sur</td><td>Madrid</td><td>2026-12-17</td></tr>
+<tr><td>Ernst & Young Global Ltd</td><td>Prácticas Comunicación Externa</td><td>Madrid</td><td>2026-12-18</td></tr>
+<tr><td>JL</td><td>Intern, Real Estate Investment Banking</td><td>Madrid</td><td>2026-12-18</td></tr>
+<tr><td>SIX</td><td>Barcelona Margins Management & Payments Internship</td><td>Barcelona +1</td><td>2026-12-18</td></tr>
+<tr><td>Boston Scientific Foundation Inc</td><td>Rhythm Management Process & Programs Intern</td><td>Madrid</td><td>2026-12-18</td></tr>
+<tr><td>GE Vernova</td><td>Intern</td><td>Madrid +1</td><td>2026-12-18</td></tr>
+<tr><td>164</td><td>Beca Industrialización</td><td>Barcelona</td><td>2026-12-18</td></tr>
+<tr><td>SAP SE</td><td>Diploma Student / Intern</td><td>Barcelona</td><td>2026-12-18</td></tr>
+<tr><td>Indra group</td><td>Desarrollador/a Backend .net</td><td>Madrid</td><td>2026-12-18</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Becario/a Data Analytics - Supply Chain</td><td>Madrid</td><td>2026-12-18</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Experienced Data Analyst - Digital Sales (m/f/d)</td><td>Barcelona</td><td>2026-12-18</td></tr>
+<tr><td>Levata by Logiscenter</td><td>Responsable De Servicios Técnicos Y Soluciones</td><td>Madrid</td><td>2026-12-18</td></tr>
+<tr><td>HUGO BOSS AG</td><td>Sales Associate Outlet Las Rozas 24h (m/f/x)</td><td>Madrid</td><td>2026-12-18</td></tr>
+<tr><td>Ebury</td><td>Sales Development Representative / Fx Sales Associate</td><td>Barcelona</td><td>2026-12-18</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Asistente De Recepción, It Y Facilities</td><td>Madrid</td><td>2026-12-18</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Administrativo/a Contable Junior</td><td>Barcelona</td><td>2026-12-18</td></tr>
 </table>

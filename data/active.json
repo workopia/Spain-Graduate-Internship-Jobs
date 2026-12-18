@@ -1,7 +1,37 @@
 {
- "asOf": "2026-12-17",
- "count": 489,
+ "asOf": "2026-12-18",
+ "count": 491,
  "jobs": {
+  "68171900cc53113f6965d8b52ef77d4d": {
+   "id": "68171900cc53113f6965d8b52ef77d4d",
+   "company": "Allianz SE",
+   "role": "Strategy & Transformation Communications Intern",
+   "location": "Barcelona +1"
+  },
+  "f6ebdcc41282b419c0d4fc25ee57975a": {
+   "id": "f6ebdcc41282b419c0d4fc25ee57975a",
+   "company": "Boston Scientific Foundation Inc",
+   "role": "Talent Community: Emea Inclusion Intern- Madrid",
+   "location": "Madrid"
+  },
+  "c904783e9a814554df24cd2d0e56920f": {
+   "id": "c904783e9a814554df24cd2d0e56920f",
+   "company": "Boston Scientific",
+   "role": "Talent Community: Emea Inclusion Intern- Madrid",
+   "location": "Madrid"
+  },
+  "b30eeafce838660ee85198a40d486035": {
+   "id": "b30eeafce838660ee85198a40d486035",
+   "company": "Akamai Technologies",
+   "role": "Intern - Software Engineering Operations",
+   "location": "Madrid"
+  },
+  "de62407a2f6dd532e0fb359f77fc7249": {
+   "id": "de62407a2f6dd532e0fb359f77fc7249",
+   "company": "Thunes",
+   "role": "Go-to-market Operations & Enablement Intern",
+   "location": "Barcelona"
+  },
   "c88d9d0d76e4b48177a0ce078ef34835": {
    "id": "c88d9d0d76e4b48177a0ce078ef34835",
    "company": "Allianz SE",
@@ -25,6 +55,18 @@
    "company": "Dow Jones and Company",
    "role": "Spring 2027 Internship Program - Product Analyst Intern",
    "location": "Barcelona"
+  },
+  "29c60e05f6f2bdb7d4812054212fbd9a": {
+   "id": "29c60e05f6f2bdb7d4812054212fbd9a",
+   "company": "Marriott International",
+   "role": "Intern, Reservations Sales (6 Months Ftc) - W Barcelona",
+   "location": "Barcelona"
+  },
+  "83099707a632414a7bab7e6d7a45f37d": {
+   "id": "83099707a632414a7bab7e6d7a45f37d",
+   "company": "Marriott International",
+   "role": "Intern, Group Reservations Sales (6 Months Ftc) - W Barcelona",
+   "location": "Barcelona +1"
   },
   "7ce8d6944c56db5e98c5cf1cb88dba65": {
    "id": "7ce8d6944c56db5e98c5cf1cb88dba65",
@@ -440,53 +482,17 @@
    "role": "#discover I 2027/2028 Production Support Internship",
    "location": "Madrid"
   },
-  "50e9c72a4e4c71da56555fc96a0f3b11": {
-   "id": "50e9c72a4e4c71da56555fc96a0f3b11",
-   "company": "Ernst & Young Global Ltd",
-   "role": "Prácticas Comunicación Externa",
-   "location": "Madrid"
-  },
-  "a6fc99b479e4b073dfc2a9df9e04aebc": {
-   "id": "a6fc99b479e4b073dfc2a9df9e04aebc",
-   "company": "JL",
-   "role": "Intern, Real Estate Investment Banking",
-   "location": "Madrid"
-  },
-  "62beb1223403daf0e94a8dc094b656db": {
-   "id": "62beb1223403daf0e94a8dc094b656db",
-   "company": "SIX",
-   "role": "Barcelona Margins Management & Payments Internship",
-   "location": "Barcelona +1"
-  },
-  "76b44129f7e549c4ab2e1e6952cd65f2": {
-   "id": "76b44129f7e549c4ab2e1e6952cd65f2",
-   "company": "Boston Scientific Foundation Inc",
-   "role": "Rhythm Management Process & Programs Intern",
-   "location": "Madrid"
-  },
-  "938c74f656581c594119060ed22d1aaa": {
-   "id": "938c74f656581c594119060ed22d1aaa",
-   "company": "GE Vernova",
-   "role": "Intern",
-   "location": "Madrid +1"
-  },
-  "dbe657f3c225c4f0d8291f89e7defb04": {
-   "id": "dbe657f3c225c4f0d8291f89e7defb04",
-   "company": "164",
-   "role": "Beca Industrialización",
-   "location": "Barcelona"
-  },
-  "d4a07d975dddeaa5a45ad2c35103f739": {
-   "id": "d4a07d975dddeaa5a45ad2c35103f739",
-   "company": "SAP SE",
-   "role": "Diploma Student / Intern",
-   "location": "Barcelona"
-  },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
    "company": "Jobgether",
    "role": "Graduate Software Engineer, Open Source And Linux, Canonical Ubuntu",
    "location": "Spain"
+  },
+  "267aba8b7aec618b8d93c812c74a99cf": {
+   "id": "267aba8b7aec618b8d93c812c74a99cf",
+   "company": "Accenture",
+   "role": "Custom Software Engineer",
+   "location": "Madrid"
   },
   "f15e297ee45eca81c046fed95adbf31b": {
    "id": "f15e297ee45eca81c046fed95adbf31b",
@@ -872,12 +878,6 @@
    "role": "Software Engineering &amp; Cloud",
    "location": "EspañA"
   },
-  "618720bf4e767c57fbf784eb278f904c": {
-   "id": "618720bf4e767c57fbf784eb278f904c",
-   "company": "Indra group",
-   "role": "Desarrollador/a Backend .net",
-   "location": "Madrid"
-  },
   "4ce96410db232b03f07da86d6f9f9692": {
    "id": "4ce96410db232b03f07da86d6f9f9692",
    "company": "Merkle",
@@ -920,17 +920,23 @@
    "role": "Intern Applied Ai Engineering / Strategic Consulting (coe Tiger Team)",
    "location": "Madrid"
   },
-  "9a21044be611bc3e7a42f205da433157": {
-   "id": "9a21044be611bc3e7a42f205da433157",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Becario/a Data Analytics - Supply Chain",
-   "location": "Madrid"
-  },
   "868830eddc5bee4fdd508d639cfe45cb": {
    "id": "868830eddc5bee4fdd508d639cfe45cb",
    "company": "Galderma",
    "role": "Senior Data Scientist – Finance Catalyst Program (leadership Development Rotational Program)",
    "location": "Barcelona +1"
+  },
+  "3badccd9b832cab7936e03562b9dab15": {
+   "id": "3badccd9b832cab7936e03562b9dab15",
+   "company": "GRUPO SANTANDER",
+   "role": "Ai Process Transformation Specialist",
+   "location": "Madrid"
+  },
+  "dd8843ad97e050c67f56888f87e478d2": {
+   "id": "dd8843ad97e050c67f56888f87e478d2",
+   "company": "ATR (Airbus/Leonardo)",
+   "role": "Junior Big Data Scientist For The Services Analytics Plateau",
+   "location": "Madrid"
   },
   "d92ce7beffdd991602187068532ab057": {
    "id": "d92ce7beffdd991602187068532ab057",
@@ -1226,12 +1232,6 @@
    "role": "Junior Data Scientist",
    "location": "Barcelona"
   },
-  "3830ae69cd236cc071dbd8fe368dd633": {
-   "id": "3830ae69cd236cc071dbd8fe368dd633",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Experienced Data Analyst - Digital Sales (m/f/d)",
-   "location": "Barcelona"
-  },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
    "id": "17604ff8bcbbf94b5013ecf41d4e122f",
    "company": "Alignerr",
@@ -1357,6 +1357,24 @@
    "company": "Ubisoft",
    "role": "Accountant Trainee",
    "location": "Barcelona"
+  },
+  "a1410cba374b6d72483c96ad400bd312": {
+   "id": "a1410cba374b6d72483c96ad400bd312",
+   "company": "Bristol Myers Squibb",
+   "role": "Beca - Business Transformation & Capabilities",
+   "location": "Madrid"
+  },
+  "d91c0690bc4b84967bc1330e00fe4ba2": {
+   "id": "d91c0690bc4b84967bc1330e00fe4ba2",
+   "company": "Four Seasons Hotels & Resorts",
+   "role": "Revenue Analyst- Four Seasons Hotel Madrid",
+   "location": "Madrid"
+  },
+  "c4a81d594c2a86b3f8b53ebc1e31d0a9": {
+   "id": "c4a81d594c2a86b3f8b53ebc1e31d0a9",
+   "company": "Four Seasons Hotels and Resorts",
+   "role": "Revenue Analyst- Four Seasons Hotel Madrid",
+   "location": "Madrid"
   },
   "427e2a88e3af50f5459c9f1cd7b2010e": {
    "id": "427e2a88e3af50f5459c9f1cd7b2010e",
@@ -1777,6 +1795,12 @@
    "company": "Thermo Fisher Scientific",
    "role": "Assistant CRA",
    "location": "Barcelona +1"
+  },
+  "0bfb60e3911a7b1e7876de434235c565": {
+   "id": "0bfb60e3911a7b1e7876de434235c565",
+   "company": "SIXT",
+   "role": "Técnico/a Electricista De Mantenimiento De Instalaciones Electromecánicas (m/f/d)",
+   "location": "Madrid"
   },
   "b8e0c6c31ed296f46372abb1c6af7bc7": {
    "id": "b8e0c6c31ed296f46372abb1c6af7bc7",
@@ -2252,10 +2276,16 @@
    "role": "Técnico Service &amp; Support- Vilassar De Mar.",
    "location": "Barcelona"
   },
-  "c584c5b00fd3c6af07758a1129d235ba": {
-   "id": "c584c5b00fd3c6af07758a1129d235ba",
-   "company": "Levata by Logiscenter",
-   "role": "Responsable De Servicios Técnicos Y Soluciones",
+  "0e43f9ece3d4983644a20a4861eb0759": {
+   "id": "0e43f9ece3d4983644a20a4861eb0759",
+   "company": "HUGO BOSS AG",
+   "role": "Sales Associate Outlet Las Rozas 30h (m/f/x)",
+   "location": "Madrid"
+  },
+  "e40ba7b13a05c6270b35d251d723fe60": {
+   "id": "e40ba7b13a05c6270b35d251d723fe60",
+   "company": "HUGO BOSS AG",
+   "role": "Sales Associate Outlet Las Rozas 24h (m/f/x)",
    "location": "Madrid"
   },
   "75826d849f142238364710aad26397ca": {
@@ -2436,12 +2466,6 @@
    "id": "277e7ac755e4fb58239d9c897d6d3fb0",
    "company": "Under Armour",
    "role": "Sales Associate, Pt (12 Hours) - Eci Callao",
-   "location": "Madrid"
-  },
-  "ce799e824bebe7938334d8cfd164d450": {
-   "id": "ce799e824bebe7938334d8cfd164d450",
-   "company": "HUGO BOSS AG",
-   "role": "Sales Associate Outlet Las Rozas 24h (m/f/x)",
    "location": "Madrid"
   },
   "7de19a53472046979fa8ff5fd94a803a": {
@@ -2732,10 +2756,10 @@
    "role": "Almacen Salamanca_vendedor/a Electricidad Experto (indefinido)",
    "location": "Salamanca"
   },
-  "d141dc3270caadd346dfa45d4b3c19d0": {
-   "id": "d141dc3270caadd346dfa45d4b3c19d0",
-   "company": "Ebury",
-   "role": "Sales Development Representative / Fx Sales Associate",
+  "a5f47a41c4d3331028b11ad6d8e7807b": {
+   "id": "a5f47a41c4d3331028b11ad6d8e7807b",
+   "company": "PIMEC Jobs",
+   "role": "Administrativo/a – Inglés Alto",
    "location": "Barcelona"
   },
   "9e5f831eefda5b3991feff1dfc9d677c": {
@@ -2922,18 +2946,6 @@
    "id": "e8becd93df645965586868dcf9568436",
    "company": "TheFork",
    "role": "Internal Communications & Engagement Specialist",
-   "location": "Barcelona"
-  },
-  "4c20d4038eb5f7d40bc3bb7433ed2790": {
-   "id": "4c20d4038eb5f7d40bc3bb7433ed2790",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Asistente De Recepción, It Y Facilities",
-   "location": "Madrid"
-  },
-  "257af246c82017bd0982868e6a858572": {
-   "id": "257af246c82017bd0982868e6a858572",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Administrativo/a Contable Junior",
    "location": "Barcelona"
   }
  }
