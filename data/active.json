@@ -1,7 +1,49 @@
 {
- "asOf": "2026-12-18",
- "count": 491,
+ "asOf": "2026-12-19",
+ "count": 492,
  "jobs": {
+  "6e0b359e37b9d4821779f412436b8458": {
+   "id": "6e0b359e37b9d4821779f412436b8458",
+   "company": "GE Vernova",
+   "role": "Redefinition Of Parameter Architecture For Controls Internship",
+   "location": "Barcelona"
+  },
+  "a7f47c80dd3b322a76cbdda45224ff37": {
+   "id": "a7f47c80dd3b322a76cbdda45224ff37",
+   "company": "GE Vernova",
+   "role": "Alarm Persistence And Recovery Architecture Internship",
+   "location": "Barcelona"
+  },
+  "e48a6608e844e8aa664a41c9d5f332fc": {
+   "id": "e48a6608e844e8aa664a41c9d5f332fc",
+   "company": "GE Vernova",
+   "role": "Cost Modeling Intern",
+   "location": "Madrid +1"
+  },
+  "fc16f926dd6453a27583e78462e63301": {
+   "id": "fc16f926dd6453a27583e78462e63301",
+   "company": "ATR (Airbus/Leonardo)",
+   "role": "#discover I 2027-2028 Technology Partnerships Intern",
+   "location": "Getafe Area"
+  },
+  "6fb8b8e5bfe3d0d2399ae6d33886bfe5": {
+   "id": "6fb8b8e5bfe3d0d2399ae6d33886bfe5",
+   "company": "Roche",
+   "role": "Global Technical Support & Ai Intern",
+   "location": "Sant Cugat Del Vall"
+  },
+  "0273a0f663e15ad948589b0cbfc9c7ca": {
+   "id": "0273a0f663e15ad948589b0cbfc9c7ca",
+   "company": "TikTok",
+   "role": "Merchant Acquisition & Development Project Intern (tiktok Shop - Madrid) - 2027 Start",
+   "location": "Madrid +1"
+  },
+  "cce2b0e6440ade981588391d2a6a811f": {
+   "id": "cce2b0e6440ade981588391d2a6a811f",
+   "company": "Inspired Education Group",
+   "role": "Teaching Assistant Internship",
+   "location": "Madrid +5"
+  },
   "68171900cc53113f6965d8b52ef77d4d": {
    "id": "68171900cc53113f6965d8b52ef77d4d",
    "company": "Allianz SE",
@@ -19,6 +61,12 @@
    "company": "Boston Scientific",
    "role": "Talent Community: Emea Inclusion Intern- Madrid",
    "location": "Madrid"
+  },
+  "acccd3ac525e368d23bf7e6adc4787b3": {
+   "id": "acccd3ac525e368d23bf7e6adc4787b3",
+   "company": "Marriott International",
+   "role": "F&b Trainee - Renaissance Barcelona",
+   "location": "Barcelona +1"
   },
   "b30eeafce838660ee85198a40d486035": {
    "id": "b30eeafce838660ee85198a40d486035",
@@ -432,54 +480,6 @@
    "id": "1515566afb90392a265c003b4ae56437",
    "company": "INNOCV SOLUTIONS",
    "role": "Video Strategist Internship - Madrid",
-   "location": "Madrid"
-  },
-  "ae66807c6a99a1dff972ed0e28b90c51": {
-   "id": "ae66807c6a99a1dff972ed0e28b90c51",
-   "company": "ACCIONA",
-   "role": "Beca Arquitectura",
-   "location": "Madrid +1"
-  },
-  "0ba635f829795968388f257bea917f0b": {
-   "id": "0ba635f829795968388f257bea917f0b",
-   "company": "Bridgestone EMEA",
-   "role": "Supply Chain Data & Process Improvement Intern",
-   "location": "Madrid"
-  },
-  "7275c623430f4d1af5af775d2e3a1371": {
-   "id": "7275c623430f4d1af5af775d2e3a1371",
-   "company": "Ametller Origen",
-   "role": "Pràctiques Al Departament De Compres",
-   "location": "Olerdola"
-  },
-  "9becb1f44a6fed07488fd16d67b6879c": {
-   "id": "9becb1f44a6fed07488fd16d67b6879c",
-   "company": "Ferrovial SE",
-   "role": "Program, Insights & Inclusion Internship",
-   "location": "Madrid +1"
-  },
-  "7a59a0563921321fc5cd00d11e9b91a8": {
-   "id": "7a59a0563921321fc5cd00d11e9b91a8",
-   "company": "Hyatt Hotels Corporation",
-   "role": "Revenue Trainee (internship)",
-   "location": "Barcelona"
-  },
-  "c006da451586873ebd3919d9f530ada4": {
-   "id": "c006da451586873ebd3919d9f530ada4",
-   "company": "VIE-INDIA",
-   "role": "#discover I 2027-2028 Production Support A330 Htp Internship",
-   "location": "Getafe Area"
-  },
-  "e1efacc00e5884b4144acb35afdad24f": {
-   "id": "e1efacc00e5884b4144acb35afdad24f",
-   "company": "VIE-INDIA",
-   "role": "#discover I 2027-2028 Engineering Services Procurement Internship",
-   "location": "Getafe +1"
-  },
-  "1f5627b12f4fde9d0551f3b33b5eb7a6": {
-   "id": "1f5627b12f4fde9d0551f3b33b5eb7a6",
-   "company": "VIE-INDIA",
-   "role": "#discover I 2027/2028 Production Support Internship",
    "location": "Madrid"
   },
   "8b6343c11042290029cb7e77ce1474c4": {
@@ -926,6 +926,12 @@
    "role": "Senior Data Scientist – Finance Catalyst Program (leadership Development Rotational Program)",
    "location": "Barcelona +1"
   },
+  "47dac1648a772df46c5cdf9d6637f56f": {
+   "id": "47dac1648a772df46c5cdf9d6637f56f",
+   "company": "MAPFRE",
+   "role": "Data Scientist",
+   "location": "Madrid"
+  },
   "3badccd9b832cab7936e03562b9dab15": {
    "id": "3badccd9b832cab7936e03562b9dab15",
    "company": "GRUPO SANTANDER",
@@ -937,6 +943,12 @@
    "company": "ATR (Airbus/Leonardo)",
    "role": "Junior Big Data Scientist For The Services Analytics Plateau",
    "location": "Madrid"
+  },
+  "8a1b4228dcfe4c12b776d74bfc279bbb": {
+   "id": "8a1b4228dcfe4c12b776d74bfc279bbb",
+   "company": "zoi.tech",
+   "role": "Data Analyst - Supply Chain & Ai Forecasting (m/f/d)",
+   "location": "Barcelona"
   },
   "d92ce7beffdd991602187068532ab057": {
    "id": "d92ce7beffdd991602187068532ab057",
@@ -1214,24 +1226,6 @@
    "role": "Associate Data Scientist",
    "location": "Madrid"
   },
-  "8e74c685a5db28154d68eaabe467ccf8": {
-   "id": "8e74c685a5db28154d68eaabe467ccf8",
-   "company": "Arbex",
-   "role": "Global Master Data And Analytics",
-   "location": "Madrid"
-  },
-  "826d9467c2065f5b9e2fe85eb9cec1d3": {
-   "id": "826d9467c2065f5b9e2fe85eb9cec1d3",
-   "company": "SIX",
-   "role": "Madrid Data Analyst",
-   "location": "Madrid"
-  },
-  "fe729d806c29b22d05d623063a522afa": {
-   "id": "fe729d806c29b22d05d623063a522afa",
-   "company": "Datavant2",
-   "role": "Junior Data Scientist",
-   "location": "Barcelona"
-  },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
    "id": "17604ff8bcbbf94b5013ecf41d4e122f",
    "company": "Alignerr",
@@ -1357,6 +1351,12 @@
    "company": "Ubisoft",
    "role": "Accountant Trainee",
    "location": "Barcelona"
+  },
+  "ec43fed201723c8ae2b6ae708f81b722": {
+   "id": "ec43fed201723c8ae2b6ae708f81b722",
+   "company": "BBVA",
+   "role": "Beca En Alm / Direccion Financiera En España",
+   "location": "Madrid"
   },
   "a1410cba374b6d72483c96ad400bd312": {
    "id": "a1410cba374b6d72483c96ad400bd312",
@@ -1772,6 +1772,12 @@
    "role": "Consultor/a Business Central",
    "location": "Barcelona"
   },
+  "65e1a3c84d44bcf878c91718465f5767": {
+   "id": "65e1a3c84d44bcf878c91718465f5767",
+   "company": "ISGlobal",
+   "role": "Postdoctoral Researcher In Clinical Epidemiology And Public Health",
+   "location": "Barcelona +1"
+  },
   "2918f1ed16baefb60dd3e76f5b875f2b": {
    "id": "2918f1ed16baefb60dd3e76f5b875f2b",
    "company": "ICON",
@@ -1795,6 +1801,18 @@
    "company": "Thermo Fisher Scientific",
    "role": "Assistant CRA",
    "location": "Barcelona +1"
+  },
+  "8cd4989af8e0f409b82e941d0d66f931": {
+   "id": "8cd4989af8e0f409b82e941d0d66f931",
+   "company": "Otis",
+   "role": "Técnico (h/m) De Ascensores Noster Hospitalet",
+   "location": "Barcelona"
+  },
+  "bb126865ecc385c467d0640cb8e68757": {
+   "id": "bb126865ecc385c467d0640cb8e68757",
+   "company": "Eulen S.A",
+   "role": "Técnicos/as Mantenimiento",
+   "location": "Barcelona"
   },
   "0bfb60e3911a7b1e7876de434235c565": {
    "id": "0bfb60e3911a7b1e7876de434235c565",
@@ -2264,16 +2282,34 @@
    "role": "Técnico/a De Reparación De Ascensores (madrid)",
    "location": "Madrid"
   },
-  "fca339d6eb46b19ce3256455728b6534": {
-   "id": "fca339d6eb46b19ce3256455728b6534",
-   "company": "Westinghouse Electric Company LLC",
-   "role": "Maintenance And Inspection Technician",
-   "location": "Salamanca"
+  "d5fd25c30b4592e2ffc6597803f6fc33": {
+   "id": "d5fd25c30b4592e2ffc6597803f6fc33",
+   "company": "Perk",
+   "role": "Enterprise Sales Associate - Uki",
+   "location": "Barcelona"
   },
-  "da40b2aaff0f89849f728cc5cf51ca47": {
-   "id": "da40b2aaff0f89849f728cc5cf51ca47",
-   "company": "Temporing",
-   "role": "Técnico Service &amp; Support- Vilassar De Mar.",
+  "99258a761ee8d469f3a5effa5341ce58": {
+   "id": "99258a761ee8d469f3a5effa5341ce58",
+   "company": "The North Face",
+   "role": "Vendedor/a A 40h The North Face - Madrid (cobertura Médica)",
+   "location": "Madrid"
+  },
+  "c7dcf2eacec13e71d00ff102276b153a": {
+   "id": "c7dcf2eacec13e71d00ff102276b153a",
+   "company": "VF Corporation",
+   "role": "Vendedor/a A 40h The North Face - Madrid (cobertura Médica)",
+   "location": "Madrid"
+  },
+  "6f47d588ee8a38e1e86d1062f438640a": {
+   "id": "6f47d588ee8a38e1e86d1062f438640a",
+   "company": "Merkal Calzados S.L",
+   "role": "Vendedor/a 15 Horas Semanales",
+   "location": "Barcelona"
+  },
+  "1af8749346cdcaa647bcbc6886e42518": {
+   "id": "1af8749346cdcaa647bcbc6886e42518",
+   "company": "JYSK",
+   "role": "Vendedor/a - 30h - Granollers - Les Franques",
    "location": "Barcelona"
   },
   "0e43f9ece3d4983644a20a4861eb0759": {
@@ -2534,12 +2570,6 @@
    "role": "Campaña Navidad Vendedor/a - Illa Wn",
    "location": "Barcelona"
   },
-  "d052c51acf43fff1fb4e67813aaca21a": {
-   "id": "d052c51acf43fff1fb4e67813aaca21a",
-   "company": "Merkal Calzados S.L",
-   "role": "Vendedor/a 15 Horas Semanales",
-   "location": "Madrid"
-  },
   "2ec48f3a7ee6eea4619e83313411cd0e": {
    "id": "2ec48f3a7ee6eea4619e83313411cd0e",
    "company": "obramat.es",
@@ -2731,30 +2761,6 @@
    "company": "Levis Media",
    "role": "Sales Stylist 10h Ls Po Gracia",
    "location": "Barcelona"
-  },
-  "40be63fea0c3fbeac4d0469bdb17e6e2": {
-   "id": "40be63fea0c3fbeac4d0469bdb17e6e2",
-   "company": "PIMEC Jobs",
-   "role": "Mozo/a Almacén",
-   "location": "Barcelona"
-  },
-  "b7ba962e895d3dfe95e121dbac1d23bf": {
-   "id": "b7ba962e895d3dfe95e121dbac1d23bf",
-   "company": "VFC Corporation",
-   "role": "Vendedor/a 16h Eastpak - Barcelona",
-   "location": "Barcelona"
-  },
-  "f0d6f9b2aefe3406a369685f4c19680b": {
-   "id": "f0d6f9b2aefe3406a369685f4c19680b",
-   "company": "skechers.dk",
-   "role": "Vendedor/a-jornada Parcial 16h - Skechers Getafe",
-   "location": "Madrid"
-  },
-  "feae3519756731dfa79a05806d92c8ed": {
-   "id": "feae3519756731dfa79a05806d92c8ed",
-   "company": "obramat.es",
-   "role": "Almacen Salamanca_vendedor/a Electricidad Experto (indefinido)",
-   "location": "Salamanca"
   },
   "a5f47a41c4d3331028b11ad6d8e7807b": {
    "id": "a5f47a41c4d3331028b11ad6d8e7807b",

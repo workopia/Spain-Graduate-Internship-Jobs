@@ -4139,4 +4139,22 @@
 <tr><td>Ebury</td><td>Sales Development Representative / Fx Sales Associate</td><td>Barcelona</td><td>2026-12-18</td></tr>
 <tr><td>MediamarktSaturn - Webshop Foundation</td><td>Asistente De Recepción, It Y Facilities</td><td>Madrid</td><td>2026-12-18</td></tr>
 <tr><td>MediamarktSaturn - Webshop Foundation</td><td>Administrativo/a Contable Junior</td><td>Barcelona</td><td>2026-12-18</td></tr>
+<tr><td>ACCIONA</td><td>Beca Arquitectura</td><td>Madrid +1</td><td>2026-12-19</td></tr>
+<tr><td>Bridgestone EMEA</td><td>Supply Chain Data & Process Improvement Intern</td><td>Madrid</td><td>2026-12-19</td></tr>
+<tr><td>Ametller Origen</td><td>Pràctiques Al Departament De Compres</td><td>Olerdola</td><td>2026-12-19</td></tr>
+<tr><td>Ferrovial SE</td><td>Program, Insights & Inclusion Internship</td><td>Madrid +1</td><td>2026-12-19</td></tr>
+<tr><td>Hyatt Hotels Corporation</td><td>Revenue Trainee (internship)</td><td>Barcelona</td><td>2026-12-19</td></tr>
+<tr><td>VIE-INDIA</td><td>#discover I 2027-2028 Production Support A330 Htp Internship</td><td>Getafe Area</td><td>2026-12-19</td></tr>
+<tr><td>VIE-INDIA</td><td>#discover I 2027-2028 Engineering Services Procurement Internship</td><td>Getafe +1</td><td>2026-12-19</td></tr>
+<tr><td>VIE-INDIA</td><td>#discover I 2027/2028 Production Support Internship</td><td>Madrid</td><td>2026-12-19</td></tr>
+<tr><td>Arbex</td><td>Global Master Data And Analytics</td><td>Madrid</td><td>2026-12-19</td></tr>
+<tr><td>SIX</td><td>Madrid Data Analyst</td><td>Madrid</td><td>2026-12-19</td></tr>
+<tr><td>Datavant2</td><td>Junior Data Scientist</td><td>Barcelona</td><td>2026-12-19</td></tr>
+<tr><td>Westinghouse Electric Company LLC</td><td>Maintenance And Inspection Technician</td><td>Salamanca</td><td>2026-12-19</td></tr>
+<tr><td>Temporing</td><td>Técnico Service &amp; Support- Vilassar De Mar.</td><td>Barcelona</td><td>2026-12-19</td></tr>
+<tr><td>Merkal Calzados S.L</td><td>Vendedor/a 15 Horas Semanales</td><td>Madrid</td><td>2026-12-19</td></tr>
+<tr><td>PIMEC Jobs</td><td>Mozo/a Almacén</td><td>Barcelona</td><td>2026-12-19</td></tr>
+<tr><td>VFC Corporation</td><td>Vendedor/a 16h Eastpak - Barcelona</td><td>Barcelona</td><td>2026-12-19</td></tr>
+<tr><td>skechers.dk</td><td>Vendedor/a-jornada Parcial 16h - Skechers Getafe</td><td>Madrid</td><td>2026-12-19</td></tr>
+<tr><td>obramat.es</td><td>Almacen Salamanca_vendedor/a Electricidad Experto (indefinido)</td><td>Salamanca</td><td>2026-12-19</td></tr>
 </table>
