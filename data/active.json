@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-19",
- "count": 492,
+ "asOf": "2026-12-20",
+ "count": 488,
  "jobs": {
   "6e0b359e37b9d4821779f412436b8458": {
    "id": "6e0b359e37b9d4821779f412436b8458",
@@ -20,6 +20,12 @@
    "role": "Cost Modeling Intern",
    "location": "Madrid +1"
   },
+  "69e94e7188dbbacb9b5e58733e842ee2": {
+   "id": "69e94e7188dbbacb9b5e58733e842ee2",
+   "company": "HORSE",
+   "role": "Horse Powering Talent Internship / From Risk Insights To Business Impact",
+   "location": "Madrid +1"
+  },
   "fc16f926dd6453a27583e78462e63301": {
    "id": "fc16f926dd6453a27583e78462e63301",
    "company": "ATR (Airbus/Leonardo)",
@@ -31,6 +37,12 @@
    "company": "Roche",
    "role": "Global Technical Support & Ai Intern",
    "location": "Sant Cugat Del Vall"
+  },
+  "618693ac55a0c75df61046347a5dd47a": {
+   "id": "618693ac55a0c75df61046347a5dd47a",
+   "company": "Cuyna",
+   "role": "Finance Intern",
+   "location": "Madrid"
   },
   "0273a0f663e15ad948589b0cbfc9c7ca": {
    "id": "0273a0f663e15ad948589b0cbfc9c7ca",
@@ -470,18 +482,6 @@
    "role": "M&a Integration Intern",
    "location": "Madrid"
   },
-  "c87404ca8b090f58c3ac910ecc734161": {
-   "id": "c87404ca8b090f58c3ac910ecc734161",
-   "company": "Aristocrat Technologies",
-   "role": "Gameops Intern (3-month Internship)",
-   "location": "Barcelona +1"
-  },
-  "1515566afb90392a265c003b4ae56437": {
-   "id": "1515566afb90392a265c003b4ae56437",
-   "company": "INNOCV SOLUTIONS",
-   "role": "Video Strategist Internship - Madrid",
-   "location": "Madrid"
-  },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
    "company": "Jobgether",
@@ -860,24 +860,6 @@
    "role": "Adtech Software Engineer",
    "location": "Madrid"
   },
-  "1eaf31a2a3f516d80ef26761c24616dd": {
-   "id": "1eaf31a2a3f516d80ef26761c24616dd",
-   "company": "Avangrid",
-   "role": "Técnico/a Protección Información Ia",
-   "location": "Madrid"
-  },
-  "247a1fcf101f9b9b04e10b6233c2a2b8": {
-   "id": "247a1fcf101f9b9b04e10b6233c2a2b8",
-   "company": "Airbus Defence and Space SAU",
-   "role": "Simulation Software Engineer. Gui/hmi Profile",
-   "location": "Getafe Area"
-  },
-  "1475934697ad0e8e0943a7d0f3261f93": {
-   "id": "1475934697ad0e8e0943a7d0f3261f93",
-   "company": "Raona",
-   "role": "Software Engineering &amp; Cloud",
-   "location": "EspañA"
-  },
   "4ce96410db232b03f07da86d6f9f9692": {
    "id": "4ce96410db232b03f07da86d6f9f9692",
    "company": "Merkle",
@@ -913,12 +895,6 @@
    "company": "Socialpoint",
    "role": "Ai Artist Intern (ui) - Socialpoint",
    "location": "Barcelona"
-  },
-  "dc519a81216b405e2abd1d71cb1426d5": {
-   "id": "dc519a81216b405e2abd1d71cb1426d5",
-   "company": "Celonis",
-   "role": "Intern Applied Ai Engineering / Strategic Consulting (coe Tiger Team)",
-   "location": "Madrid"
   },
   "868830eddc5bee4fdd508d639cfe45cb": {
    "id": "868830eddc5bee4fdd508d639cfe45cb",
@@ -1214,23 +1190,23 @@
    "role": "Ai Builder, Emerging Talent - Hebrew Market",
    "location": "Madrid"
   },
-  "f247a07e3a14c1d4af7cb6c9534fd1fc": {
-   "id": "f247a07e3a14c1d4af7cb6c9534fd1fc",
-   "company": "ICF International",
-   "role": "Data Scientist",
-   "location": "Madrid"
-  },
-  "b8ab6e1e039a508894074be9f36b75d5": {
-   "id": "b8ab6e1e039a508894074be9f36b75d5",
-   "company": "ICF International",
-   "role": "Associate Data Scientist",
-   "location": "Madrid"
-  },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
    "id": "17604ff8bcbbf94b5013ecf41d4e122f",
    "company": "Alignerr",
    "role": "Spanish Workspace Evaluator – Gmail & Google AI Reviewer",
    "location": "Madrid"
+  },
+  "9401e19ac7db76117883a508a7e3f8ea": {
+   "id": "9401e19ac7db76117883a508a7e3f8ea",
+   "company": "Melia",
+   "role": "Sales & Marketing Business Analyst Intern",
+   "location": "Islas Baleares"
+  },
+  "7aac829eae6ebb50eec84b31e1103e57": {
+   "id": "7aac829eae6ebb50eec84b31e1103e57",
+   "company": "EY",
+   "role": "Prácticas Consultoría I+d Energía - Barcelona",
+   "location": "Barcelona +1"
   },
   "e5722a275c5f8f92feffd82c6db5f30d": {
    "id": "e5722a275c5f8f92feffd82c6db5f30d",
@@ -1351,6 +1327,18 @@
    "company": "Ubisoft",
    "role": "Accountant Trainee",
    "location": "Barcelona"
+  },
+  "00fa3f591eb39d7db65d186f4adce1b4": {
+   "id": "00fa3f591eb39d7db65d186f4adce1b4",
+   "company": "Alpiq AG",
+   "role": "Compliance Specialist",
+   "location": "Madrid"
+  },
+  "51a61048a123ed6ef00e3c6f8d3e3e66": {
+   "id": "51a61048a123ed6ef00e3c6f8d3e3e66",
+   "company": "Zurich Insurance UK",
+   "role": "Consultor/a Grandes Empresas Dt Sur",
+   "location": "Localidad"
   },
   "ec43fed201723c8ae2b6ae708f81b722": {
    "id": "ec43fed201723c8ae2b6ae708f81b722",
@@ -1742,24 +1730,6 @@
    "role": "Business Analyst, Product Delivery (m/f/d)",
    "location": "Madrid"
   },
-  "73bfea6f6f590417e96fbaf2d9f0b155": {
-   "id": "73bfea6f6f590417e96fbaf2d9f0b155",
-   "company": "The Hoxton, Poblenou",
-   "role": "Accountant",
-   "location": "Barcelona"
-  },
-  "cd4cc319da39939f944fecd2f636df96": {
-   "id": "cd4cc319da39939f944fecd2f636df96",
-   "company": "Allianz SE",
-   "role": "Analista Conectividad",
-   "location": "Madrid +1"
-  },
-  "145f9ee5ac1c7f43cd952fa36307daa5": {
-   "id": "145f9ee5ac1c7f43cd952fa36307daa5",
-   "company": "689",
-   "role": "Analyst, Gcib Corporate Coverage",
-   "location": "Madrid"
-  },
   "514e0c4f0499f2df6d4e89d9c6ffe86f": {
    "id": "514e0c4f0499f2df6d4e89d9c6ffe86f",
    "company": "Merkle",
@@ -1771,6 +1741,12 @@
    "company": "Setesca",
    "role": "Consultor/a Business Central",
    "location": "Barcelona"
+  },
+  "47f3abc355923024e8cdda469e702e71": {
+   "id": "47f3abc355923024e8cdda469e702e71",
+   "company": "Jobgether",
+   "role": "Clinical Trial Associate",
+   "location": "Spain"
   },
   "65e1a3c84d44bcf878c91718465f5767": {
    "id": "65e1a3c84d44bcf878c91718465f5767",
@@ -1814,6 +1790,12 @@
    "role": "Técnicos/as Mantenimiento",
    "location": "Barcelona"
   },
+  "383cda9b619f5ec670b3b2c65a380305": {
+   "id": "383cda9b619f5ec670b3b2c65a380305",
+   "company": "Equinix",
+   "role": "Tecnico de Mantenimiento de Infraestructuras Criticas (nivel III)",
+   "location": "Madrid"
+  },
   "0bfb60e3911a7b1e7876de434235c565": {
    "id": "0bfb60e3911a7b1e7876de434235c565",
    "company": "SIXT",
@@ -1854,12 +1836,6 @@
    "id": "cb23399cf672f08fee1ec11239d5bb09",
    "company": "serveo",
    "role": "Operations Technician Government - Madrid",
-   "location": "Madrid"
-  },
-  "383cda9b619f5ec670b3b2c65a380305": {
-   "id": "383cda9b619f5ec670b3b2c65a380305",
-   "company": "Equinix",
-   "role": "Tecnico de Mantenimiento de Infraestructuras Criticas (nivel III)",
    "location": "Madrid"
   },
   "90936a53443172b8d5f54a4bf1dedb32": {
@@ -2300,11 +2276,23 @@
    "role": "Vendedor/a A 40h The North Face - Madrid (cobertura Médica)",
    "location": "Madrid"
   },
+  "3bb5fbfe609d4e241b115e8f6ca8af5a": {
+   "id": "3bb5fbfe609d4e241b115e8f6ca8af5a",
+   "company": "JYSK",
+   "role": "Vendedor/a - 30h - Vallecas, Madrid",
+   "location": "Madrid"
+  },
   "6f47d588ee8a38e1e86d1062f438640a": {
    "id": "6f47d588ee8a38e1e86d1062f438640a",
    "company": "Merkal Calzados S.L",
    "role": "Vendedor/a 15 Horas Semanales",
    "location": "Barcelona"
+  },
+  "7e9f651160db93d5644a9e9d4b9820fc": {
+   "id": "7e9f651160db93d5644a9e9d4b9820fc",
+   "company": "HUGO BOSS AG",
+   "role": "Sales Associate Shop In Shop Sanchinarro 36h (m/f/x)",
+   "location": "Madrid"
   },
   "1af8749346cdcaa647bcbc6886e42518": {
    "id": "1af8749346cdcaa647bcbc6886e42518",
@@ -2732,12 +2720,6 @@
    "role": "Vendedor/a Market (12hrs.) / Ikea Sabadell",
    "location": "Barcelona"
   },
-  "0dfa44bf62e87a45f2006f0009949e05": {
-   "id": "0dfa44bf62e87a45f2006f0009949e05",
-   "company": "JYSK",
-   "role": "Vendedor/a - 30h - Vallecas, Madrid",
-   "location": "Salamanca"
-  },
   "4544749596eca4c86db21cb7b533c052": {
    "id": "4544749596eca4c86db21cb7b533c052",
    "company": "JYSK",
@@ -2755,12 +2737,6 @@
    "company": "Swarovski Australia",
    "role": "Dependiente/-a (campana De Navidad Part Time 20h) - El Bercial",
    "location": "Madrid"
-  },
-  "e9fac496d6ccb60ce4a1288405901725": {
-   "id": "e9fac496d6ccb60ce4a1288405901725",
-   "company": "Levis Media",
-   "role": "Sales Stylist 10h Ls Po Gracia",
-   "location": "Barcelona"
   },
   "a5f47a41c4d3331028b11ad6d8e7807b": {
    "id": "a5f47a41c4d3331028b11ad6d8e7807b",

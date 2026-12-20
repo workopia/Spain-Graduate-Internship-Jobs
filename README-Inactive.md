@@ -4157,4 +4157,17 @@
 <tr><td>VFC Corporation</td><td>Vendedor/a 16h Eastpak - Barcelona</td><td>Barcelona</td><td>2026-12-19</td></tr>
 <tr><td>skechers.dk</td><td>Vendedor/a-jornada Parcial 16h - Skechers Getafe</td><td>Madrid</td><td>2026-12-19</td></tr>
 <tr><td>obramat.es</td><td>Almacen Salamanca_vendedor/a Electricidad Experto (indefinido)</td><td>Salamanca</td><td>2026-12-19</td></tr>
+<tr><td>Aristocrat Technologies</td><td>Gameops Intern (3-month Internship)</td><td>Barcelona +1</td><td>2026-12-20</td></tr>
+<tr><td>INNOCV SOLUTIONS</td><td>Video Strategist Internship - Madrid</td><td>Madrid</td><td>2026-12-20</td></tr>
+<tr><td>Avangrid</td><td>Técnico/a Protección Información Ia</td><td>Madrid</td><td>2026-12-20</td></tr>
+<tr><td>Airbus Defence and Space SAU</td><td>Simulation Software Engineer. Gui/hmi Profile</td><td>Getafe Area</td><td>2026-12-20</td></tr>
+<tr><td>Raona</td><td>Software Engineering &amp; Cloud</td><td>EspañA</td><td>2026-12-20</td></tr>
+<tr><td>Celonis</td><td>Intern Applied Ai Engineering / Strategic Consulting (coe Tiger Team)</td><td>Madrid</td><td>2026-12-20</td></tr>
+<tr><td>ICF International</td><td>Data Scientist</td><td>Madrid</td><td>2026-12-20</td></tr>
+<tr><td>ICF International</td><td>Associate Data Scientist</td><td>Madrid</td><td>2026-12-20</td></tr>
+<tr><td>The Hoxton, Poblenou</td><td>Accountant</td><td>Barcelona</td><td>2026-12-20</td></tr>
+<tr><td>Allianz SE</td><td>Analista Conectividad</td><td>Madrid +1</td><td>2026-12-20</td></tr>
+<tr><td>689</td><td>Analyst, Gcib Corporate Coverage</td><td>Madrid</td><td>2026-12-20</td></tr>
+<tr><td>JYSK</td><td>Vendedor/a - 30h - Vallecas, Madrid</td><td>Salamanca</td><td>2026-12-20</td></tr>
+<tr><td>Levis Media</td><td>Sales Stylist 10h Ls Po Gracia</td><td>Barcelona</td><td>2026-12-20</td></tr>
 </table>
