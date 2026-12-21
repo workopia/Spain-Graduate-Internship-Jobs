@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-20",
- "count": 488,
+ "asOf": "2026-12-21",
+ "count": 480,
  "jobs": {
   "6e0b359e37b9d4821779f412436b8458": {
    "id": "6e0b359e37b9d4821779f412436b8458",
@@ -55,6 +55,12 @@
    "company": "Inspired Education Group",
    "role": "Teaching Assistant Internship",
    "location": "Madrid +5"
+  },
+  "d7d46fb3e123d55917ae2b8e511ab0e1": {
+   "id": "d7d46fb3e123d55917ae2b8e511ab0e1",
+   "company": "Marriott International",
+   "role": "Finance Trainee (becario)",
+   "location": "Barcelona"
   },
   "68171900cc53113f6965d8b52ef77d4d": {
    "id": "68171900cc53113f6965d8b52ef77d4d",
@@ -476,12 +482,6 @@
    "role": "Intern Account Manager Regions Spain",
    "location": "Madrid"
   },
-  "aa78c76f75470ffc96a2cb2974670066": {
-   "id": "aa78c76f75470ffc96a2cb2974670066",
-   "company": "Fever",
-   "role": "M&a Integration Intern",
-   "location": "Madrid"
-  },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
    "company": "Jobgether",
@@ -848,18 +848,6 @@
    "role": "El Prat De Llobregat Working Student Backend Developer (javaspring Boot) 8820",
    "location": "Barcelona"
   },
-  "57f230975a2e62cc8fbce03e774fd06c": {
-   "id": "57f230975a2e62cc8fbce03e774fd06c",
-   "company": "IKEA",
-   "role": "Software Engineer - Agentic Systems, Group Digital, Madrid, Spain",
-   "location": "Madrid"
-  },
-  "e2d4e7a5c979fa14b5c9b658bc33c85a": {
-   "id": "e2d4e7a5c979fa14b5c9b658bc33c85a",
-   "company": "IKEA",
-   "role": "Adtech Software Engineer",
-   "location": "Madrid"
-  },
   "4ce96410db232b03f07da86d6f9f9692": {
    "id": "4ce96410db232b03f07da86d6f9f9692",
    "company": "Merkle",
@@ -1172,24 +1160,6 @@
    "role": "Pinto Becarioa Data Analytics Supply Chain 28320",
    "location": "Madrid"
   },
-  "0af0c7b9732b763c7c371582b6c3a6a0": {
-   "id": "0af0c7b9732b763c7c371582b6c3a6a0",
-   "company": "Salesforce Sites",
-   "role": "Ai Builder, Emerging Talent - Arabic Market",
-   "location": "Madrid"
-  },
-  "7885a9cfa8562d32b3863087520256c2": {
-   "id": "7885a9cfa8562d32b3863087520256c2",
-   "company": "Salesforce",
-   "role": "Ai Builder, Emerging Talent - English Speaking Market",
-   "location": "Madrid"
-  },
-  "7376a4aa27a5985fc5ae2845f441b213": {
-   "id": "7376a4aa27a5985fc5ae2845f441b213",
-   "company": "Salesforce",
-   "role": "Ai Builder, Emerging Talent - Hebrew Market",
-   "location": "Madrid"
-  },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
    "id": "17604ff8bcbbf94b5013ecf41d4e122f",
    "company": "Alignerr",
@@ -1284,18 +1254,6 @@
    "id": "2078892a32cc204e7f80cc7b53cfc9ea",
    "company": "HP Inc",
    "role": "Business Analyst Intern",
-   "location": "Barcelona"
-  },
-  "5ebbf63e3b88755d62710f91f28d8a83": {
-   "id": "5ebbf63e3b88755d62710f91f28d8a83",
-   "company": "HP Inc",
-   "role": "Business Analyst Intern - Emea Marketplaces Online Cx",
-   "location": "Barcelona"
-  },
-  "00b8994e058c2b04ca1cbfc82127aa50": {
-   "id": "00b8994e058c2b04ca1cbfc82127aa50",
-   "company": "HP",
-   "role": "Business Analyst Intern - Emea Marketplaces Online Cx",
    "location": "Barcelona"
   },
   "b396576cb4041ef7a74199e5a6fa4f6a": {
@@ -1724,12 +1682,6 @@
    "role": "Consultor/a De Financiación Y Traspaso De Negocios",
    "location": "Barcelona"
   },
-  "22af9196548adb698faa4ff2680b938b": {
-   "id": "22af9196548adb698faa4ff2680b938b",
-   "company": "SOFICO",
-   "role": "Business Analyst, Product Delivery (m/f/d)",
-   "location": "Madrid"
-  },
   "514e0c4f0499f2df6d4e89d9c6ffe86f": {
    "id": "514e0c4f0499f2df6d4e89d9c6ffe86f",
    "company": "Merkle",
@@ -1777,6 +1729,12 @@
    "company": "Thermo Fisher Scientific",
    "role": "Assistant CRA",
    "location": "Barcelona +1"
+  },
+  "d0b0d2e4cfdc1894d04267271d62062c": {
+   "id": "d0b0d2e4cfdc1894d04267271d62062c",
+   "company": "Mercadona",
+   "role": "Técnico/a De Mantenimiento Para Supermercado - Zaragoza",
+   "location": "Zaragoza"
   },
   "8cd4989af8e0f409b82e941d0d66f931": {
    "id": "8cd4989af8e0f409b82e941d0d66f931",
@@ -2250,12 +2208,6 @@
    "id": "3bdae6cb42713de402cbf0c92acc67b3",
    "company": "Vaillant",
    "role": "Técnico De Mantenimiento Madrid (h/m/x)",
-   "location": "Madrid"
-  },
-  "09af7c9fb6d0686e8207d433025c8eb4": {
-   "id": "09af7c9fb6d0686e8207d433025c8eb4",
-   "company": "Orona S.Coop",
-   "role": "Técnico/a De Reparación De Ascensores (madrid)",
    "location": "Madrid"
   },
   "d5fd25c30b4592e2ffc6597803f6fc33": {

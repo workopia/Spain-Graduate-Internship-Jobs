@@ -4170,4 +4170,14 @@
 <tr><td>689</td><td>Analyst, Gcib Corporate Coverage</td><td>Madrid</td><td>2026-12-20</td></tr>
 <tr><td>JYSK</td><td>Vendedor/a - 30h - Vallecas, Madrid</td><td>Salamanca</td><td>2026-12-20</td></tr>
 <tr><td>Levis Media</td><td>Sales Stylist 10h Ls Po Gracia</td><td>Barcelona</td><td>2026-12-20</td></tr>
+<tr><td>Fever</td><td>M&a Integration Intern</td><td>Madrid</td><td>2026-12-21</td></tr>
+<tr><td>IKEA</td><td>Software Engineer - Agentic Systems, Group Digital, Madrid, Spain</td><td>Madrid</td><td>2026-12-21</td></tr>
+<tr><td>IKEA</td><td>Adtech Software Engineer</td><td>Madrid</td><td>2026-12-21</td></tr>
+<tr><td>Salesforce Sites</td><td>Ai Builder, Emerging Talent - Arabic Market</td><td>Madrid</td><td>2026-12-21</td></tr>
+<tr><td>Salesforce</td><td>Ai Builder, Emerging Talent - English Speaking Market</td><td>Madrid</td><td>2026-12-21</td></tr>
+<tr><td>Salesforce</td><td>Ai Builder, Emerging Talent - Hebrew Market</td><td>Madrid</td><td>2026-12-21</td></tr>
+<tr><td>HP Inc</td><td>Business Analyst Intern - Emea Marketplaces Online Cx</td><td>Barcelona</td><td>2026-12-21</td></tr>
+<tr><td>HP</td><td>Business Analyst Intern - Emea Marketplaces Online Cx</td><td>Barcelona</td><td>2026-12-21</td></tr>
+<tr><td>SOFICO</td><td>Business Analyst, Product Delivery (m/f/d)</td><td>Madrid</td><td>2026-12-21</td></tr>
+<tr><td>Orona S.Coop</td><td>Técnico/a De Reparación De Ascensores (madrid)</td><td>Madrid</td><td>2026-12-21</td></tr>
 </table>
