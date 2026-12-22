@@ -1,7 +1,25 @@
 {
- "asOf": "2026-12-21",
- "count": 480,
+ "asOf": "2026-12-22",
+ "count": 478,
  "jobs": {
+  "61fbe10fd2de5be2f0ca47735833a530": {
+   "id": "61fbe10fd2de5be2f0ca47735833a530",
+   "company": "Environmental Resources Management",
+   "role": "Internship - Environmental, Health And Safety Analyst - M&a Team",
+   "location": "Madrid"
+  },
+  "15c04f465aa28ad9bfbe59a278ec286d": {
+   "id": "15c04f465aa28ad9bfbe59a278ec286d",
+   "company": "Signify",
+   "role": "Digitalization, Data & Ai Intern – Quality & Operations",
+   "location": "Valladolid +1"
+  },
+  "c61243b3ba71919e1521c849544ca14b": {
+   "id": "c61243b3ba71919e1521c849544ca14b",
+   "company": "BBVA",
+   "role": "🚀 Prácticas Educativas Bbva Área De Auditoría Interna. Madrid. Enero 2027",
+   "location": "Madrid"
+  },
   "6e0b359e37b9d4821779f412436b8458": {
    "id": "6e0b359e37b9d4821779f412436b8458",
    "company": "GE Vernova",
@@ -464,28 +482,34 @@
    "role": "Pricing Intern",
    "location": "Barcelona"
   },
-  "8861e89047127d98a7f3e0ee7c32b210": {
-   "id": "8861e89047127d98a7f3e0ee7c32b210",
-   "company": "Sonova",
-   "role": "Customer Experience &amp; Engagement Intern - 9-month Internship (m/f/d)",
-   "location": "Spain"
-  },
-  "802ae615ac1a4ea318f6ac41a98391fd": {
-   "id": "802ae615ac1a4ea318f6ac41a98391fd",
-   "company": "Sonova Group",
-   "role": "Customer Experience & Engagement Intern - 9-month Internship (m/f/d)",
-   "location": "Barcelona"
-  },
-  "6212d69223181c06682ee69085173195": {
-   "id": "6212d69223181c06682ee69085173195",
-   "company": "Delivery Hero (foodpanda)",
-   "role": "Intern Account Manager Regions Spain",
-   "location": "Madrid"
-  },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
    "company": "Jobgether",
    "role": "Graduate Software Engineer, Open Source And Linux, Canonical Ubuntu",
+   "location": "Spain"
+  },
+  "3d49cd84349a60779d3ff1aa32556629": {
+   "id": "3d49cd84349a60779d3ff1aa32556629",
+   "company": "itinfinance.nl",
+   "role": "Vulnerability Analyst",
+   "location": "Madrid"
+  },
+  "74f8da1dd3bb6fa901f63c785c5874db": {
+   "id": "74f8da1dd3bb6fa901f63c785c5874db",
+   "company": "Roche",
+   "role": "Software Development Engineer",
+   "location": "Sant Cugat Del Vall"
+  },
+  "1f1b7a82ed493f2e8b26ca6ebefb6589": {
+   "id": "1f1b7a82ed493f2e8b26ca6ebefb6589",
+   "company": "SAP SE",
+   "role": "Health Services Specialist",
+   "location": "Barcelona"
+  },
+  "935191a0fa7db1dd15af338ada27199d": {
+   "id": "935191a0fa7db1dd15af338ada27199d",
+   "company": "Jobgether",
+   "role": "Software Engineer – Linux Systems & Cloud Platform",
    "location": "Spain"
   },
   "267aba8b7aec618b8d93c812c74a99cf": {
@@ -836,18 +860,6 @@
    "role": "Software Engineering Development",
    "location": "Madrid"
   },
-  "f29745db3f06180b38c99fa2c7d4f759": {
-   "id": "f29745db3f06180b38c99fa2c7d4f759",
-   "company": "New Relic",
-   "role": "Software Engineer 2",
-   "location": "Barcelona"
-  },
-  "26c9b3ad08c34fe7bf3ff6028f4fdcb6": {
-   "id": "26c9b3ad08c34fe7bf3ff6028f4fdcb6",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "El Prat De Llobregat Working Student Backend Developer (javaspring Boot) 8820",
-   "location": "Barcelona"
-  },
   "4ce96410db232b03f07da86d6f9f9692": {
    "id": "4ce96410db232b03f07da86d6f9f9692",
    "company": "Merkle",
@@ -1148,18 +1160,6 @@
    "role": "Artificial Intelligence Engineer (genai Engineer)",
    "location": "Madrid"
   },
-  "1304775a95bdac68e9e0cd9af015bad6": {
-   "id": "1304775a95bdac68e9e0cd9af015bad6",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Barcelona Experienced Data Analyst Digital Sales (mfd) 8003",
-   "location": "Barcelona"
-  },
-  "dcb25cb49cdc56246393b49b84cb2d7b": {
-   "id": "dcb25cb49cdc56246393b49b84cb2d7b",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Pinto Becarioa Data Analytics Supply Chain 28320",
-   "location": "Madrid"
-  },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
    "id": "17604ff8bcbbf94b5013ecf41d4e122f",
    "company": "Alignerr",
@@ -1247,12 +1247,6 @@
   "a493656a31f394f65a9c61fc2dc9cec6": {
    "id": "a493656a31f394f65a9c61fc2dc9cec6",
    "company": "Hufpp",
-   "role": "Business Analyst Intern",
-   "location": "Barcelona"
-  },
-  "2078892a32cc204e7f80cc7b53cfc9ea": {
-   "id": "2078892a32cc204e7f80cc7b53cfc9ea",
-   "company": "HP Inc",
    "role": "Business Analyst Intern",
    "location": "Barcelona"
   },
@@ -1676,12 +1670,6 @@
    "role": "Business Analyst",
    "location": "EspañA"
   },
-  "0db6f41d426551a4adb95beec8b859fe": {
-   "id": "0db6f41d426551a4adb95beec8b859fe",
-   "company": "PIMEC Jobs",
-   "role": "Consultor/a De Financiación Y Traspaso De Negocios",
-   "location": "Barcelona"
-  },
   "514e0c4f0499f2df6d4e89d9c6ffe86f": {
    "id": "514e0c4f0499f2df6d4e89d9c6ffe86f",
    "company": "Merkle",
@@ -1730,6 +1718,18 @@
    "role": "Assistant CRA",
    "location": "Barcelona +1"
   },
+  "a63cbaa6d3531b851eed6f42fe14231a": {
+   "id": "a63cbaa6d3531b851eed6f42fe14231a",
+   "company": "Alstom",
+   "role": "Maintenance Engineer",
+   "location": "Madrid"
+  },
+  "c56f510b32a4a3b1e2006acdd4234451": {
+   "id": "c56f510b32a4a3b1e2006acdd4234451",
+   "company": "ENGIE ENERGIE SERVICES",
+   "role": "Técnico/a De Mantenimiento",
+   "location": "Madrid"
+  },
   "d0b0d2e4cfdc1894d04267271d62062c": {
    "id": "d0b0d2e4cfdc1894d04267271d62062c",
    "company": "Mercadona",
@@ -1771,12 +1771,6 @@
    "company": "SANDVIK",
    "role": "Técnico De Taller (madrid)",
    "location": "Madrid"
-  },
-  "a45dbecf1690af91949678141c0043e8": {
-   "id": "a45dbecf1690af91949678141c0043e8",
-   "company": "ENGIE ENERGIE SERVICES",
-   "role": "Técnico/a De Mantenimiento",
-   "location": "Barcelona"
   },
   "e54e6245883b9f945f9492821d1be883": {
    "id": "e54e6245883b9f945f9492821d1be883",
@@ -2204,10 +2198,10 @@
    "role": "Técnico De Mantenimiento Barcelona (h/m/x)",
    "location": "Barcelona"
   },
-  "3bdae6cb42713de402cbf0c92acc67b3": {
-   "id": "3bdae6cb42713de402cbf0c92acc67b3",
-   "company": "Vaillant",
-   "role": "Técnico De Mantenimiento Madrid (h/m/x)",
+  "cadc18f0cad96b4c46c35017133ed517": {
+   "id": "cadc18f0cad96b4c46c35017133ed517",
+   "company": "Coach (Tapestry, Inc.)",
+   "role": "Sales Associate",
    "location": "Madrid"
   },
   "d5fd25c30b4592e2ffc6597803f6fc33": {
@@ -2347,12 +2341,6 @@
    "company": "TORY BURCH",
    "role": "Sales Associate",
    "location": "Madrid"
-  },
-  "351b0598d456f76cd2f48fbdf66b4d7e": {
-   "id": "351b0598d456f76cd2f48fbdf66b4d7e",
-   "company": "Coach (Tapestry, Inc.)",
-   "role": "Sales Associate",
-   "location": "Barcelona"
   },
   "e12146c213dcbd1f6b89dc56b19bdf7f": {
    "id": "e12146c213dcbd1f6b89dc56b19bdf7f",

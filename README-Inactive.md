@@ -4180,4 +4180,16 @@
 <tr><td>HP</td><td>Business Analyst Intern - Emea Marketplaces Online Cx</td><td>Barcelona</td><td>2026-12-21</td></tr>
 <tr><td>SOFICO</td><td>Business Analyst, Product Delivery (m/f/d)</td><td>Madrid</td><td>2026-12-21</td></tr>
 <tr><td>Orona S.Coop</td><td>Técnico/a De Reparación De Ascensores (madrid)</td><td>Madrid</td><td>2026-12-21</td></tr>
+<tr><td>Sonova</td><td>Customer Experience &amp; Engagement Intern - 9-month Internship (m/f/d)</td><td>Spain</td><td>2026-12-22</td></tr>
+<tr><td>Sonova Group</td><td>Customer Experience & Engagement Intern - 9-month Internship (m/f/d)</td><td>Barcelona</td><td>2026-12-22</td></tr>
+<tr><td>Delivery Hero (foodpanda)</td><td>Intern Account Manager Regions Spain</td><td>Madrid</td><td>2026-12-22</td></tr>
+<tr><td>New Relic</td><td>Software Engineer 2</td><td>Barcelona</td><td>2026-12-22</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>El Prat De Llobregat Working Student Backend Developer (javaspring Boot) 8820</td><td>Barcelona</td><td>2026-12-22</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Barcelona Experienced Data Analyst Digital Sales (mfd) 8003</td><td>Barcelona</td><td>2026-12-22</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Pinto Becarioa Data Analytics Supply Chain 28320</td><td>Madrid</td><td>2026-12-22</td></tr>
+<tr><td>HP Inc</td><td>Business Analyst Intern</td><td>Barcelona</td><td>2026-12-22</td></tr>
+<tr><td>PIMEC Jobs</td><td>Consultor/a De Financiación Y Traspaso De Negocios</td><td>Barcelona</td><td>2026-12-22</td></tr>
+<tr><td>ENGIE ENERGIE SERVICES</td><td>Técnico/a De Mantenimiento</td><td>Barcelona</td><td>2026-12-22</td></tr>
+<tr><td>Vaillant</td><td>Técnico De Mantenimiento Madrid (h/m/x)</td><td>Madrid</td><td>2026-12-22</td></tr>
+<tr><td>Coach (Tapestry, Inc.)</td><td>Sales Associate</td><td>Barcelona</td><td>2026-12-22</td></tr>
 </table>
