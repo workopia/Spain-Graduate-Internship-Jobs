@@ -4192,4 +4192,18 @@
 <tr><td>ENGIE ENERGIE SERVICES</td><td>Técnico/a De Mantenimiento</td><td>Barcelona</td><td>2026-12-22</td></tr>
 <tr><td>Vaillant</td><td>Técnico De Mantenimiento Madrid (h/m/x)</td><td>Madrid</td><td>2026-12-22</td></tr>
 <tr><td>Coach (Tapestry, Inc.)</td><td>Sales Associate</td><td>Barcelona</td><td>2026-12-22</td></tr>
+<tr><td>Four Seasons Hotels and Resorts</td><td>Communication Intern (pbx) - Four Seasons Resort Mallorca At Formentor (2027)</td><td>Illes Balears</td><td>2026-12-23</td></tr>
+<tr><td>Haier Europe</td><td>Product Market Analyst Intern</td><td>Barcelona</td><td>2026-12-23</td></tr>
+<tr><td>Apple</td><td>Internship - Machine Learning Research (recurrent Models / Generative Models / Interpretability)</td><td>Spain</td><td>2026-12-23</td></tr>
+<tr><td>Thunes</td><td>Pricing Intern</td><td>Barcelona</td><td>2026-12-23</td></tr>
+<tr><td>Accenture</td><td>Custom Software Engineering Analyst</td><td>Madrid</td><td>2026-12-23</td></tr>
+<tr><td>Techsyndicate Inc</td><td>Software Engineering Development</td><td>Madrid</td><td>2026-12-23</td></tr>
+<tr><td>Accenture</td><td>Consultor De Procesos De Transformación (sector Logistica Y Field Services)</td><td>Madrid</td><td>2026-12-23</td></tr>
+<tr><td>Softtek</td><td>Business Analyst</td><td>EspañA</td><td>2026-12-23</td></tr>
+<tr><td>Hilton Worldwide</td><td>Técnico/a De Mantenimiento</td><td>Madrid</td><td>2026-12-23</td></tr>
+<tr><td>Vaillant</td><td>Técnico De Mantenimiento Barcelona (h/m/x)</td><td>Barcelona</td><td>2026-12-23</td></tr>
+<tr><td>Grifols</td><td>Operario/a Almacén</td><td>Barcelona</td><td>2026-12-23</td></tr>
+<tr><td>Mango</td><td>Campaña Navidad Vendedor - Diagonal Home 3373</td><td>Barcelona</td><td>2026-12-23</td></tr>
+<tr><td>Swarovski Australia</td><td>Dependiente/-a (campana De Navidad Part Time 20h) - El Bercial</td><td>Madrid</td><td>2026-12-23</td></tr>
+<tr><td>TheFork</td><td>Internal Communications & Engagement Specialist</td><td>Barcelona</td><td>2026-12-23</td></tr>
 </table>
