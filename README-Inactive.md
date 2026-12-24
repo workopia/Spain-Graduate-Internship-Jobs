@@ -4206,4 +4206,14 @@
 <tr><td>Mango</td><td>Campaña Navidad Vendedor - Diagonal Home 3373</td><td>Barcelona</td><td>2026-12-23</td></tr>
 <tr><td>Swarovski Australia</td><td>Dependiente/-a (campana De Navidad Part Time 20h) - El Bercial</td><td>Madrid</td><td>2026-12-23</td></tr>
 <tr><td>TheFork</td><td>Internal Communications & Engagement Specialist</td><td>Barcelona</td><td>2026-12-23</td></tr>
+<tr><td>Hilton Worldwide</td><td>Food And Drinks Intern</td><td>Madrid</td><td>2026-12-24</td></tr>
+<tr><td>Four Seasons Hotels & Resorts</td><td>Communication Intern (pbx) - Four Seasons Resort Mallorca At Formentor (2027)</td><td>Formentor</td><td>2026-12-24</td></tr>
+<tr><td>mci Group</td><td>Market Research & Business Insights Intern</td><td>Barcelona</td><td>2026-12-24</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>People & Culture Internship</td><td>Barcelona</td><td>2026-12-24</td></tr>
+<tr><td>Accor</td><td>People & Culture Internship</td><td>Barcelona</td><td>2026-12-24</td></tr>
+<tr><td>Avanade</td><td>Artificial Intelligence Engineer (genai Engineer)</td><td>Madrid</td><td>2026-12-24</td></tr>
+<tr><td>Setesca</td><td>Consultor/a Business Central</td><td>Barcelona</td><td>2026-12-24</td></tr>
+<tr><td>Honeywell</td><td>Aprendiz - Junior Field Service Technician</td><td>Madrid</td><td>2026-12-24</td></tr>
+<tr><td>Red Ofisat Noroeste, S.L.U.</td><td>Técnico De Mantenimiento - Salamanca (h/m/x)</td><td>Salamanca</td><td>2026-12-24</td></tr>
+<tr><td>JYSK</td><td>Vendedor/a - 30h - El Masnou</td><td>Barcelona</td><td>2026-12-24</td></tr>
 </table>

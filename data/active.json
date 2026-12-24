@@ -1,18 +1,48 @@
 {
- "asOf": "2026-12-23",
- "count": 478,
+ "asOf": "2026-12-24",
+ "count": 479,
  "jobs": {
+  "b33525d482b5df9b5763f3e796fd91b5": {
+   "id": "b33525d482b5df9b5763f3e796fd91b5",
+   "company": "Atoms",
+   "role": "Internship – Real Estate Junior Analyst",
+   "location": "Madrid +1"
+  },
+  "1fd18bde0188fdb82df6586b1ad83e68": {
+   "id": "1fd18bde0188fdb82df6586b1ad83e68",
+   "company": "bsport",
+   "role": "Sales Operations Ai &amp; Automation Internship",
+   "location": "Barcelona +1"
+  },
   "a7718bb51aedd273d7a00bc3bdaf92d7": {
    "id": "a7718bb51aedd273d7a00bc3bdaf92d7",
    "company": "Roche",
    "role": "Digital Enablement – Procurement (ai & Automation) Intern",
    "location": "Sant Cugat Del Vall"
   },
+  "8fa2d41ae92164f1142849139c7b8335": {
+   "id": "8fa2d41ae92164f1142849139c7b8335",
+   "company": "Delivery Hero (foodpanda)",
+   "role": "Intern Account Manager Regions Spain",
+   "location": "Madrid"
+  },
   "b653e8e02123c3d802839b5cc0b3673b": {
    "id": "b653e8e02123c3d802839b5cc0b3673b",
    "company": "Coty Inc.",
    "role": "Transport & Material Masterdata Intern",
    "location": "Barcelona +1"
+  },
+  "eb0b1bba903944462c2d0d207a7ed98b": {
+   "id": "eb0b1bba903944462c2d0d207a7ed98b",
+   "company": "Verisure S.A.",
+   "role": "Technology Esg & Compliance Intern",
+   "location": "Pozuelo De AlarcóN +1"
+  },
+  "9b3ce3bc25eba153e6be61db9694f5cb": {
+   "id": "9b3ce3bc25eba153e6be61db9694f5cb",
+   "company": "Linode (Akamai Cloud Computing)",
+   "role": "Intern - Field Marketing",
+   "location": "Madrid"
   },
   "656538431277911cd8ad9b2877efb331": {
    "id": "656538431277911cd8ad9b2877efb331",
@@ -452,41 +482,17 @@
    "role": "Reservations Intern",
    "location": "Madrid"
   },
-  "329903a7152504e49483e7e666691291": {
-   "id": "329903a7152504e49483e7e666691291",
-   "company": "Hilton Worldwide",
-   "role": "Food And Drinks Intern",
-   "location": "Madrid"
-  },
-  "f1187f33e32e9d19ee4f97b62ab8f972": {
-   "id": "f1187f33e32e9d19ee4f97b62ab8f972",
-   "company": "Four Seasons Hotels & Resorts",
-   "role": "Communication Intern (pbx) - Four Seasons Resort Mallorca At Formentor (2027)",
-   "location": "Formentor"
-  },
-  "ea2d85db3ddd153fd614b37b5699d4df": {
-   "id": "ea2d85db3ddd153fd614b37b5699d4df",
-   "company": "mci Group",
-   "role": "Market Research & Business Insights Intern",
-   "location": "Barcelona"
-  },
-  "b8b21edc03f2fbac10f0bdc3883b4091": {
-   "id": "b8b21edc03f2fbac10f0bdc3883b4091",
-   "company": "Sofitel Sydney Wentworth",
-   "role": "People & Culture Internship",
-   "location": "Barcelona"
-  },
-  "c380a40a20d0602f0cb6735793c4571b": {
-   "id": "c380a40a20d0602f0cb6735793c4571b",
-   "company": "Accor",
-   "role": "People & Culture Internship",
-   "location": "Barcelona"
-  },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
    "company": "Jobgether",
    "role": "Graduate Software Engineer, Open Source And Linux, Canonical Ubuntu",
    "location": "Spain"
+  },
+  "0672ffbab497ae34f33612df98c7af16": {
+   "id": "0672ffbab497ae34f33612df98c7af16",
+   "company": "Zurich Insurance Company Ltd",
+   "role": "Information Security Operational Analyst",
+   "location": "Madrid"
   },
   "bbfdd4d1985d77f1e15206c4cce30201": {
    "id": "bbfdd4d1985d77f1e15206c4cce30201",
@@ -1160,12 +1166,6 @@
    "role": "Verificador/a De Datos",
    "location": "Madrid"
   },
-  "df80f0c0b6bc916dcf84849b8a773772": {
-   "id": "df80f0c0b6bc916dcf84849b8a773772",
-   "company": "Avanade",
-   "role": "Artificial Intelligence Engineer (genai Engineer)",
-   "location": "Madrid"
-  },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
    "id": "17604ff8bcbbf94b5013ecf41d4e122f",
    "company": "Alignerr",
@@ -1291,6 +1291,12 @@
    "company": "Ubisoft",
    "role": "Accountant Trainee",
    "location": "Barcelona"
+  },
+  "c190a25b15248a6f86a438ecbd886d25": {
+   "id": "c190a25b15248a6f86a438ecbd886d25",
+   "company": "Allianz SE",
+   "role": "Analista Funcional De Transformación",
+   "location": "Madrid +1"
   },
   "00fa3f591eb39d7db65d186f4adce1b4": {
    "id": "00fa3f591eb39d7db65d186f4adce1b4",
@@ -1676,11 +1682,11 @@
    "role": "Beca Growth & Business Analyst",
    "location": "Barcelona"
   },
-  "415198cd869c31e4a306e0620e0a1723": {
-   "id": "415198cd869c31e4a306e0620e0a1723",
-   "company": "Setesca",
-   "role": "Consultor/a Business Central",
-   "location": "Barcelona"
+  "7e511b0710f92f74e06fbf811c7c6cad": {
+   "id": "7e511b0710f92f74e06fbf811c7c6cad",
+   "company": "Thermo Fisher Scientific",
+   "role": "CRA Trainee",
+   "location": "Madrid +1"
   },
   "47f3abc355923024e8cdda469e702e71": {
    "id": "47f3abc355923024e8cdda469e702e71",
@@ -1717,6 +1723,18 @@
    "company": "Thermo Fisher Scientific",
    "role": "Assistant CRA",
    "location": "Barcelona +1"
+  },
+  "51d96e66853ef4d95138908e4c0db3bf": {
+   "id": "51d96e66853ef4d95138908e4c0db3bf",
+   "company": "ENGIE España",
+   "role": "Técnico/a De Mantenimiento Correturnos",
+   "location": "Barcelona"
+  },
+  "36ffd17d5776c0d8e35f3466bb16605c": {
+   "id": "36ffd17d5776c0d8e35f3466bb16605c",
+   "company": "Eulen S.A",
+   "role": "Mecánico/a Maquinaria De Limpieza",
+   "location": "Barcelona"
   },
   "c59c943127b980d7559548dd0f01bbf1": {
    "id": "c59c943127b980d7559548dd0f01bbf1",
@@ -2186,17 +2204,11 @@
    "role": "Aprendiz - Junior Field Service Technician",
    "location": "Madrid"
   },
-  "b70b60648df533c78e04b4b598f9542a": {
-   "id": "b70b60648df533c78e04b4b598f9542a",
-   "company": "Honeywell",
-   "role": "Aprendiz - Junior Field Service Technician",
-   "location": "Madrid"
-  },
-  "a5cfd04ef34d30ded351000208ceff99": {
-   "id": "a5cfd04ef34d30ded351000208ceff99",
-   "company": "Red Ofisat Noroeste, S.L.U.",
-   "role": "Técnico De Mantenimiento - Salamanca (h/m/x)",
-   "location": "Salamanca"
+  "ccc7150c9c410252733b322725147a7c": {
+   "id": "ccc7150c9c410252733b322725147a7c",
+   "company": "JYSK",
+   "role": "Vendedor/a - 30h - El Masnou",
+   "location": "Barcelona"
   },
   "1defa5d17b5079429691b714e952d18d": {
    "id": "1defa5d17b5079429691b714e952d18d",
@@ -2670,12 +2682,6 @@
    "id": "23b03f150e9f4801197f1083b9880c81",
    "company": "IKEA",
    "role": "Vendedor/a Market (12hrs.) / Ikea Sabadell",
-   "location": "Barcelona"
-  },
-  "4544749596eca4c86db21cb7b533c052": {
-   "id": "4544749596eca4c86db21cb7b533c052",
-   "company": "JYSK",
-   "role": "Vendedor/a - 30h - El Masnou",
    "location": "Barcelona"
   },
   "1c456024c75638d896d035b4038a8f8c": {
