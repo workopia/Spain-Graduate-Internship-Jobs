@@ -1,12 +1,54 @@
 {
- "asOf": "2026-12-24",
- "count": 479,
+ "asOf": "2026-12-25",
+ "count": 475,
  "jobs": {
+  "e7cb8675f47e2e79b2b29315e7778dc0": {
+   "id": "e7cb8675f47e2e79b2b29315e7778dc0",
+   "company": "Nutreco N.V.",
+   "role": "Pasante De Asuntos Regulatorios",
+   "location": "Duran"
+  },
+  "bf351f4f913a0209a586295e95c02e23": {
+   "id": "bf351f4f913a0209a586295e95c02e23",
+   "company": "EMBL (European Molecular Biology Laboratory)",
+   "role": "Microfabrication And Prototyping Intern - Μfablab",
+   "location": "Barcelona"
+  },
+  "5de4826b5ed75a5b02aeba8165b9603f": {
+   "id": "5de4826b5ed75a5b02aeba8165b9603f",
+   "company": "Schreiber Foods",
+   "role": "Intern Packaging",
+   "location": "Noblejas"
+  },
+  "ba13871a06b25ade08cbd4032a1814b8": {
+   "id": "ba13871a06b25ade08cbd4032a1814b8",
+   "company": "Essity",
+   "role": "Master Data Operations Intern",
+   "location": "Sant Joan Despí +1"
+  },
   "b33525d482b5df9b5763f3e796fd91b5": {
    "id": "b33525d482b5df9b5763f3e796fd91b5",
    "company": "Atoms",
    "role": "Internship – Real Estate Junior Analyst",
    "location": "Madrid +1"
+  },
+  "7d512aedbecf8929943ca3b6f40c66e0": {
+   "id": "7d512aedbecf8929943ca3b6f40c66e0",
+   "company": "Delivery Hero (foodpanda)",
+   "role": "Intern Catalog Content Global Hq",
+   "location": "Barcelona"
+  },
+  "8a2df5c7f5cf180d142e14058113da7b": {
+   "id": "8a2df5c7f5cf180d142e14058113da7b",
+   "company": "UN Women",
+   "role": "Nature Investments Intern - Planet Hub, Bpps - (homebased, 4 Positions)",
+   "location": "Madrid"
+  },
+  "108ba0306bce88d044fedf4e3b29a1ce": {
+   "id": "108ba0306bce88d044fedf4e3b29a1ce",
+   "company": "UNDP",
+   "role": "Nature Investments Intern - Planet Hub, Bpps - (homebased, 4 Positions)",
+   "location": "Madrid"
   },
   "1fd18bde0188fdb82df6586b1ad83e68": {
    "id": "1fd18bde0188fdb82df6586b1ad83e68",
@@ -278,12 +320,6 @@
    "role": "Intern",
    "location": "Madrid"
   },
-  "5321bd68349df22d856425694acad416": {
-   "id": "5321bd68349df22d856425694acad416",
-   "company": "Delivery Hero (foodpanda)",
-   "role": "Intern Catalog Content Global Hq",
-   "location": "Barcelona"
-  },
   "e28ecebd4fce91351062c3a0e0a154dc": {
    "id": "e28ecebd4fce91351062c3a0e0a154dc",
    "company": "ContourGlobal Plc",
@@ -446,47 +482,17 @@
    "role": "Flavors Laboratory Intern",
    "location": "Barcelona"
   },
-  "96d075b8e36ea66fcd0c38b78e33c8b9": {
-   "id": "96d075b8e36ea66fcd0c38b78e33c8b9",
-   "company": "Allianz Technology",
-   "role": "Communities Of Practice Development & Events Internship",
-   "location": "Barcelona +1"
-  },
-  "26c6dade43d09948932ea3dcb4f32c8a": {
-   "id": "26c6dade43d09948932ea3dcb4f32c8a",
-   "company": "Allianz Technology SE",
-   "role": "Communities Of Practice Development &amp; Events Internship",
-   "location": "Barcelona"
-  },
-  "2077a18e1afc32ae9a6807c49790a742": {
-   "id": "2077a18e1afc32ae9a6807c49790a742",
-   "company": "Verisure S.A.",
-   "role": "Group Hr Operations Intern",
-   "location": "Pozuelo De AlarcóN +1"
-  },
-  "13ce1a957c9ac46e873d9a881f8a1cbd": {
-   "id": "13ce1a957c9ac46e873d9a881f8a1cbd",
-   "company": "Hilton",
-   "role": "Reservations Intern",
-   "location": "Madrid"
-  },
-  "b8d1342ce3863a61881983ba02d8b82f": {
-   "id": "b8d1342ce3863a61881983ba02d8b82f",
-   "company": "Hilton",
-   "role": "Food And Drinks Intern",
-   "location": "Madrid"
-  },
-  "60501cd861db788198ace2fc6cd93515": {
-   "id": "60501cd861db788198ace2fc6cd93515",
-   "company": "Hilton Worldwide",
-   "role": "Reservations Intern",
-   "location": "Madrid"
-  },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
    "company": "Jobgether",
    "role": "Graduate Software Engineer, Open Source And Linux, Canonical Ubuntu",
    "location": "Spain"
+  },
+  "051282bf264779c27ac30b5386b8bd49": {
+   "id": "051282bf264779c27ac30b5386b8bd49",
+   "company": "H&M",
+   "role": "Tech Location Support Specialist",
+   "location": "Barcelona"
   },
   "0672ffbab497ae34f33612df98c7af16": {
    "id": "0672ffbab497ae34f33612df98c7af16",
@@ -618,12 +624,6 @@
    "id": "b102bdb9bb51565e322ed673fc0ad0dd",
    "company": "Atos",
    "role": "Técnico/a De Soporte Helpdesk Nivel 1",
-   "location": "Barcelona"
-  },
-  "a8ba27ac332b6fe8fa8b63249ee72575": {
-   "id": "a8ba27ac332b6fe8fa8b63249ee72575",
-   "company": "H&M",
-   "role": "Tech Location Support Specialist",
    "location": "Barcelona"
   },
   "745d8818895c212f7e92d02621c4f7ad": {
@@ -1160,12 +1160,6 @@
    "role": "Beca Análisis De Datos (departamento Prevención De Riesgos Laborales)",
    "location": "Madrid"
   },
-  "70babebb903509f0262a64a8db321e46": {
-   "id": "70babebb903509f0262a64a8db321e46",
-   "company": "Eulen S.A",
-   "role": "Verificador/a De Datos",
-   "location": "Madrid"
-  },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
    "id": "17604ff8bcbbf94b5013ecf41d4e122f",
    "company": "Alignerr",
@@ -1290,6 +1284,24 @@
    "id": "5c6f3e306b61459536abab82adb5fcaf",
    "company": "Ubisoft",
    "role": "Accountant Trainee",
+   "location": "Barcelona"
+  },
+  "5c85076c36066fb04b3eeeda6a9099b3": {
+   "id": "5c85076c36066fb04b3eeeda6a9099b3",
+   "company": "Marsh",
+   "role": "Beca Consultoría De Inversiones",
+   "location": "Madrid"
+  },
+  "0521f37c46846d56a0c18f21c4ef87ac": {
+   "id": "0521f37c46846d56a0c18f21c4ef87ac",
+   "company": "Airzone",
+   "role": "Servizio All'utente Finale - Consulente Energetico",
+   "location": "MáLaga +1"
+  },
+  "4a2cae4f09d1915ccc63204f33d815f7": {
+   "id": "4a2cae4f09d1915ccc63204f33d815f7",
+   "company": "Alira Health",
+   "role": "Analyst, Patient Engagement",
    "location": "Barcelona"
   },
   "c190a25b15248a6f86a438ecbd886d25": {
@@ -1662,18 +1674,6 @@
    "id": "ff28abbbc285b55977f22f9715743987",
    "company": "Sopra Steria",
    "role": "Analista Funcional It Banca",
-   "location": "Madrid"
-  },
-  "59f4394470ff225db717e53dde2c6f23": {
-   "id": "59f4394470ff225db717e53dde2c6f23",
-   "company": "Hager Group",
-   "role": "Crm Administrator (m/f/d) + Business Analyst (crm Knowledge Base)",
-   "location": "Barcelona"
-  },
-  "7c0d988e58c5c7f1c4988eb5c564c810": {
-   "id": "7c0d988e58c5c7f1c4988eb5c564c810",
-   "company": "Eulen S.A",
-   "role": "Analista Financiero",
    "location": "Madrid"
   },
   "514e0c4f0499f2df6d4e89d9c6ffe86f": {
@@ -2851,30 +2851,6 @@
    "company": "PIMEC Jobs",
    "role": "Administrativo/a De Logística Y Atención Al Cliente",
    "location": "Baix Llobregat"
-  },
-  "aef71d8eb8352683a9317333c59ffe50": {
-   "id": "aef71d8eb8352683a9317333c59ffe50",
-   "company": "Eulen S.A",
-   "role": "Administrativo/a Asesoría Inglés Alto",
-   "location": "Madrid"
-  },
-  "1feb6e89d2842af6ec2e2ac688def120": {
-   "id": "1feb6e89d2842af6ec2e2ac688def120",
-   "company": "Eulen S.A",
-   "role": "Secretario/a Administración",
-   "location": "Madrid"
-  },
-  "cba43c81c3198e0eaa0c4263e439cef6": {
-   "id": "cba43c81c3198e0eaa0c4263e439cef6",
-   "company": "Eulen S.A",
-   "role": "Aux. Administrativo/a - Pinar De Chamartin",
-   "location": "Madrid"
-  },
-  "5af44cb30a784c448cc11b16bb70c706": {
-   "id": "5af44cb30a784c448cc11b16bb70c706",
-   "company": "Eulen S.A",
-   "role": "Aux. Administrativo/a - Arganda Del Rey",
-   "location": "Salamanca"
   }
  }
 }
