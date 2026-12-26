@@ -4231,4 +4231,13 @@
 <tr><td>Eulen S.A</td><td>Secretario/a Administración</td><td>Madrid</td><td>2026-12-25</td></tr>
 <tr><td>Eulen S.A</td><td>Aux. Administrativo/a - Pinar De Chamartin</td><td>Madrid</td><td>2026-12-25</td></tr>
 <tr><td>Eulen S.A</td><td>Aux. Administrativo/a - Arganda Del Rey</td><td>Salamanca</td><td>2026-12-25</td></tr>
+<tr><td>Amazon</td><td>Software Development Engineer - 2027</td><td>Madrid</td><td>2026-12-26</td></tr>
+<tr><td>MARSH MCLENNAN</td><td>Oliver Wyman – Ai Engineer (m/f/d) – Quotient Ai Specialist – Madrid</td><td>Madrid</td><td>2026-12-26</td></tr>
+<tr><td>Airbus SE</td><td>A400m Fleet Maintenance Data Analyst</td><td>Madrid</td><td>2026-12-26</td></tr>
+<tr><td>ACCIONA Energia</td><td>Beca Análisis De Datos (departamento Prevención De Riesgos Laborales)</td><td>Madrid</td><td>2026-12-26</td></tr>
+<tr><td>Express Scripts</td><td>Hr Compliance Analyst - Cigna Healthcare</td><td>Madrid</td><td>2026-12-26</td></tr>
+<tr><td>Sopra Steria</td><td>Analista Funcional It Banca</td><td>Madrid</td><td>2026-12-26</td></tr>
+<tr><td>Honeywell 3</td><td>Aprendiz - Junior Field Service Technician</td><td>Madrid</td><td>2026-12-26</td></tr>
+<tr><td>Honeywell International Inc.</td><td>Aprendiz - Junior Field Service Technician</td><td>Madrid</td><td>2026-12-26</td></tr>
+<tr><td>PIMEC Jobs</td><td>Administrativo/a De Logística Y Atención Al Cliente</td><td>Baix Llobregat</td><td>2026-12-26</td></tr>
 </table>

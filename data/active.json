@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-25",
- "count": 475,
+ "asOf": "2026-12-26",
+ "count": 469,
  "jobs": {
   "e7cb8675f47e2e79b2b29315e7778dc0": {
    "id": "e7cb8675f47e2e79b2b29315e7778dc0",
@@ -866,12 +866,6 @@
    "role": "Scientific Software Engineer - Cloud & Integration H/f",
    "location": "Barcelona"
   },
-  "7ecd828f5b13402ec176bf33cd1d1e8a": {
-   "id": "7ecd828f5b13402ec176bf33cd1d1e8a",
-   "company": "Amazon",
-   "role": "Software Development Engineer - 2027",
-   "location": "Madrid"
-  },
   "4ce96410db232b03f07da86d6f9f9692": {
    "id": "4ce96410db232b03f07da86d6f9f9692",
    "company": "Merkle",
@@ -1142,24 +1136,6 @@
    "role": "Artificial Intelligence Engineer (computer Vision Engineering)",
    "location": "Madrid"
   },
-  "5723512742dc0894afdf4cc0fd230f65": {
-   "id": "5723512742dc0894afdf4cc0fd230f65",
-   "company": "MARSH MCLENNAN",
-   "role": "Oliver Wyman – Ai Engineer (m/f/d) – Quotient Ai Specialist – Madrid",
-   "location": "Madrid"
-  },
-  "05126884ff429d4187150ecca04afe83": {
-   "id": "05126884ff429d4187150ecca04afe83",
-   "company": "Airbus SE",
-   "role": "A400m Fleet Maintenance Data Analyst",
-   "location": "Madrid"
-  },
-  "1af464a4f7d8a74ae21673c1da32fbfb": {
-   "id": "1af464a4f7d8a74ae21673c1da32fbfb",
-   "company": "ACCIONA Energia",
-   "role": "Beca Análisis De Datos (departamento Prevención De Riesgos Laborales)",
-   "location": "Madrid"
-  },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
    "id": "17604ff8bcbbf94b5013ecf41d4e122f",
    "company": "Alignerr",
@@ -1291,6 +1267,12 @@
    "company": "Marsh",
    "role": "Beca Consultoría De Inversiones",
    "location": "Madrid"
+  },
+  "ff9d770c6390ce0db418b464afd11898": {
+   "id": "ff9d770c6390ce0db418b464afd11898",
+   "company": "Sopra Steria",
+   "role": "Analista Funcional It Banca",
+   "location": "Madrid +1"
   },
   "0521f37c46846d56a0c18f21c4ef87ac": {
    "id": "0521f37c46846d56a0c18f21c4ef87ac",
@@ -1664,18 +1646,6 @@
    "role": "Fund Finance Analyst",
    "location": "Madrid"
   },
-  "fd6e573ab5b431dbe1818ae4aa260e50": {
-   "id": "fd6e573ab5b431dbe1818ae4aa260e50",
-   "company": "Express Scripts",
-   "role": "Hr Compliance Analyst - Cigna Healthcare",
-   "location": "Madrid"
-  },
-  "ff28abbbc285b55977f22f9715743987": {
-   "id": "ff28abbbc285b55977f22f9715743987",
-   "company": "Sopra Steria",
-   "role": "Analista Funcional It Banca",
-   "location": "Madrid"
-  },
   "514e0c4f0499f2df6d4e89d9c6ffe86f": {
    "id": "514e0c4f0499f2df6d4e89d9c6ffe86f",
    "company": "Merkle",
@@ -1723,6 +1693,18 @@
    "company": "Thermo Fisher Scientific",
    "role": "Assistant CRA",
    "location": "Barcelona +1"
+  },
+  "a23051e25d28a71f1b64476ca440d2ae": {
+   "id": "a23051e25d28a71f1b64476ca440d2ae",
+   "company": "Grifols",
+   "role": "Mecánico/a De Mantenimiento",
+   "location": "Barcelona"
+  },
+  "ca7ab75377a1b3c7ea2e6183800bd5be": {
+   "id": "ca7ab75377a1b3c7ea2e6183800bd5be",
+   "company": "Grifols",
+   "role": "Operario/a De Mantenimiento Eléctrico Y Programación",
+   "location": "Barcelona"
   },
   "51d96e66853ef4d95138908e4c0db3bf": {
    "id": "51d96e66853ef4d95138908e4c0db3bf",
@@ -2191,18 +2173,6 @@
    "company": "Hitachi Rail",
    "role": "Ingeniero/a - Técnico/a De Mantenimiento",
    "location": "Malaga"
-  },
-  "514b13920dd5f3f7de4c092d0baef8a4": {
-   "id": "514b13920dd5f3f7de4c092d0baef8a4",
-   "company": "Honeywell 3",
-   "role": "Aprendiz - Junior Field Service Technician",
-   "location": "Madrid"
-  },
-  "ea2deba746bf61727cb391ca54f4e7b9": {
-   "id": "ea2deba746bf61727cb391ca54f4e7b9",
-   "company": "Honeywell International Inc.",
-   "role": "Aprendiz - Junior Field Service Technician",
-   "location": "Madrid"
   },
   "ccc7150c9c410252733b322725147a7c": {
    "id": "ccc7150c9c410252733b322725147a7c",
@@ -2845,12 +2815,6 @@
    "company": "Just Eat Takeaway",
    "role": "Facilities Coordinator",
    "location": "Madrid"
-  },
-  "7001ad46d04f2e9605cc1efc6f227616": {
-   "id": "7001ad46d04f2e9605cc1efc6f227616",
-   "company": "PIMEC Jobs",
-   "role": "Administrativo/a De Logística Y Atención Al Cliente",
-   "location": "Baix Llobregat"
   }
  }
 }
