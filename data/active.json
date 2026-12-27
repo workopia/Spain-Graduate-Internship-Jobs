@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-26",
- "count": 469,
+ "asOf": "2026-12-27",
+ "count": 464,
  "jobs": {
   "e7cb8675f47e2e79b2b29315e7778dc0": {
    "id": "e7cb8675f47e2e79b2b29315e7778dc0",
@@ -854,18 +854,6 @@
    "role": "Junior Software Engineer – Ai Vision / Computer Vision",
    "location": "Barcelona"
   },
-  "5a84e60e06ebd9210beabd2d1039ba0a": {
-   "id": "5a84e60e06ebd9210beabd2d1039ba0a",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Experienced Software Engineer - Fulfillment Order Management (m/f/d)",
-   "location": "Barcelona"
-  },
-  "d282e84d83c82ed579d6d0a7e192c99d": {
-   "id": "d282e84d83c82ed579d6d0a7e192c99d",
-   "company": "Siemens AG",
-   "role": "Scientific Software Engineer - Cloud & Integration H/f",
-   "location": "Barcelona"
-  },
   "4ce96410db232b03f07da86d6f9f9692": {
    "id": "4ce96410db232b03f07da86d6f9f9692",
    "company": "Merkle",
@@ -1129,12 +1117,6 @@
    "company": "Jobgether",
    "role": "Data Scientist - Ai & Experimentation",
    "location": "Spain"
-  },
-  "4d0d81a0f830518acd117cd0987bbb9c": {
-   "id": "4d0d81a0f830518acd117cd0987bbb9c",
-   "company": "Avanade",
-   "role": "Artificial Intelligence Engineer (computer Vision Engineering)",
-   "location": "Madrid"
   },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
    "id": "17604ff8bcbbf94b5013ecf41d4e122f",
@@ -1633,18 +1615,6 @@
    "company": "Dentsu",
    "role": "Beca Growth & Business Analyst",
    "location": "Barcelona"
-  },
-  "417ce05409626f576121c478fd2ecb1e": {
-   "id": "417ce05409626f576121c478fd2ecb1e",
-   "company": "CGI",
-   "role": "Analista De Mercados Junior. Inglés Alto",
-   "location": "Madrid"
-  },
-  "a0f0502e8c24b608da2781c335e9b559": {
-   "id": "a0f0502e8c24b608da2781c335e9b559",
-   "company": "GRUPO SANTANDER",
-   "role": "Fund Finance Analyst",
-   "location": "Madrid"
   },
   "514e0c4f0499f2df6d4e89d9c6ffe86f": {
    "id": "514e0c4f0499f2df6d4e89d9c6ffe86f",

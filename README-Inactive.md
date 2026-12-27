@@ -4240,4 +4240,9 @@
 <tr><td>Honeywell 3</td><td>Aprendiz - Junior Field Service Technician</td><td>Madrid</td><td>2026-12-26</td></tr>
 <tr><td>Honeywell International Inc.</td><td>Aprendiz - Junior Field Service Technician</td><td>Madrid</td><td>2026-12-26</td></tr>
 <tr><td>PIMEC Jobs</td><td>Administrativo/a De Logística Y Atención Al Cliente</td><td>Baix Llobregat</td><td>2026-12-26</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Experienced Software Engineer - Fulfillment Order Management (m/f/d)</td><td>Barcelona</td><td>2026-12-27</td></tr>
+<tr><td>Siemens AG</td><td>Scientific Software Engineer - Cloud & Integration H/f</td><td>Barcelona</td><td>2026-12-27</td></tr>
+<tr><td>Avanade</td><td>Artificial Intelligence Engineer (computer Vision Engineering)</td><td>Madrid</td><td>2026-12-27</td></tr>
+<tr><td>CGI</td><td>Analista De Mercados Junior. Inglés Alto</td><td>Madrid</td><td>2026-12-27</td></tr>
+<tr><td>GRUPO SANTANDER</td><td>Fund Finance Analyst</td><td>Madrid</td><td>2026-12-27</td></tr>
 </table>
