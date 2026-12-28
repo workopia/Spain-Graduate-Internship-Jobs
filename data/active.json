@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-27",
- "count": 464,
+ "asOf": "2026-12-28",
+ "count": 458,
  "jobs": {
   "e7cb8675f47e2e79b2b29315e7778dc0": {
    "id": "e7cb8675f47e2e79b2b29315e7778dc0",
@@ -842,18 +842,6 @@
    "role": "Software Engineer (internal Tools)",
    "location": "Barcelona"
   },
-  "285f5d7272a1ba314883b767b870beb7": {
-   "id": "285f5d7272a1ba314883b767b870beb7",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Software Backend Engineer - Customer Data & Engagement Platform (m/f/d)",
-   "location": "Barcelona"
-  },
-  "43cba32a7b45c430719b6975c41fd8f4": {
-   "id": "43cba32a7b45c430719b6975c41fd8f4",
-   "company": "Vanderlande UK",
-   "role": "Junior Software Engineer – Ai Vision / Computer Vision",
-   "location": "Barcelona"
-  },
   "4ce96410db232b03f07da86d6f9f9692": {
    "id": "4ce96410db232b03f07da86d6f9f9692",
    "company": "Merkle",
@@ -895,6 +883,12 @@
    "company": "Galderma",
    "role": "Senior Data Scientist – Finance Catalyst Program (leadership Development Rotational Program)",
    "location": "Barcelona +1"
+  },
+  "432bf4752aded87aeafb7f43aa9f7f1c": {
+   "id": "432bf4752aded87aeafb7f43aa9f7f1c",
+   "company": "RIB Software",
+   "role": "Ai Automation Engineer (m/w) - Agentic Ai & Workflow & Automation",
+   "location": "Madrid"
   },
   "47dac1648a772df46c5cdf9d6637f56f": {
    "id": "47dac1648a772df46c5cdf9d6637f56f",
@@ -1106,18 +1100,6 @@
    "role": "Pràcticas De Data Scientist – Customer Experience Stp27",
    "location": "Catalonia"
   },
-  "0be575b3033a3d2a71afa7177ae7393b": {
-   "id": "0be575b3033a3d2a71afa7177ae7393b",
-   "company": "Daikin Austria",
-   "role": "Data Analyst",
-   "location": "Madrid"
-  },
-  "065953a318b1223038830320170ed5ad": {
-   "id": "065953a318b1223038830320170ed5ad",
-   "company": "Jobgether",
-   "role": "Data Scientist - Ai & Experimentation",
-   "location": "Spain"
-  },
   "17604ff8bcbbf94b5013ecf41d4e122f": {
    "id": "17604ff8bcbbf94b5013ecf41d4e122f",
    "company": "Alignerr",
@@ -1205,12 +1187,6 @@
   "d0dbba56e3be88a1333662a67c6ae9dd": {
    "id": "d0dbba56e3be88a1333662a67c6ae9dd",
    "company": "HP",
-   "role": "Business Analyst Intern",
-   "location": "Barcelona"
-  },
-  "a493656a31f394f65a9c61fc2dc9cec6": {
-   "id": "a493656a31f394f65a9c61fc2dc9cec6",
-   "company": "Hufpp",
    "role": "Business Analyst Intern",
    "location": "Barcelona"
   },
@@ -1603,18 +1579,6 @@
    "company": "MBDA",
    "role": "Bce Finance Analyst (spain)",
    "location": "Madrid"
-  },
-  "86214b3771c1fe963a99dc2464f12e52": {
-   "id": "86214b3771c1fe963a99dc2464f12e52",
-   "company": "Sopra Steria",
-   "role": "Business Analyst Plm 3dexperience Con C1 De Inglés",
-   "location": "Madrid"
-  },
-  "88a61db7e8812d773bc5730e276d7aec": {
-   "id": "88a61db7e8812d773bc5730e276d7aec",
-   "company": "Dentsu",
-   "role": "Beca Growth & Business Analyst",
-   "location": "Barcelona"
   },
   "514e0c4f0499f2df6d4e89d9c6ffe86f": {
    "id": "514e0c4f0499f2df6d4e89d9c6ffe86f",

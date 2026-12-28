@@ -4245,4 +4245,11 @@
 <tr><td>Avanade</td><td>Artificial Intelligence Engineer (computer Vision Engineering)</td><td>Madrid</td><td>2026-12-27</td></tr>
 <tr><td>CGI</td><td>Analista De Mercados Junior. Inglés Alto</td><td>Madrid</td><td>2026-12-27</td></tr>
 <tr><td>GRUPO SANTANDER</td><td>Fund Finance Analyst</td><td>Madrid</td><td>2026-12-27</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Software Backend Engineer - Customer Data & Engagement Platform (m/f/d)</td><td>Barcelona</td><td>2026-12-28</td></tr>
+<tr><td>Vanderlande UK</td><td>Junior Software Engineer – Ai Vision / Computer Vision</td><td>Barcelona</td><td>2026-12-28</td></tr>
+<tr><td>Daikin Austria</td><td>Data Analyst</td><td>Madrid</td><td>2026-12-28</td></tr>
+<tr><td>Jobgether</td><td>Data Scientist - Ai & Experimentation</td><td>Spain</td><td>2026-12-28</td></tr>
+<tr><td>Hufpp</td><td>Business Analyst Intern</td><td>Barcelona</td><td>2026-12-28</td></tr>
+<tr><td>Sopra Steria</td><td>Business Analyst Plm 3dexperience Con C1 De Inglés</td><td>Madrid</td><td>2026-12-28</td></tr>
+<tr><td>Dentsu</td><td>Beca Growth & Business Analyst</td><td>Barcelona</td><td>2026-12-28</td></tr>
 </table>
