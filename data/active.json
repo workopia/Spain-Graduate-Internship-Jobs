@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-28",
- "count": 458,
+ "asOf": "2026-12-29",
+ "count": 455,
  "jobs": {
   "e7cb8675f47e2e79b2b29315e7778dc0": {
    "id": "e7cb8675f47e2e79b2b29315e7778dc0",
@@ -487,6 +487,24 @@
    "company": "Jobgether",
    "role": "Graduate Software Engineer, Open Source And Linux, Canonical Ubuntu",
    "location": "Spain"
+  },
+  "5e71d66596c10f31a48ca706e0f82e2c": {
+   "id": "5e71d66596c10f31a48ca706e0f82e2c",
+   "company": "Smith & Nephew",
+   "role": "Technical Support Technician",
+   "location": "Barcelona"
+  },
+  "11c79d911eb1a06fe1a7fd52a79067d8": {
+   "id": "11c79d911eb1a06fe1a7fd52a79067d8",
+   "company": "Sitel",
+   "role": "Tech Customer Support Renewable Energy - German & English",
+   "location": "Barcelona"
+  },
+  "30336cc683c86c41dc033fcc63a75822": {
+   "id": "30336cc683c86c41dc033fcc63a75822",
+   "company": "Sitel",
+   "role": "Tech Customer Support Renewable Energy - Dutch & English",
+   "location": "Barcelona"
   },
   "051282bf264779c27ac30b5386b8bd49": {
    "id": "051282bf264779c27ac30b5386b8bd49",
@@ -1184,12 +1202,6 @@
    "role": "Intern, Restructuring, Corporate Finance",
    "location": "Madrid"
   },
-  "d0dbba56e3be88a1333662a67c6ae9dd": {
-   "id": "d0dbba56e3be88a1333662a67c6ae9dd",
-   "company": "HP",
-   "role": "Business Analyst Intern",
-   "location": "Barcelona"
-  },
   "b396576cb4041ef7a74199e5a6fa4f6a": {
    "id": "b396576cb4041ef7a74199e5a6fa4f6a",
    "company": "Amazon Commercial Services Pty Ltd - F47",
@@ -1550,36 +1562,6 @@
    "role": "Consultor/a Junior Para Servicios De Movilidad",
    "location": "Madrid"
   },
-  "64e6bfe17675ae36cb4197350e896d0f": {
-   "id": "64e6bfe17675ae36cb4197350e896d0f",
-   "company": "Verisure S.A.",
-   "role": "Product Analyst",
-   "location": "Pozuelo De AlarcóN +1"
-  },
-  "45807bfca0983dd82997d80d53279f6f": {
-   "id": "45807bfca0983dd82997d80d53279f6f",
-   "company": "DB Cargo France",
-   "role": "Investment Banking & Capital Markets/advisory Professional Practice Programme (f/m/x)",
-   "location": "Madrid"
-  },
-  "8f40e988781b1e1b42defcbbbf816d85": {
-   "id": "8f40e988781b1e1b42defcbbbf816d85",
-   "company": "DB Cargo France",
-   "role": "Investment Banking & Capital Markets/fig Professional Practice Programme (f/m/x)",
-   "location": "Madrid"
-  },
-  "d1b9a198c8bd8eaa95a4b77db7f84607": {
-   "id": "d1b9a198c8bd8eaa95a4b77db7f84607",
-   "company": "Airbus SE",
-   "role": "Material Services Business Analyst",
-   "location": "Madrid"
-  },
-  "ba73bd17308f641262bf57dfdca69c11": {
-   "id": "ba73bd17308f641262bf57dfdca69c11",
-   "company": "MBDA",
-   "role": "Bce Finance Analyst (spain)",
-   "location": "Madrid"
-  },
   "514e0c4f0499f2df6d4e89d9c6ffe86f": {
    "id": "514e0c4f0499f2df6d4e89d9c6ffe86f",
    "company": "Merkle",
@@ -1627,6 +1609,12 @@
    "company": "Thermo Fisher Scientific",
    "role": "Assistant CRA",
    "location": "Barcelona +1"
+  },
+  "80db4188d0ff6314ec5668e6c9fec6df": {
+   "id": "80db4188d0ff6314ec5668e6c9fec6df",
+   "company": "Rehlko",
+   "role": "Field Service Technician",
+   "location": "Madrid"
   },
   "a23051e25d28a71f1b64476ca440d2ae": {
    "id": "a23051e25d28a71f1b64476ca440d2ae",
@@ -2101,12 +2089,6 @@
    "company": "PIMEC Jobs",
    "role": "Técnico/a Mantenimiento Y Reparación Maquinaria Industrial",
    "location": "Barcelona"
-  },
-  "734ddd741250e5ea9f754ccd8350cc0d": {
-   "id": "734ddd741250e5ea9f754ccd8350cc0d",
-   "company": "Hitachi Rail",
-   "role": "Ingeniero/a - Técnico/a De Mantenimiento",
-   "location": "Malaga"
   },
   "ccc7150c9c410252733b322725147a7c": {
    "id": "ccc7150c9c410252733b322725147a7c",

@@ -4252,4 +4252,11 @@
 <tr><td>Hufpp</td><td>Business Analyst Intern</td><td>Barcelona</td><td>2026-12-28</td></tr>
 <tr><td>Sopra Steria</td><td>Business Analyst Plm 3dexperience Con C1 De Inglés</td><td>Madrid</td><td>2026-12-28</td></tr>
 <tr><td>Dentsu</td><td>Beca Growth & Business Analyst</td><td>Barcelona</td><td>2026-12-28</td></tr>
+<tr><td>HP</td><td>Business Analyst Intern</td><td>Barcelona</td><td>2026-12-29</td></tr>
+<tr><td>Verisure S.A.</td><td>Product Analyst</td><td>Pozuelo De AlarcóN +1</td><td>2026-12-29</td></tr>
+<tr><td>DB Cargo France</td><td>Investment Banking & Capital Markets/advisory Professional Practice Programme (f/m/x)</td><td>Madrid</td><td>2026-12-29</td></tr>
+<tr><td>DB Cargo France</td><td>Investment Banking & Capital Markets/fig Professional Practice Programme (f/m/x)</td><td>Madrid</td><td>2026-12-29</td></tr>
+<tr><td>Airbus SE</td><td>Material Services Business Analyst</td><td>Madrid</td><td>2026-12-29</td></tr>
+<tr><td>MBDA</td><td>Bce Finance Analyst (spain)</td><td>Madrid</td><td>2026-12-29</td></tr>
+<tr><td>Hitachi Rail</td><td>Ingeniero/a - Técnico/a De Mantenimiento</td><td>Malaga</td><td>2026-12-29</td></tr>
 </table>
