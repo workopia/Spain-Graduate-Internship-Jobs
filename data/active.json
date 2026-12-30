@@ -1,7 +1,19 @@
 {
- "asOf": "2026-12-29",
- "count": 455,
+ "asOf": "2026-12-30",
+ "count": 457,
  "jobs": {
+  "63c1d167d0e38e375f2db451e713fce1": {
+   "id": "63c1d167d0e38e375f2db451e713fce1",
+   "company": "Hyatt Hotels Corporation",
+   "role": "Pastry Trainee (internship)",
+   "location": "Barcelona"
+  },
+  "f8d899247013878b58aa43740a7656d4": {
+   "id": "f8d899247013878b58aa43740a7656d4",
+   "company": "Grupo Hotusa",
+   "role": "Becario/a Comercial",
+   "location": "Madrid"
+  },
   "e7cb8675f47e2e79b2b29315e7778dc0": {
    "id": "e7cb8675f47e2e79b2b29315e7778dc0",
    "company": "Nutreco N.V.",
@@ -284,12 +296,6 @@
    "role": "Sales Ooh Intern",
    "location": "Madrid +1"
   },
-  "d9686befc93d18c1fb2cd82b6e5e8a1d": {
-   "id": "d9686befc93d18c1fb2cd82b6e5e8a1d",
-   "company": "Grupo Hotusa",
-   "role": "Becario/a Comercial",
-   "location": "Barcelona"
-  },
   "336dd30e739ebc3802f8de511ea6e459": {
    "id": "336dd30e739ebc3802f8de511ea6e459",
    "company": "Verisure S.A.",
@@ -476,12 +482,6 @@
    "role": "Intern - Fsp Clinical Operations",
    "location": "Madrid +1"
   },
-  "c3953acde7a65953525f56ccf243ae55": {
-   "id": "c3953acde7a65953525f56ccf243ae55",
-   "company": "International Flavors & Fragrances Inc. (IFF)",
-   "role": "Flavors Laboratory Intern",
-   "location": "Barcelona"
-  },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
    "company": "Jobgether",
@@ -493,6 +493,18 @@
    "company": "Smith & Nephew",
    "role": "Technical Support Technician",
    "location": "Barcelona"
+  },
+  "3ca1202db61bfb46313d6b3f8da813ae": {
+   "id": "3ca1202db61bfb46313d6b3f8da813ae",
+   "company": "Sopra Steria",
+   "role": "Backend Microservicios Con Inglés",
+   "location": "Madrid"
+  },
+  "05cbe788b490d4a18fa6df3a293be810": {
+   "id": "05cbe788b490d4a18fa6df3a293be810",
+   "company": "Sopra Steria",
+   "role": "Desarrollador/a Backend Experiencia Tesorería",
+   "location": "Madrid"
   },
   "11c79d911eb1a06fe1a7fd52a79067d8": {
    "id": "11c79d911eb1a06fe1a7fd52a79067d8",
@@ -588,12 +600,6 @@
    "id": "3c2985537df00a51c9d73653111ce0bc",
    "company": "Airbus",
    "role": "Simulation Software Engineer",
-   "location": "Madrid"
-  },
-  "78ee9c4af26cea3c9c2745e76523523f": {
-   "id": "78ee9c4af26cea3c9c2745e76523523f",
-   "company": "Sopra Steria",
-   "role": "Desarrollador/a Backend Experiencia Tesorería",
    "location": "Madrid"
   },
   "5840654b5f1a3d75df534a42fc463361": {
@@ -901,6 +907,12 @@
    "company": "Galderma",
    "role": "Senior Data Scientist – Finance Catalyst Program (leadership Development Rotational Program)",
    "location": "Barcelona +1"
+  },
+  "71da51c27156a8ac56636660ab7603aa": {
+   "id": "71da51c27156a8ac56636660ab7603aa",
+   "company": "Smadex",
+   "role": "Programmatic Campaign Analyst",
+   "location": "Barcelona"
   },
   "432bf4752aded87aeafb7f43aa9f7f1c": {
    "id": "432bf4752aded87aeafb7f43aa9f7f1c",
@@ -1610,6 +1622,24 @@
    "role": "Assistant CRA",
    "location": "Barcelona +1"
   },
+  "8e5197e0211d7b5f87d5ed0e7ae2cbc4": {
+   "id": "8e5197e0211d7b5f87d5ed0e7ae2cbc4",
+   "company": "Eulen S.A",
+   "role": "Técnicos/as Mantenimiento Parcial Tardes",
+   "location": "Barcelona"
+  },
+  "946aac285977f7a167de58d45835afcd": {
+   "id": "946aac285977f7a167de58d45835afcd",
+   "company": "Eulen S.A",
+   "role": "Técnico/a Mantenimiento De Instalaciones",
+   "location": "Zaragoza"
+  },
+  "fa0215794d440aa814414d0d8938ab10": {
+   "id": "fa0215794d440aa814414d0d8938ab10",
+   "company": "ALSTOM TRANSPORT SA",
+   "role": "Operario/a De Mantenimiento Ferroviario / Preventive-corrective Worker - Ateinsa",
+   "location": "Madrid"
+  },
   "80db4188d0ff6314ec5668e6c9fec6df": {
    "id": "80db4188d0ff6314ec5668e6c9fec6df",
    "company": "Rehlko",
@@ -2042,12 +2072,6 @@
    "role": "Tecnico/a De Mantenimiento - Melia Barcelona Sky",
    "location": "Barcelona"
   },
-  "ee93727c82bd766083a3309b385b7bc0": {
-   "id": "ee93727c82bd766083a3309b385b7bc0",
-   "company": "ALSTOM TRANSPORT SA",
-   "role": "Operario(a) De Mantenimiento Ferroviario / Preventive-corrective Worker - Ateinsa",
-   "location": "Salamanca"
-  },
   "2851c908fcc7c7f5218c33d294f27204": {
    "id": "2851c908fcc7c7f5218c33d294f27204",
    "company": "Temporing",
@@ -2078,17 +2102,29 @@
    "role": "Mecánico/a Mantenimiento Maquinaria Industrial",
    "location": "Barcelona"
   },
-  "c91703e035025a070e6a30dbff8a22ac": {
-   "id": "c91703e035025a070e6a30dbff8a22ac",
-   "company": "KONE Croatia",
-   "role": "Técnico/a De Mantenimiento De Ascensores",
-   "location": "Malaga"
-  },
-  "0ba0dc4302b4523ab25ab0fc98f0d889": {
-   "id": "0ba0dc4302b4523ab25ab0fc98f0d889",
-   "company": "PIMEC Jobs",
-   "role": "Técnico/a Mantenimiento Y Reparación Maquinaria Industrial",
+  "b01dfda5866533893b2095e4f6ef4b23": {
+   "id": "b01dfda5866533893b2095e4f6ef4b23",
+   "company": "Tapestry, Inc.",
+   "role": "Sales Associate",
    "location": "Barcelona"
+  },
+  "9b47d8e91de3d1076c4da0d2fe99efb9": {
+   "id": "9b47d8e91de3d1076c4da0d2fe99efb9",
+   "company": "JYSK",
+   "role": "Vendedor/a - 30 H - Alcorcón",
+   "location": "Madrid"
+  },
+  "fc5b1ed442bb7addbf08db9f6fd522be": {
+   "id": "fc5b1ed442bb7addbf08db9f6fd522be",
+   "company": "JYSK",
+   "role": "Vendedor/a - 30h - Fuenlabrada",
+   "location": "Madrid"
+  },
+  "d93e02217836878f46bf289e57d644c4": {
+   "id": "d93e02217836878f46bf289e57d644c4",
+   "company": "JYSK",
+   "role": "Vendedor/a - 30h - Madrid City (bravo Murillo)",
+   "location": "Madrid"
   },
   "ccc7150c9c410252733b322725147a7c": {
    "id": "ccc7150c9c410252733b322725147a7c",
@@ -2215,12 +2251,6 @@
    "company": "JYSK",
    "role": "Vendedor/a - 30 H - Sant Quirze Del Vallès",
    "location": "Barcelona"
-  },
-  "50fb73e7d530216d74cb8b0442597599": {
-   "id": "50fb73e7d530216d74cb8b0442597599",
-   "company": "JYSK",
-   "role": "Vendedor/a - 30h - Madrid City (bravo Murillo)",
-   "location": "Madrid"
   },
   "af0ff22a84f093bcd4e20a39f4bbd8af": {
    "id": "af0ff22a84f093bcd4e20a39f4bbd8af",
@@ -2550,24 +2580,6 @@
    "id": "13b148de31998de6dbbb241b0c73ecad",
    "company": "Mango",
    "role": "Campaña Navidad Vendedor/a - Illa Kids",
-   "location": "Barcelona"
-  },
-  "a27e39f391290c9a86a999fe5ba9ca03": {
-   "id": "a27e39f391290c9a86a999fe5ba9ca03",
-   "company": "Mango",
-   "role": "Vendedor/a Campaña De Navidad Cc. Splau 10h",
-   "location": "Barcelona"
-  },
-  "9318d67720d0ccd50ee9963b0b7053b2": {
-   "id": "9318d67720d0ccd50ee9963b0b7053b2",
-   "company": "obramat.es",
-   "role": "Vendedor/a De Sanitarios_almacen Hospitalet",
-   "location": "Barcelona"
-  },
-  "23b03f150e9f4801197f1083b9880c81": {
-   "id": "23b03f150e9f4801197f1083b9880c81",
-   "company": "IKEA",
-   "role": "Vendedor/a Market (12hrs.) / Ikea Sabadell",
    "location": "Barcelona"
   },
   "1c456024c75638d896d035b4038a8f8c": {

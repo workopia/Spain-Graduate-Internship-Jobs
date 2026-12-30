@@ -4259,4 +4259,14 @@
 <tr><td>Airbus SE</td><td>Material Services Business Analyst</td><td>Madrid</td><td>2026-12-29</td></tr>
 <tr><td>MBDA</td><td>Bce Finance Analyst (spain)</td><td>Madrid</td><td>2026-12-29</td></tr>
 <tr><td>Hitachi Rail</td><td>Ingeniero/a - Técnico/a De Mantenimiento</td><td>Malaga</td><td>2026-12-29</td></tr>
+<tr><td>Grupo Hotusa</td><td>Becario/a Comercial</td><td>Barcelona</td><td>2026-12-30</td></tr>
+<tr><td>International Flavors & Fragrances Inc. (IFF)</td><td>Flavors Laboratory Intern</td><td>Barcelona</td><td>2026-12-30</td></tr>
+<tr><td>Sopra Steria</td><td>Desarrollador/a Backend Experiencia Tesorería</td><td>Madrid</td><td>2026-12-30</td></tr>
+<tr><td>ALSTOM TRANSPORT SA</td><td>Operario(a) De Mantenimiento Ferroviario / Preventive-corrective Worker - Ateinsa</td><td>Salamanca</td><td>2026-12-30</td></tr>
+<tr><td>KONE Croatia</td><td>Técnico/a De Mantenimiento De Ascensores</td><td>Malaga</td><td>2026-12-30</td></tr>
+<tr><td>PIMEC Jobs</td><td>Técnico/a Mantenimiento Y Reparación Maquinaria Industrial</td><td>Barcelona</td><td>2026-12-30</td></tr>
+<tr><td>JYSK</td><td>Vendedor/a - 30h - Madrid City (bravo Murillo)</td><td>Madrid</td><td>2026-12-30</td></tr>
+<tr><td>Mango</td><td>Vendedor/a Campaña De Navidad Cc. Splau 10h</td><td>Barcelona</td><td>2026-12-30</td></tr>
+<tr><td>obramat.es</td><td>Vendedor/a De Sanitarios_almacen Hospitalet</td><td>Barcelona</td><td>2026-12-30</td></tr>
+<tr><td>IKEA</td><td>Vendedor/a Market (12hrs.) / Ikea Sabadell</td><td>Barcelona</td><td>2026-12-30</td></tr>
 </table>
