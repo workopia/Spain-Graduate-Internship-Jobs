@@ -4269,4 +4269,10 @@
 <tr><td>Mango</td><td>Vendedor/a Campaña De Navidad Cc. Splau 10h</td><td>Barcelona</td><td>2026-12-30</td></tr>
 <tr><td>obramat.es</td><td>Vendedor/a De Sanitarios_almacen Hospitalet</td><td>Barcelona</td><td>2026-12-30</td></tr>
 <tr><td>IKEA</td><td>Vendedor/a Market (12hrs.) / Ikea Sabadell</td><td>Barcelona</td><td>2026-12-30</td></tr>
+<tr><td>Amplifon</td><td>Sales Performance Internship</td><td>Barcelona +1</td><td>2026-12-31</td></tr>
+<tr><td>Thermo Fisher Scientific</td><td>Intern - Fsp Clinical Operations</td><td>Madrid +1</td><td>2026-12-31</td></tr>
+<tr><td>Tapestry, Inc.</td><td>Sales Associate</td><td>Barcelona</td><td>2026-12-31</td></tr>
+<tr><td>JYSK</td><td>Vendedor/a - 30h - Madrid City (bravo Murillo)</td><td>Madrid</td><td>2026-12-31</td></tr>
+<tr><td>Beyond Yoga</td><td>Sales Stylist 10h Lfo La Roca</td><td>Barcelona</td><td>2026-12-31</td></tr>
+<tr><td>Mango</td><td>Campaña Navidad Vendedor/a - Illa Kids</td><td>Barcelona</td><td>2026-12-31</td></tr>
 </table>

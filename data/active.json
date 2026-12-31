@@ -1,12 +1,24 @@
 {
- "asOf": "2026-12-30",
- "count": 457,
+ "asOf": "2026-12-31",
+ "count": 458,
  "jobs": {
   "63c1d167d0e38e375f2db451e713fce1": {
    "id": "63c1d167d0e38e375f2db451e713fce1",
-   "company": "Hyatt Hotels Corporation",
+   "company": "Park Hyatt Melbourne",
    "role": "Pastry Trainee (internship)",
    "location": "Barcelona"
+  },
+  "7401d0c23de7d67749c39721f0d74576": {
+   "id": "7401d0c23de7d67749c39721f0d74576",
+   "company": "ARQUIMEA",
+   "role": "Rf &amp; Communications Internship",
+   "location": "Madrid"
+  },
+  "d09b792c7a9e123fc0e7b142527b4bd6": {
+   "id": "d09b792c7a9e123fc0e7b142527b4bd6",
+   "company": "ARQUIMEA",
+   "role": "Microelectronics Internship",
+   "location": "Madrid"
   },
   "f8d899247013878b58aa43740a7656d4": {
    "id": "f8d899247013878b58aa43740a7656d4",
@@ -470,23 +482,17 @@
    "role": "Beca Relaciones Laborales",
    "location": "Madrid"
   },
-  "b7f578754e97e0090c9cc492c2735716": {
-   "id": "b7f578754e97e0090c9cc492c2735716",
-   "company": "Amplifon",
-   "role": "Sales Performance Internship",
-   "location": "Barcelona +1"
-  },
-  "9d88e3c983972c24d1f19566a3305a92": {
-   "id": "9d88e3c983972c24d1f19566a3305a92",
-   "company": "Thermo Fisher Scientific",
-   "role": "Intern - Fsp Clinical Operations",
-   "location": "Madrid +1"
-  },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
    "company": "Jobgether",
    "role": "Graduate Software Engineer, Open Source And Linux, Canonical Ubuntu",
    "location": "Spain"
+  },
+  "c3519bf0921266aaf6b00a6db14f9599": {
+   "id": "c3519bf0921266aaf6b00a6db14f9599",
+   "company": "Softtek",
+   "role": "App Support Engineer Cobol & Rpg Tr",
+   "location": "Madrid"
   },
   "5e71d66596c10f31a48ca706e0f82e2c": {
    "id": "5e71d66596c10f31a48ca706e0f82e2c",
@@ -2102,11 +2108,29 @@
    "role": "Mecánico/a Mantenimiento Maquinaria Industrial",
    "location": "Barcelona"
   },
-  "b01dfda5866533893b2095e4f6ef4b23": {
-   "id": "b01dfda5866533893b2095e4f6ef4b23",
+  "b220e4c2529c76df197a5b3a9dd3ac67": {
+   "id": "b220e4c2529c76df197a5b3a9dd3ac67",
+   "company": "Arrow Electronics",
+   "role": "Field Sales Associate",
+   "location": "Salamanca"
+  },
+  "3cbadfd6fa7da7e878852fcb72811339": {
+   "id": "3cbadfd6fa7da7e878852fcb72811339",
    "company": "Tapestry, Inc.",
    "role": "Sales Associate",
    "location": "Barcelona"
+  },
+  "6a6ecfc34146ba618904cebe24c6b9c0": {
+   "id": "6a6ecfc34146ba618904cebe24c6b9c0",
+   "company": "JYSK",
+   "role": "Vendedor/a - 30h - Madrid City (bravo Murillo)",
+   "location": "Madrid"
+  },
+  "7571b5fe14b7a1f4bc149150d791b68a": {
+   "id": "7571b5fe14b7a1f4bc149150d791b68a",
+   "company": "Richemont Australia Pty Ltd",
+   "role": "Sales Associate",
+   "location": "Madrid"
   },
   "9b47d8e91de3d1076c4da0d2fe99efb9": {
    "id": "9b47d8e91de3d1076c4da0d2fe99efb9",
@@ -2118,12 +2142,6 @@
    "id": "fc5b1ed442bb7addbf08db9f6fd522be",
    "company": "JYSK",
    "role": "Vendedor/a - 30h - Fuenlabrada",
-   "location": "Madrid"
-  },
-  "d93e02217836878f46bf289e57d644c4": {
-   "id": "d93e02217836878f46bf289e57d644c4",
-   "company": "JYSK",
-   "role": "Vendedor/a - 30h - Madrid City (bravo Murillo)",
    "location": "Madrid"
   },
   "ccc7150c9c410252733b322725147a7c": {
@@ -2568,18 +2586,6 @@
    "id": "2b9c8f91db1828c8fedf6076be611a4e",
    "company": "NUDE PROJECT",
    "role": "Sales Assistant 24h - Barcelona Flagship",
-   "location": "Barcelona"
-  },
-  "f15057c3b24ac665a97e408401f6855a": {
-   "id": "f15057c3b24ac665a97e408401f6855a",
-   "company": "Beyond Yoga",
-   "role": "Sales Stylist 10h Lfo La Roca",
-   "location": "Barcelona"
-  },
-  "13b148de31998de6dbbb241b0c73ecad": {
-   "id": "13b148de31998de6dbbb241b0c73ecad",
-   "company": "Mango",
-   "role": "Campaña Navidad Vendedor/a - Illa Kids",
    "location": "Barcelona"
   },
   "1c456024c75638d896d035b4038a8f8c": {
