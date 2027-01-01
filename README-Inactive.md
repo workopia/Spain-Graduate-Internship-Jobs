@@ -4275,4 +4275,10 @@
 <tr><td>JYSK</td><td>Vendedor/a - 30h - Madrid City (bravo Murillo)</td><td>Madrid</td><td>2026-12-31</td></tr>
 <tr><td>Beyond Yoga</td><td>Sales Stylist 10h Lfo La Roca</td><td>Barcelona</td><td>2026-12-31</td></tr>
 <tr><td>Mango</td><td>Campaña Navidad Vendedor/a - Illa Kids</td><td>Barcelona</td><td>2026-12-31</td></tr>
+<tr><td>Linode (Akamai Cloud Computing)</td><td>Intern - Field Marketing</td><td>Madrid</td><td>2027-01-01</td></tr>
+<tr><td>SAP SE</td><td>Student / Intern</td><td>Barcelona +1</td><td>2027-01-01</td></tr>
+<tr><td>164</td><td>Beca Relaciones Laborales</td><td>Madrid</td><td>2027-01-01</td></tr>
+<tr><td>Eulen S.A</td><td>Técnicos/as Mantenimiento</td><td>Barcelona</td><td>2027-01-01</td></tr>
+<tr><td>PIMEC Jobs</td><td>Mecánico/a Mantenimiento Maquinaria Industrial</td><td>Barcelona</td><td>2027-01-01</td></tr>
+<tr><td>Just Eat Takeaway</td><td>Facilities Coordinator</td><td>Madrid</td><td>2027-01-01</td></tr>
 </table>

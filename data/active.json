@@ -1,7 +1,25 @@
 {
- "asOf": "2026-12-31",
- "count": 458,
+ "asOf": "2027-01-01",
+ "count": 457,
  "jobs": {
+  "4d97fc904559ffe8caa2676ddbb6f3ab": {
+   "id": "4d97fc904559ffe8caa2676ddbb6f3ab",
+   "company": "Schreiber Foods",
+   "role": "Intern Laboratory-2",
+   "location": "Noblejas"
+  },
+  "89b2cd40097c9f9214bba056de2d0235": {
+   "id": "89b2cd40097c9f9214bba056de2d0235",
+   "company": "Schreiber Foods",
+   "role": "Intern Laboratory-1",
+   "location": "Noblejas"
+  },
+  "8deee8761ee80001ecee296d23ede4c5": {
+   "id": "8deee8761ee80001ecee296d23ede4c5",
+   "company": "Linode (Akamai Cloud Computing)",
+   "role": "Intern - Field Marketing",
+   "location": "Spain"
+  },
   "63c1d167d0e38e375f2db451e713fce1": {
    "id": "63c1d167d0e38e375f2db451e713fce1",
    "company": "Park Hyatt Melbourne",
@@ -103,12 +121,6 @@
    "company": "Verisure S.A.",
    "role": "Technology Esg & Compliance Intern",
    "location": "Pozuelo De AlarcóN +1"
-  },
-  "9b3ce3bc25eba153e6be61db9694f5cb": {
-   "id": "9b3ce3bc25eba153e6be61db9694f5cb",
-   "company": "Linode (Akamai Cloud Computing)",
-   "role": "Intern - Field Marketing",
-   "location": "Madrid"
   },
   "656538431277911cd8ad9b2877efb331": {
    "id": "656538431277911cd8ad9b2877efb331",
@@ -469,18 +481,6 @@
    "company": "Sofitel Sydney Wentworth",
    "role": "Front Office Internship",
    "location": "Barcelona"
-  },
-  "c40790a3bce7a974d9b0bcd7429d70ac": {
-   "id": "c40790a3bce7a974d9b0bcd7429d70ac",
-   "company": "SAP SE",
-   "role": "Student / Intern",
-   "location": "Barcelona +1"
-  },
-  "ef658a31fd7b83bfadeb0e023feca495": {
-   "id": "ef658a31fd7b83bfadeb0e023feca495",
-   "company": "164",
-   "role": "Beca Relaciones Laborales",
-   "location": "Madrid"
   },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
@@ -1628,6 +1628,18 @@
    "role": "Assistant CRA",
    "location": "Barcelona +1"
   },
+  "68b418471db638323c21fb7e556f4779": {
+   "id": "68b418471db638323c21fb7e556f4779",
+   "company": "Eulen S.A",
+   "role": "Técnicos/as Mantenimiento",
+   "location": "Barcelona"
+  },
+  "605786e53312b85808cb253fa5bd296c": {
+   "id": "605786e53312b85808cb253fa5bd296c",
+   "company": "Eulen S.A",
+   "role": "Técnico/a Mantenimiento Frigorista / Eléctrico",
+   "location": "Barcelona"
+  },
   "8e5197e0211d7b5f87d5ed0e7ae2cbc4": {
    "id": "8e5197e0211d7b5f87d5ed0e7ae2cbc4",
    "company": "Eulen S.A",
@@ -1710,12 +1722,6 @@
    "id": "8cd4989af8e0f409b82e941d0d66f931",
    "company": "Otis",
    "role": "Técnico (h/m) De Ascensores Noster Hospitalet",
-   "location": "Barcelona"
-  },
-  "bb126865ecc385c467d0640cb8e68757": {
-   "id": "bb126865ecc385c467d0640cb8e68757",
-   "company": "Eulen S.A",
-   "role": "Técnicos/as Mantenimiento",
    "location": "Barcelona"
   },
   "383cda9b619f5ec670b3b2c65a380305": {
@@ -2100,12 +2106,6 @@
    "id": "743c80d90b013d4d5918c0eabaef069c",
    "company": "PIMEC Jobs",
    "role": "Técnico/a Mantenimiento Y Reparación Vehículos Industriales",
-   "location": "Barcelona"
-  },
-  "4012ca63f76db0c795189ec20ae1ac7e": {
-   "id": "4012ca63f76db0c795189ec20ae1ac7e",
-   "company": "PIMEC Jobs",
-   "role": "Mecánico/a Mantenimiento Maquinaria Industrial",
    "location": "Barcelona"
   },
   "b220e4c2529c76df197a5b3a9dd3ac67": {
@@ -2743,12 +2743,6 @@
    "company": "Emploisgevernovahydro",
    "role": "Contract Administrative Assistant",
    "location": "Zamudio"
-  },
-  "25c4fda29e9976264a9321b899926c5d": {
-   "id": "25c4fda29e9976264a9321b899926c5d",
-   "company": "Just Eat Takeaway",
-   "role": "Facilities Coordinator",
-   "location": "Madrid"
   }
  }
 }
