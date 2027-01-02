@@ -9,11 +9,11 @@
   "site_slug": "spain",
   "lang": "es",
   "site_live": false,
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "window_days": 60,
   "total_site_jobs_str": "8.0M+",
-  "country_live_total": 3151,
-  "generated_at": "2027-01-01T00:06:05.016Z"
+  "country_live_total": 3152,
+  "generated_at": "2027-01-02T00:04:29.616Z"
  },
  "categories": [
   {
@@ -74,6 +74,23 @@
   }
  ],
  "listings": [
+  {
+   "salary_display": null,
+   "id": "068103c1b49b3dfe3af1a92b218b5db8",
+   "source": "Workopia",
+   "company_name": "DABA, SA",
+   "company_hi_slug": "daba-sa",
+   "title": "Hsqe Intern",
+   "location": "EspañA",
+   "skills": "Preventative Managemen, Risk Assessment",
+   "sponsorship": false,
+   "hot": false,
+   "date_posted": "2027-01-01T17:32:38.109Z",
+   "active": true,
+   "url": "https://workopia.io/jobs/068103c1b49b3dfe3af1a92b218b5db8",
+   "category": "grad",
+   "tier": "Intern"
+  },
   {
    "salary_display": null,
    "id": "4d97fc904559ffe8caa2676ddbb6f3ab",
@@ -1418,20 +1435,20 @@
    "tier": "Intern"
   },
   {
-   "salary_display": null,
-   "id": "c2cea2d6baa7327b8f2656bcc2180b7f",
+   "salary_display": "€22,000",
+   "id": "73626e51519e49e696ab4554b0627526",
    "source": "Workopia",
-   "company_name": "Sofitel Sydney Wentworth",
-   "company_hi_slug": "sofitel-sydney-wentworth",
-   "title": "Front Office Internship",
-   "location": "Barcelona",
-   "skills": "Guest registration, Reservation processing",
+   "company_name": "Avanade",
+   "company_hi_slug": "avanade",
+   "title": "Avanade Campus: Prácticas En Software Engineering Con Tecnologías Microsoft Abril 2027",
+   "location": "Madrid",
+   "skills": "Software Engineering, Microsoft Technologies",
    "sponsorship": false,
    "hot": false,
-   "date_posted": "2026-12-10T10:21:58.041Z",
+   "date_posted": "2027-01-01T01:32:19.866Z",
    "active": true,
-   "url": "https://workopia.io/jobs/c2cea2d6baa7327b8f2656bcc2180b7f",
-   "category": "grad",
+   "url": "https://workopia.io/jobs/73626e51519e49e696ab4554b0627526",
+   "category": "tech",
    "tier": "Intern"
   },
   {
@@ -2572,6 +2589,23 @@
    "url": "https://workopia.io/jobs/465e1d0af57b15692833187dd5584664",
    "category": "tech",
    "tier": "Entry-level"
+  },
+  {
+   "salary_display": null,
+   "id": "c322be7a3d880f57fcb73e3ab075f1ed",
+   "source": "Workopia",
+   "company_name": "Avanade",
+   "company_hi_slug": "avanade",
+   "title": "Avanade Campus: Prácticas En Data Analytics Con Tecnologías Microsoft - Abril 2027",
+   "location": "Madrid",
+   "skills": "Data Modeling, SQL Development",
+   "sponsorship": false,
+   "hot": false,
+   "date_posted": "2027-01-01T01:32:19.866Z",
+   "active": true,
+   "url": "https://workopia.io/jobs/c322be7a3d880f57fcb73e3ab075f1ed",
+   "category": "data",
+   "tier": "Intern"
   },
   {
    "salary_display": null,
@@ -4530,23 +4564,6 @@
   },
   {
    "salary_display": null,
-   "id": "0d6bf89d13bc2cb9dd7a6c916cf68eb0",
-   "source": "Workopia",
-   "company_name": "MSX International Ltd",
-   "company_hi_slug": "msx-international-ltd",
-   "title": "Consultor/a Junior Para Servicios De Movilidad",
-   "location": "Madrid",
-   "skills": "gestión de flotas, implantación de proces",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-11-02T08:30:51.999Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/0d6bf89d13bc2cb9dd7a6c916cf68eb0",
-   "category": "finance",
-   "tier": "Entry-level"
-  },
-  {
-   "salary_display": null,
    "id": "514e0c4f0499f2df6d4e89d9c6ffe86f",
    "source": "Workopia",
    "company_name": "Merkle",
@@ -6042,6 +6059,23 @@
    "tier": "Entry-level"
   },
   {
+   "salary_display": null,
+   "id": "91d3dfcfc25164b375ebc0f1d3b3fdd3",
+   "source": "Workopia",
+   "company_name": "obramat.es",
+   "company_hi_slug": "obramat-es",
+   "title": "Almacen Salamanca_vendedor/a En Pintura (interinidad)",
+   "location": "Salamanca",
+   "skills": "Paint sales, Customer service",
+   "sponsorship": false,
+   "hot": false,
+   "date_posted": "2026-12-31T11:18:54.000Z",
+   "active": true,
+   "url": "https://workopia.io/jobs/91d3dfcfc25164b375ebc0f1d3b3fdd3",
+   "category": "sales",
+   "tier": "Entry-level"
+  },
+  {
    "salary_display": "€35,000–50,000",
    "id": "b220e4c2529c76df197a5b3a9dd3ac67",
    "source": "Workopia",
@@ -7386,19 +7420,19 @@
   },
   {
    "salary_display": null,
-   "id": "2b9c8f91db1828c8fedf6076be611a4e",
+   "id": "d362bbdf64b673949dd3763087ad38b2",
    "source": "Workopia",
-   "company_name": "NUDE PROJECT",
-   "company_hi_slug": "nude-project",
-   "title": "Sales Assistant 24h - Barcelona Flagship",
-   "location": "Barcelona",
-   "skills": "Customer service excel, Product knowledge",
+   "company_name": "Temporing",
+   "company_hi_slug": "temporing",
+   "title": "Administrativo/a Laboral In-house",
+   "location": "Zaragoza",
+   "skills": "contract management, labor documentation",
    "sponsorship": false,
    "hot": false,
-   "date_posted": "2026-11-03T15:10:32.000Z",
+   "date_posted": "2026-12-22T15:38:33.000Z",
    "active": true,
-   "url": "https://workopia.io/jobs/2b9c8f91db1828c8fedf6076be611a4e",
-   "category": "sales",
+   "url": "https://workopia.io/jobs/d362bbdf64b673949dd3763087ad38b2",
+   "category": "admin",
    "tier": "Entry-level"
   },
   {

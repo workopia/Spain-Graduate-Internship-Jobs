@@ -1,7 +1,13 @@
 {
- "asOf": "2027-01-01",
- "count": 457,
+ "asOf": "2027-01-02",
+ "count": 459,
  "jobs": {
+  "068103c1b49b3dfe3af1a92b218b5db8": {
+   "id": "068103c1b49b3dfe3af1a92b218b5db8",
+   "company": "DABA, SA",
+   "role": "Hsqe Intern",
+   "location": "EspañA"
+  },
   "4d97fc904559ffe8caa2676ddbb6f3ab": {
    "id": "4d97fc904559ffe8caa2676ddbb6f3ab",
    "company": "Schreiber Foods",
@@ -476,11 +482,11 @@
    "role": "Finance Internship",
    "location": "Barcelona"
   },
-  "c2cea2d6baa7327b8f2656bcc2180b7f": {
-   "id": "c2cea2d6baa7327b8f2656bcc2180b7f",
-   "company": "Sofitel Sydney Wentworth",
-   "role": "Front Office Internship",
-   "location": "Barcelona"
+  "73626e51519e49e696ab4554b0627526": {
+   "id": "73626e51519e49e696ab4554b0627526",
+   "company": "Avanade",
+   "role": "Avanade Campus: Prácticas En Software Engineering Con Tecnologías Microsoft Abril 2027",
+   "location": "Madrid"
   },
   "8b6343c11042290029cb7e77ce1474c4": {
    "id": "8b6343c11042290029cb7e77ce1474c4",
@@ -883,6 +889,12 @@
    "company": "Amazon Commercial Services Pty Ltd - F47",
    "role": "Software Development Engineer - 2027",
    "location": "Barcelona +1"
+  },
+  "c322be7a3d880f57fcb73e3ab075f1ed": {
+   "id": "c322be7a3d880f57fcb73e3ab075f1ed",
+   "company": "Avanade",
+   "role": "Avanade Campus: Prácticas En Data Analytics Con Tecnologías Microsoft - Abril 2027",
+   "location": "Madrid"
   },
   "29e5f347b7f0374a47640109cb2af0b3": {
    "id": "29e5f347b7f0374a47640109cb2af0b3",
@@ -1574,12 +1586,6 @@
    "role": "Consultor/a De Pymes Y Continuidad Empresarial",
    "location": "Barcelona"
   },
-  "0d6bf89d13bc2cb9dd7a6c916cf68eb0": {
-   "id": "0d6bf89d13bc2cb9dd7a6c916cf68eb0",
-   "company": "MSX International Ltd",
-   "role": "Consultor/a Junior Para Servicios De Movilidad",
-   "location": "Madrid"
-  },
   "514e0c4f0499f2df6d4e89d9c6ffe86f": {
    "id": "514e0c4f0499f2df6d4e89d9c6ffe86f",
    "company": "Merkle",
@@ -2108,6 +2114,12 @@
    "role": "Técnico/a Mantenimiento Y Reparación Vehículos Industriales",
    "location": "Barcelona"
   },
+  "91d3dfcfc25164b375ebc0f1d3b3fdd3": {
+   "id": "91d3dfcfc25164b375ebc0f1d3b3fdd3",
+   "company": "obramat.es",
+   "role": "Almacen Salamanca_vendedor/a En Pintura (interinidad)",
+   "location": "Salamanca"
+  },
   "b220e4c2529c76df197a5b3a9dd3ac67": {
    "id": "b220e4c2529c76df197a5b3a9dd3ac67",
    "company": "Arrow Electronics",
@@ -2582,11 +2594,11 @@
    "role": "Sales Stylist 40 Horas",
    "location": "Madrid"
   },
-  "2b9c8f91db1828c8fedf6076be611a4e": {
-   "id": "2b9c8f91db1828c8fedf6076be611a4e",
-   "company": "NUDE PROJECT",
-   "role": "Sales Assistant 24h - Barcelona Flagship",
-   "location": "Barcelona"
+  "d362bbdf64b673949dd3763087ad38b2": {
+   "id": "d362bbdf64b673949dd3763087ad38b2",
+   "company": "Temporing",
+   "role": "Administrativo/a Laboral In-house",
+   "location": "Zaragoza"
   },
   "1c456024c75638d896d035b4038a8f8c": {
    "id": "1c456024c75638d896d035b4038a8f8c",

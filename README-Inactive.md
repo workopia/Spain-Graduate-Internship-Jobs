@@ -4281,4 +4281,7 @@
 <tr><td>Eulen S.A</td><td>Técnicos/as Mantenimiento</td><td>Barcelona</td><td>2027-01-01</td></tr>
 <tr><td>PIMEC Jobs</td><td>Mecánico/a Mantenimiento Maquinaria Industrial</td><td>Barcelona</td><td>2027-01-01</td></tr>
 <tr><td>Just Eat Takeaway</td><td>Facilities Coordinator</td><td>Madrid</td><td>2027-01-01</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Front Office Internship</td><td>Barcelona</td><td>2027-01-02</td></tr>
+<tr><td>MSX International Ltd</td><td>Consultor/a Junior Para Servicios De Movilidad</td><td>Madrid</td><td>2027-01-02</td></tr>
+<tr><td>NUDE PROJECT</td><td>Sales Assistant 24h - Barcelona Flagship</td><td>Barcelona</td><td>2027-01-02</td></tr>
 </table>
